@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-20T18:28:23.030Z",
+ "updatedAt": "2026-12-20T19:32:19Z",
  "items": [
-  {
-   "id": "free-ai-security-courses-2027-ai-security-university-fdd394",
-   "title": "Free AI Security Courses 2027: AI Security University Offers Online Training, Live Webinars and Professional Certificates",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-20",
-   "source": "Global South Opportunities",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nUWZhcF9YYWFMbWVXOXJ5VW1mNVY5Vjl6QmN0aUp1clJHbXJ6aEVzUjRObFhLN0dCcU5aVVpWcy1SbDd5Sm94OUxSSFdQV3FGOEZyM3pvM09QaV80Ukg4OWxybnFMcDJBRjhsZ1JVb3pzMDFV?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
-  },
   {
    "id": "controversial-decision-by-a-sydney-university-to-allow-df0940",
    "title": "Controversial decision by a Sydney university to allow AI in all marking",
@@ -27,13 +13,15 @@
    "source": "The Age",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkU5cGIzTUtnbWVDNkRVLVNJU2ptQ2Nud2NaZnpuRlNFUFhIVHgyUW5wNlBkS3REWU5USVNMT010TEFOMWxlUzB1WXhpb2dhMnlWZlBaOFM2LXJvY0RqbUZOeEQyY3ItM1dnTmhpSnExZzlVQVhHanJpNU4yQ2gyWHVNM2dYczd3aXRRamE4ODhVN3NkVXNWWHJid3RSMl9ZTFdleUFLV1h0N1U2UHRIQUd1Vl90YXJfX3c1S3RXWmJKNzNRanFZ?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Using AI in marking is one of the most sensitive choices a university can make. It's a test case for questions instructors everywhere face: being transparent with students, checking accuracy, and staying accountable for grades.",
+   "forInstructors": true
   },
   {
    "id": "ai-is-shrinking-entry-level-jobs-4-ways-515ea8",
    "title": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare",
    "summary": "",
-   "category": "policy",
+   "category": "careers",
    "freeEdu": false,
    "offer": "",
    "tools": [],
@@ -41,27 +29,15 @@
    "source": "Forbes",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVJlak5ROWMxNlROY0dkSy1mcnJKOEhFQkEtY0VMQVRCWTZRZ1A2eEUwT05qUk9Mb1c4bEdKX1k3Wkt6dFVIeUFHT1NXSVJfMDRkNWtWdHdhMU1XR3V1cEVVSS1XY0liMHhiV1BVaUZSbERsNHZBSnJySC1lSlQzS0s0ZFVYZXRoYjhsbVBfLUszSkhONDM3UmhhRFdINXFDR3ZNNjBNZHgxR05qNjhnZ2poU2lLbWVoOVNPOXV3?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "meet-noah-shinn-the-24-year-old-college-46dda6",
-   "title": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Students are asking faculty and career centers how to prepare for a job market where AI absorbs routine entry-level work. Advice like this can shape how instructors build real-world, AI-aware projects into their courses.",
+   "forInstructors": false
   },
   {
    "id": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d",
    "title": "Reid Hoffman says it's ‘fashionable’ for college students to be anti-AI —and that it’s a ‘massive mistake’",
    "summary": "",
-   "category": "policy",
+   "category": "careers",
    "freeEdu": false,
    "offer": "",
    "tools": [],
@@ -69,63 +45,9 @@
    "source": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4V0VxMDd5eWVvOS1NelNzUjVrbnJ6NW9tVnNrUGZJcVAwT1djZEFLRmNENGY2Sl9ISklXZ0ljc3J6dHB2TU5ZOWFneFBWMWNoLUJ2RTQ0SmUtYnQ4ZGRyR1FVZThPSG5HaU5hcUhycTZ6V3NGVnVUd0RzRUlBTmM?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "a-san-francisco-software-engineer-used-an-ai-785a8a",
-   "title": "A San Francisco software engineer used an AI agent to complete his entire college degree for him: ‘I graduated without learning a single thing’",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUHFFZXFCUy1weElXVUU5WXRCRml0NllpeGpmVFZ6YnRMVld6V0lsdHZmSl9LVkxwdVpja1RISTdkNjdab2VYbE5OekxGVWRUMmtkYl9PSUJxX3RqQVVnTWhVR3pzUkhQLTJCVG45YVQ0Vk9rbTVVSzhqRTVnMXdBSGdWNVNEUXc?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "mcit-expands-ai-initiatives-to-empower-startups-university-48d902",
-   "title": "MCIT expands AI initiatives to empower startups, university students in Qatar",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "The Peninsula Qatar",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWdESjlGTlJLaTMtd2trRlFxaFcxM1ZFS1cyWW11VVBIN3RCVWk4N19ELWxfOHE0ZElEeXVmbVdRZW1JVHVlTmYwM05xbHJVeE9rZmNLclJhdUpURTl4SmVnR2pVbld2QXRGV1JmQm9oVC1wV09Sc0ZsTUFtNHJFZWEtcXZ1RWFvVmJwZWwwY2Z2blBGVHo3TU43WUF6R2I0TTZGcmw0ZExTcXNzZ1F4Y2lvcnExZUNfSWxLVWFiTVdVems?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "reid-hoffman-calls-college-students-anti-ai-stance-adb648",
-   "title": "Reid Hoffman calls college students' anti-AI stance trendy and a big mistake",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "FlipItMoney",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTlGYUNDWjNFNFZtODRBX2RoaTFHc2xYRk9sRGcwNTRrWVhSTVYzWDBwdTJyb1l3SUgwSGNid2toaHhQem1TOXQ4Slg4M3lDWEdhTFo2QXg3dnRWSWxDWTdEdjVjeERySlRVcVNLN1hxQURTT2ZiWEUzcDBwdXVXc3Nfb0tXZDhBSGx4ZUd1RW1VamZtVDVvZW5sN04tTGlGdmgzTQ?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "software-engineer-s-ai-agent-aced-22-live-fae3a3",
-   "title": "Software engineer's AI agent aced 22 live professor exams to earn him a real college degree — now it may be revoked",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVldpc29rVG9wN2lPMC0zdDNLQWZsa1ZTVGtXQWZMdTNJSHZPMDNESTFxOHBTbmNQLXhkWGxZRjNvZGlVV2xqUjhSbThvelM5eU1NclQ0dkRfWlRTZFZ1NE4ycGt5UTVhNlFKY3NLMWktdkF6UGJORkl5UkYzOW1tUG53MHdoRU50X2hldUNhUGNsU20zdWVXQVNxZUQ?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Student skepticism about AI is real on many campuses. A prominent tech investor arguing that it will hurt their careers adds to the debate over how much AI skill-building belongs in the curriculum.",
+   "forInstructors": false
   },
   {
    "id": "professor-duped-by-ai-agent-criticizes-college-degree-44d270",
@@ -139,21 +61,9 @@
    "source": "Gizmodo",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREZJOHZKTF82aVc3aHVvanI2T2l1QVpEb0U3bGEwZUo3M1hYSFZBQWhneDdYb0pvUVp1STFSM0VlWlFkLXVOVC1JLWVndlMwRHR2b3lvZmxxWTM0VTNzS0ZtYWh5aDljMV9WSVp4VTJxX2xtdXhwaHlBRm9CVzdvMFgzNzY2RTFLQnF3ajFraXJhblZOOWpfR1Q4SGF0ckpEOE9SRQ?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
-  },
-  {
-   "id": "how-ai-helped-a-college-student-solve-an-c80e09",
-   "title": "How AI helped a college student solve an Epstein document mystery",
-   "summary": "",
-   "category": "policy",
-   "freeEdu": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-18",
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHl2LUxna3VNN3VaRW9iZFYxcnpPenR6cjZHUWM0dXlILUktSHdpaEFfYU0zbV9TUDNOOE9aMnZRdXMtUVhPU0ducHlOWEFQbnBZeDIxVm91bUxHWW9PZ2JPQ29nbk42bDdVb3I2N3BDRGFKc1NHbnVtaXZ1V2laZ1phLU41Qkw0REY0d3VPcVlhdktLa1E?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Reports that an AI agent completed coursework and live exams for a student go to the heart of assessment. Instructors who rely on online quizzes and remote exams may need new ways to confirm the work is the student's own.",
+   "forInstructors": true
   },
   {
    "id": "faculty-senate-endorses-university-wide-ai-principles-64dca5",
@@ -167,7 +77,9 @@
    "source": "The Hoya",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGU5MktfbGE0QkZLZ05vMEJCdk1aVDlLa0tLRWQ1UXRobHQxb1NNRzBWeXpEalFFTWtzVGw4eVFKaGtNSWNSb1hrNGxfa1Vsd1FrMjhfd3RQX1ZfVU1qbnZCMk1iaTlzWVZIUnRiU0hrYl9fOTVyRXk4UWJ0cUlPdnhTLV9rZw?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Principles endorsed by faculty carry weight in how campus AI rules get written. It's a model for institutions where faculty want a say in AI policy rather than leaving it to administrators or vendors.",
+   "forInstructors": true
   },
   {
    "id": "arapahoe-community-college-receives-grant-to-build-ai-2970d2",
@@ -181,13 +93,15 @@
    "source": "Littleton Independent",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMmNYdzZ5dnlfdm96SXZaUnBZYmRBMmZDd1N1bHpHejdBem5BcHlLU1RSZ2xjb0otNTNLSVQ1aUxaM2NZWWFQQk9MTGlvbUtKdEVzQ2RTUk5sR2tJTmJQWTl6dEIzSU5tMWo2bG44dV95QzR0QmpaaFJWNnhuemNOZVYycnNfVWJtZndreDNoSHV2M2xmSVBzNGl3aHpNNk5WMUoxVm1jX0FqLXp4RFNTTUdMT2RjNGRQQzd0MlBodEZHb3luWUdWSGFpMXE2R2cwYkMyMjdiYklHYWc3RWZjTG5EeTZRY3ppSi0zeGh6akppdw?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Community colleges often lack the resources for AI infrastructure. Grants like this help narrow the gap between well-funded universities and the colleges that train much of the local workforce.",
+   "forInstructors": false
   },
   {
    "id": "ai-is-changing-life-on-college-campuses-adding-79d1ae",
    "title": "AI is changing life on college campuses, adding to concerns about student mental health",
    "summary": "",
-   "category": "policy",
+   "category": "research",
    "freeEdu": false,
    "offer": "",
    "tools": [],
@@ -195,7 +109,9 @@
    "source": "Japan Today",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU19sN0V2eTRDakhtd3NwakphM1ZCWVJBLUEzXzA4N3ZpQ2dfMWk2dFdRZXV0UFZLX1F3ZWxvRUdieFU5MFBSeXBMYmd3RTZDOGhldmthVjdva2VzX0MzaHYyWHdKZGI2WTU3akJ2dnR2anZHODN1T0FIeC1TekNUTU55SVhOZmNmVVhiVW90S3pxeFkzU3U1dWM0dFFkeV9WaktOcEJDdHNWcWktSmZUQS1VUDdnLUJWMTN3RzgxVDQ?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Student wellbeing is part of the AI conversation, not just academic integrity. Faculty and advisers are often the first to notice when students struggle, so it helps to know these concerns.",
+   "forInstructors": false
   },
   {
    "id": "radboud-university-sets-ai-rules-for-student-assessment-730b12",
@@ -209,7 +125,44 @@
    "source": "EdTech Innovation Hub",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNEtIM0JWeDQ4aElPdjRGeXI3b3VuU0VVMDJDUFhTSUhVUEVVeUdZUERSOGppT2tFTmJMRTBSV05PSlNGTjEwTXFaRVRhLVM5S1BibXpXYWxHbGMtR0lqTzE4WU5GWnd4TS1mVm1iTkxMRU92ZzB1R3RZVnN4WmlZTi12VUVhTnNSN1ZPUGZKT01iamtZOGpxMlhhNHlaa0FnV3ViNm1ZUmtLYzFaWXlRV2FR?oc=5",
    "addedAt": 1797791303030,
-   "curated": false
+   "curated": false,
+   "whyItMatters": "Clear rules for AI in assessment tell instructors and students what's allowed before work is submitted, not after. They're a useful reference for departments drafting their own policies.",
+   "forInstructors": true
+  },
+  {
+   "id": "tu-delft-hack",
+   "title": "TU Delft says hackers stole research data and suspects a state actor",
+   "category": "policy",
+   "tools": [],
+   "date": "2026-12-18",
+   "summary": "The university reported a targeted hack in which research data was stolen. It discovered the theft in October but disclosed it only now, citing security reasons.",
+   "whyItMatters": "Research data is valuable, which makes universities attractive targets. Faculty on sensitive or grant-funded projects should know their institution's data-security rules, especially before uploading research material into AI tools.",
+   "source": "NL Times",
+   "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "addedAt": 1797795139419,
+   "curated": true
+  },
+  {
+   "id": "gemini-notebook-december",
+   "title": "Gemini Notebook (formerly NotebookLM) adds new features for December",
+   "category": "tools",
+   "forInstructors": true,
+   "tools": [
+    "Gemini Notebook",
+    "NotebookLM"
+   ],
+   "date": "2026-12-17",
+   "summary": "Recent updates include Immersive Audio Overviews in beta, newer Gemini models in chat with a switch to turn off web search, and a comic-style output in the Studio panel, according to an independent changelog.",
+   "whyItMatters": "Instructors like Gemini Notebook because it answers from the materials they upload. The new option to turn off web search matters for teaching: it keeps answers grounded in course readings rather than the open web.",
+   "source": "NotebookTools",
+   "url": "https://www.notebooktools.com/blog/notebooklm-updates",
+   "freeEdu": false,
+   "offer": "",
+   "addedAt": 1797795139419,
+   "curated": true
   },
   {
    "addedAt": 1797634500000,
@@ -223,7 +176,9 @@
    "id": "suny-expectations",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "System-wide expectations set a shared baseline for how faculty across a large public system handle AI, and give students more consistent rules from one class to the next.",
+   "forInstructors": true
   },
   {
    "addedAt": 1797634500000,
@@ -239,6 +194,26 @@
    ],
    "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access",
    "id": "uva-chatgpt-edu",
+   "curated": true,
+   "whyItMatters": "Campus-wide access arriving at the start of a semester means instructors need to decide how ChatGPT Edu fits their courses before students start using it. The data protections matter too: faculty can work with an approved tool instead of consumer apps when student work is involved.",
+   "forInstructors": false
+  },
+  {
+   "id": "canvas-wrapped-2026",
+   "title": "Ball State's teaching team rounds up 2026's Canvas updates",
+   "category": "tools",
+   "forInstructors": true,
+   "tools": [
+    "Canvas"
+   ],
+   "date": "2026-12-16",
+   "summary": "A year-end overview from Ball State's Teaching Innovation Blog highlights new and changed Canvas features released this year and links to Instructure's full release notes.",
+   "whyItMatters": "Canvas is where many instructors already teach, so its built-in features, including the IgniteAI tools, are often the easiest AI to adopt. A year-end roundup is a quick way to catch up before building spring courses.",
+   "source": "Ball State Teaching Innovation Blog",
+   "url": "https://blogs.bsu.edu/teaching-innovation/2026/12/16/canvas-wrapped-2026/",
+   "freeEdu": false,
+   "offer": "",
+   "addedAt": 1797795139419,
    "curated": true
   },
   {
@@ -257,7 +232,9 @@
    "id": "stanford-dec-updates",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "Model updates can change how campus AI tools behave in the middle of a course. Instructors who built assignments around a particular tool should recheck their prompts and examples when the models change.",
+   "forInstructors": false
   },
   {
    "addedAt": 1797634500000,
@@ -271,7 +248,25 @@
    "id": "colleges-outpaced",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "If nearly all students already use AI for coursework, course policies written for a world without it are out of date. The gap between student use and campus guidance is where academic-integrity problems and inequities grow.",
+   "forInstructors": false
+  },
+  {
+   "id": "trinity-cyberattack",
+   "title": "Cyberattack disrupts Trinity College Dublin systems during exams",
+   "category": "policy",
+   "tools": [],
+   "date": "2026-12-14",
+   "summary": "Trinity took some systems offline after an external cybersecurity incident over the weekend of Dec. 12–13. The university says the incident was contained, though a small number of computer-based exams were affected.",
+   "whyItMatters": "Exam season is when campuses can least afford downtime. Incidents like this test whether instructors have backup plans for online exams and course materials, and they show why student and staff accounts are prime targets.",
+   "source": "Silicon Republic",
+   "url": "https://www.siliconrepublic.com/enterprise/trinity-college-dublin-impacted-cyber-incident-system-disruption",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "addedAt": 1797795139419,
+   "curated": true
   },
   {
    "addedAt": 1797634500000,
@@ -285,7 +280,29 @@
    "id": "indiana-grants",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "State-level funding at this scale signals that AI readiness is becoming an institutional priority, not a side project for individual faculty. Expect new curriculum expectations and professional development, and new funding faculty can apply for.",
+   "forInstructors": false
+  },
+  {
+   "id": "professor-ai-tools-guide",
+   "title": "Guide: AI tools for professors, checked against vendor pages",
+   "category": "tools",
+   "forInstructors": true,
+   "tools": [
+    "IgniteAI",
+    "Canvas",
+    "Gradescope"
+   ],
+   "date": "2026-12-07",
+   "summary": "An updated guide covers AI options for college faculty, including IgniteAI in Canvas, D2L Lumi, Gradescope and Packback, listing what each vendor says its tool does and its published price as of Dec. 7.",
+   "whyItMatters": "Comparing tools by what they do and cost helps faculty choose without relying on marketing. Check with your campus first, since many institutions already license some of these.",
+   "source": "What About AI",
+   "url": "https://whataboutai.com/ai-tools/college-professor",
+   "freeEdu": false,
+   "offer": "",
+   "addedAt": 1797795139419,
+   "curated": true
   },
   {
    "addedAt": 1797634500000,
@@ -294,12 +311,14 @@
    "freeEdu": true,
    "offer": "Free for Korean university students from March 2027",
    "source": "Korea JoongAng Daily",
-   "summary": "Starting with the March 2027 semester, a government-funded program run through university consortiums will cover generative AI subscriptions so students don't pay out of pocket.",
+   "summary": "Starting with the March 2027 semester, a program seeded with about 20 billion won (roughly $15 million) and run through university consortiums will cover generative AI subscriptions so students don't pay out of pocket. 167 universities have said they want to join.",
    "title": "South Korea will pay for college students' AI subscriptions",
    "tools": [],
    "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901",
    "id": "korea-free-ai",
-   "curated": true
+   "curated": true,
+   "whyItMatters": "A national government treating AI access as a basic study resource is a signal for policymakers elsewhere. For faculty, it previews a near future where every student has a paid AI tool, which raises the bar for assignment design.",
+   "forInstructors": false
   },
   {
    "addedAt": 1797634500000,
@@ -316,7 +335,9 @@
    "id": "ms-study-learn-higher-ed",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "Making a tutoring mode the default nudges students toward guided help instead of instant answers, which many instructors prefer. Faculty should know that campus IT decides whether it's on, off or locked.",
+   "forInstructors": false
   },
   {
    "addedAt": 1797634500000,
@@ -334,7 +355,9 @@
    ],
    "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships/",
    "id": "stanford-three-tools",
-   "curated": true
+   "curated": true,
+   "whyItMatters": "Offering three major AI tools at once lets faculty pick the one that fits their discipline instead of worrying about personal accounts. It also means students in the same course may use different tools, so assignments and AI policies need to work regardless of which one they choose.",
+   "forInstructors": false
   },
   {
    "addedAt": 1797634500000,
@@ -351,7 +374,9 @@
    ],
    "url": "https://www.dailycal.org/news/uc/uc-expands-1-2m-partnership-with-openai-offers-free-chatgpt-edu-to-students-and-staff/article_7d319690-0e8d-41b1-ba72-ec3669fb3a1d.html",
    "id": "uc-chatgpt-edu",
-   "curated": true
+   "curated": true,
+   "whyItMatters": "One of the largest public university systems is standardizing on a single AI provider. For students it removes a cost barrier. For faculty, the pushback over consultation shows why a voice in governance and course-level choices still matters.",
+   "forInstructors": false
   },
   {
    "addedAt": 1797634500000,
@@ -365,7 +390,9 @@
    "id": "ai-guidance-matrix",
    "curated": true,
    "freeEdu": false,
-   "offer": ""
+   "offer": "",
+   "whyItMatters": "A research-based way to judge when AI helps or hurts learning gives faculty something firmer than instinct when they write course AI policies.",
+   "forInstructors": true
   },
   {
    "addedAt": 1797634500000,
@@ -382,7 +409,70 @@
    ],
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
    "id": "google-ai-pro-students",
-   "curated": true
+   "curated": true,
+   "whyItMatters": "With the Dec. 31 deadline days away, this is the most time-sensitive free offer on the list. Instructors can expect more students to arrive in spring with Gemini and Gemini Notebook at hand, which is worth reflecting in course AI policies. Students should know it renews at $19.99 a month unless they cancel.",
+   "forInstructors": false
   }
- ]
+ ],
+ "intro": {
+  "date": "2026-12-20",
+  "title": "AI access expands as campuses face new security and hiring tests",
+  "paragraphs": [
+   {
+    "text": "While Ukraine and Moldova reached a new milestone this week, opening the final chapters of their EU membership talks after Hungary dropped its veto, students, faculty and staff at the University of Virginia are getting ready for full access to OpenAI's ChatGPT Edu, including chatbots, agents and coding tools, starting Jan. 5. In South Korea, 167 universities have said they want to join a government-backed program, seeded with about 20 billion won (roughly $15 million), that will give students free AI subscriptions from March to narrow access gaps and cut costs.",
+    "sources": [
+     {
+      "name": "RFE/RL",
+      "url": "https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html"
+     },
+     {
+      "name": "C-VILLE Weekly",
+      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
+     },
+     {
+      "name": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901"
+     }
+    ]
+   },
+   {
+    "text": "For institutions, the week was a reminder that AI plans sit on top of IT systems that have to stay secure. Trinity College Dublin took systems offline after a cyberattack that affected some exams, and TU Delft disclosed that hackers it suspects were state-backed stole research data. Rules are also catching up with classroom reality: Georgetown's Faculty Senate endorsed university-wide AI principles, and Radboud University set rules for AI in student assessment.",
+    "sources": [
+     {
+      "name": "Silicon Republic",
+      "url": "https://www.siliconrepublic.com/enterprise/trinity-college-dublin-impacted-cyber-incident-system-disruption"
+     },
+     {
+      "name": "NL Times",
+      "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor"
+     },
+     {
+      "name": "The Hoya",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGU5MktfbGE0QkZLZ05vMEJCdk1aVDlLa0tLRWQ1UXRobHQxb1NNRzBWeXpEalFFTWtzVGw4eVFKaGtNSWNSb1hrNGxfa1Vsd1FrMjhfd3RQX1ZfVU1qbnZCMk1iaTlzWVZIUnRiU0hrYl9fOTVyRXk4UWJ0cUlPdnhTLV9rZw?oc=5"
+     },
+     {
+      "name": "EdTech Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNEtIM0JWeDQ4aElPdjRGeXI3b3VuU0VVMDJDUFhTSUhVUEVVeUdZUERSOGppT2tFTmJMRTBSV05PSlNGTjEwTXFaRVRhLVM5S1BibXpXYWxHbGMtR0lqTzE4WU5GWnd4TS1mVm1iTkxMRU92ZzB1R3RZVnN4WmlZTi12VUVhTnNSN1ZPUGZKT01iamtZOGpxMlhhNHlaa0FnV3ViNm1ZUmtLYzFaWXlRV2FR?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "For students heading into the job market, employers in NACE's latest survey describe an optimistic but uneven hiring outlook for the Class of 2027. Meanwhile, the debate over AI and entry-level work keeps growing, from advice on preparing for shrinking entry-level roles to a widely discussed case of an engineer who used an AI agent to earn a degree.",
+    "sources": [
+     {
+      "name": "Poets&Quants (NACE)",
+      "url": "https://poetsandquantsforundergrads.com/news/business-news-roundup-worst-college-degrees-for-landing-a-job/2/"
+     },
+     {
+      "name": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVJlak5ROWMxNlROY0dkSy1mcnJKOEhFQkEtY0VMQVRCWTZRZ1A2eEUwT05qUk9Mb1c4bEdKX1k3Wkt6dFVIeUFHT1NXSVJfMDRkNWtWdHdhMU1XR3V1cEVVSS1XY0liMHhiV1BVaUZSbERsNHZBSnJySC1lSlQzS0s0ZFVYZXRoYjhsbVBfLUszSkhONDM3UmhhRFdINXFDR3ZNNjBNZHgxR05qNjhnZ2poU2lLbWVoOVNPOXV3?oc=5"
+     },
+     {
+      "name": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREZJOHZKTF82aVc3aHVvanI2T2l1QVpEb0U3bGEwZUo3M1hYSFZBQWhneDdYb0pvUVp1STFSM0VlWlFkLXVOVC1JLWVndlMwRHR2b3lvZmxxWTM0VTNzS0ZtYWh5aDljMV9WSVp4VTJxX2xtdXhwaHlBRm9CVzdvMFgzNzY2RTFLQnF3ajFraXJhblZOOWpfR1Q4SGF0ckpEOE9SRQ?oc=5"
+     }
+    ]
+   }
+  ]
+ }
 }

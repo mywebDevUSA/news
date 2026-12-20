@@ -1,9 +1,9 @@
 (() => {
   const $ = id => document.getElementById(id);
-  const CATS = [["all", "All"], ["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"]];
-  const LABEL = { tools: "Campus AI tool", research: "Research", policy: "Policy" };
+  const CATS = [["all", "All"], ["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
+  const LABEL = { tools: "Campus AI tool", research: "Research", policy: "Policy", careers: "Careers" };
 
-  let items = [], filter = "all", query = "", lastSeen = 0, updatedAt = "";
+  let items = [], intro = null, filter = "all", query = "", lastSeen = 0, updatedAt = "";
   try {
     lastSeen = +localStorage.getItem("seenAt") || 0;
     filter = localStorage.getItem("filter") || "all";
@@ -12,40 +12,58 @@
 
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = u => /^https:\/\//i.test(String(u || "")) ? String(u) : "";
-  const fmt = d => {
+  const fmt = (d, opts = { month: "short", day: "numeric", year: "numeric" }) => {
     const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || "");
-    return m ? new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "";
+    return m ? new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString(undefined, opts) : "";
   };
-  const rank = i => i.freeEdu ? 0 : i.category === "tools" ? 1 : i.category === "research" ? 2 : 3;
-  const matchCat = (i, k) => k === "all" || (k === "free" ? !!i.freeEdu : i.category === k);
-  const matchQ = i => !query || [i.title, i.summary, i.source, i.offer, ...(i.tools || [])].join(" ").toLowerCase().includes(query);
+
+  // Free-for-.edu first everywhere. In the Campus AI tools tab, tools that help instructors come next.
+  const rank = i => {
+    if (i.freeEdu) return 0;
+    if (filter === "tools" && i.forInstructors) return 1;
+    return i.category === "tools" ? 2 : i.category === "research" ? 3 : i.category === "careers" ? 4 : 5;
+  };
+  const matchCat = (i, k) => k === "all" || (k === "free" ? !!i.freeEdu : k === "tools" ? (i.category === "tools" || !!i.forInstructors) : i.category === k);
+  const matchQ = i => !query || [i.title, i.summary, i.whyItMatters, i.source, i.offer, ...(i.tools || [])].join(" ").toLowerCase().includes(query);
 
   function list() {
     return items.filter(i => matchCat(i, filter) && matchQ(i))
       .sort((a, b) => rank(a) - rank(b) || String(b.date).localeCompare(String(a.date)));
   }
 
-  function meta(i) {
+  function card(i) {
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
-    return `<div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date">${esc(fmt(i.date))}</span></div>${i.offer ? `<div class="offer">${esc(i.offer)}</div>` : ""}`;
-  }
-  function link(i) {
     const u = safeUrl(i.url);
-    return u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>Read at ${esc(i.source || "source")}</span> →</a>` : "";
+    return `<article class="card">
+      <div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date">${esc(fmt(i.date))}</span></div>
+      ${i.offer ? `<div class="offer">${esc(i.offer)}</div>` : ""}
+      <h3>${esc(i.title)}</h3>
+      ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
+      ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${esc(i.whyItMatters)}</p></div>` : ""}
+      ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>Read at ${esc(i.source || "source")}</span> →</a>` : ""}
+    </article>`;
+  }
+
+  function renderIntro() {
+    const el = $("intro");
+    const paras = (intro && Array.isArray(intro.paragraphs)) ? intro.paragraphs.filter(p => p && p.text) : [];
+    if (!paras.length || filter !== "all" || query) { el.hidden = true; return; }
+    el.hidden = false;
+    el.innerHTML = `
+      <p class="kicker">${esc(intro.date ? `Briefing for ${fmt(intro.date, { weekday: "long", month: "long", day: "numeric" })}` : "Today's briefing")}</p>
+      ${intro.title ? `<h2>${esc(intro.title)}</h2>` : ""}
+      ${paras.map(p => {
+        const srcs = (p.sources || []).filter(s => safeUrl(s.url));
+        return `<p>${esc(p.text)}${srcs.length ? ` <span class="srcs">${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name || "Source")}</a>`).join(" · ")}</span>` : ""}</p>`;
+      }).join("")}`;
   }
 
   function render() {
     $("chips").innerHTML = CATS.map(([k, l]) =>
       `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${l}<span class="n">${items.filter(i => matchCat(i, k)).length}</span></button>`).join("");
+    renderIntro();
     const l = list();
-    if (!l.length) {
-      $("lead").innerHTML = "";
-      $("grid").innerHTML = `<div class="empty">${items.length ? "No stories match." : "No stories yet."}</div>`;
-      return;
-    }
-    const [first, ...rest] = l;
-    $("lead").innerHTML = `<article class="lead">${meta(first)}<h2>${esc(first.title)}</h2>${first.summary ? `<p>${esc(first.summary)}</p>` : ""}${link(first)}</article>`;
-    $("grid").innerHTML = rest.map(i => `<article class="card">${meta(i)}<h3>${esc(i.title)}</h3>${i.summary ? `<p>${esc(i.summary)}</p>` : ""}${link(i)}</article>`).join("");
+    $("grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">${items.length ? "No stories match." : "No stories yet."}</div>`;
   }
 
   function setMeta() {
@@ -69,6 +87,7 @@
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(data => {
       items = (data.items || []).filter(i => i && i.title);
+      intro = data.intro || null;
       updatedAt = data.updatedAt || "";
       setMeta();
       render();

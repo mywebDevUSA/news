@@ -2,6 +2,8 @@
 
 A small web app that shows news about AI in colleges and universities as cards, each linking to the original article. AI tools that are free with a .edu or university account come first and get a yellow **Free with .edu** badge. Readers can filter by Free for .edu, Campus AI tools, Research and Policy, and search by keyword.
 
+Each day starts with a **briefing**: a short intro that ties the week's big news to what's happening in higher-ed AI, followed by notes on campus security and policy and on students entering the workplace. Every card has a **Why it matters** note for professors and students. The **Campus AI tools** tab puts tools that help instructors first (marked **For instructors**), and a **Careers** tab collects stories about AI and jobs.
+
 It's a static site: plain HTML, CSS and JavaScript with no build step and no server code. Stories live in `data/news.json`. A small script (`scripts/update-news.mjs`) adds new stories from Google News, and a GitHub Actions workflow runs it every weekday morning.
 
 ## What's in the folder
@@ -52,6 +54,10 @@ Copy the files to the server. To keep the news current, run the updater once a d
 17 6 * * 1-5  cd /path/to/ai-higher-ed-news && node scripts/update-news.mjs
 ```
 
+## Who writes the briefing and notes
+
+A Claude scheduled task runs each weekday morning after the GitHub updater. It reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
+
 ## Changing what it collects
 
 Edit `scripts/config.mjs`:
@@ -59,6 +65,7 @@ Edit `scripts/config.mjs`:
 - **`QUERIES`**: the Google News searches. Free-for-.edu and campus-wide deals come first.
 - **`FEEDS`**: any extra RSS feeds you want included.
 - **`FREE`**: the phrases that earn the Free with .edu badge.
+- **`INSTRUCTOR_TOOLS`** and **`INSTRUCTOR`**: the tools and words that earn the For instructors badge.
 - **`KEEP_DAYS`** and **`MAX_STORIES`**: how long stories stay and how many are kept.
 
 To see what a run would add without changing anything:
@@ -79,6 +86,8 @@ Add an entry to `items` in `data/news.json`:
   "category": "tools",
   "freeEdu": true,
   "offer": "Free for 12 months · redeem by Dec 31, 2026",
+  "whyItMatters": "A few lines on why this matters to professors and students.",
+  "forInstructors": false,
   "tools": ["Tool name"],
   "date": "2026-12-19",
   "source": "Outlet name",
@@ -88,7 +97,7 @@ Add an entry to `items` in `data/news.json`:
 }
 ```
 
-`category` is `tools`, `research` or `policy`. Hand-added stories marked `"curated": true` that are free with .edu stay in the feed even after `KEEP_DAYS`, until you remove them.
+`category` is `tools`, `research`, `policy` or `careers`. Hand-added stories marked `"curated": true` that are free with .edu stay in the feed even after `KEEP_DAYS`, until you remove them.
 
 ## Good to know
 

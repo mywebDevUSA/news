@@ -80,8 +80,11 @@ function classify(raw) {
   if (!higher || (k12 && C.K12.test(raw.title))) return null; // college stories only
   const tools = toolsIn(text);
   const freeEdu = C.FREE.test(text);
-  const category = freeEdu || tools.length ? "tools" : C.RESEARCH.test(text) ? "research" : "policy";
-  return { tools, freeEdu, category };
+  const forInstructors = tools.some(t => C.INSTRUCTOR_TOOLS.includes(t)) || (tools.length > 0 && C.INSTRUCTOR.test(text));
+  const category = freeEdu || tools.length ? "tools"
+    : C.CAREERS.test(raw.title) ? "careers"
+    : C.RESEARCH.test(text) ? "research" : "policy";
+  return { tools, freeEdu, forInstructors, category };
 }
 
 // ---------- fetch ----------
@@ -120,7 +123,8 @@ for (const raw of feeds.flatMap(parseRss)) {
   if (existing.some(dup) || fresh.some(dup)) continue;
   fresh.push({
     id: `${slug(raw.title)}-${createHash("sha1").update(raw.url).digest("hex").slice(0, 6)}`,
-    title: raw.title, summary: raw.summary, category: c.category, freeEdu: c.freeEdu, offer: "",
+    title: raw.title, summary: raw.summary, whyItMatters: "", category: c.category, freeEdu: c.freeEdu,
+    forInstructors: c.forInstructors, offer: "",
     tools: c.tools, date: isoDay(raw.pub || new Date()), source: raw.source || new URL(raw.url).hostname,
     url: raw.url, addedAt: now, curated: false,
   });
@@ -139,4 +143,4 @@ console.log(`Read ${feeds.length} feed(s). Added ${added.length} new stor${added
 added.forEach(i => console.log(`  + [${i.freeEdu ? "free .edu" : i.category}] ${i.title} (${i.source})`));
 
 if (DRY) process.exit(0);
-await writeFile(DATA, JSON.stringify({ updatedAt: new Date(now).toISOString(), items }, null, 1) + "\n");
+await writeFile(DATA, JSON.stringify({ ...db, updatedAt: new Date(now).toISOString(), items }, null, 1) + "\n");
