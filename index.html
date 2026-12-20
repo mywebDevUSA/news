@@ -6,6 +6,11 @@
 <title>AI in higher education news</title>
 <meta name="description" content="News about AI in colleges and universities, with tools that are free for .edu accounts first.">
 <meta name="theme-color" content="#ffd84a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI in higher education">
+<meta property="og:title" content="AI in higher education: daily news for professors and students">
+<meta property="og:description" content="A daily briefing on AI in colleges and universities, with free-for-.edu tools first and notes on why each story matters.">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,9 +32,14 @@
 <main class="wrap">
   <section id="intro" class="intro" aria-label="Today's briefing" hidden></section>
   <section class="grid" id="grid" aria-label="Stories" aria-live="polite"></section>
+  <p class="restore" id="restore"></p>
 </main>
-<footer class="wrap">
-  <p>Summaries link to the original reporting. Check each offer's terms at the source before signing up.</p>
+<div class="sharemenu" id="sharemenu" role="menu" aria-label="Share this story" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<footer>
+  <div class="wrap">
+    <p>Thank you for reading today's updates. Opinions expressed are our own.</p>
+  </div>
 </footer>
 <script src="app.js"></script>
 </body>

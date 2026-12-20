@@ -3,8 +3,8 @@
  "items": [
   {
    "id": "controversial-decision-by-a-sydney-university-to-allow-df0940",
-   "title": "Western Sydney University allows AI in marking for all assignment types",
-   "summary": "Western Sydney University in Australia now permits AI to help mark every kind of assignment, while saying academic staff remain responsible for final marks, grades and feedback. The National Tertiary Education Union warned against work \"produced by AI and marked by AI.\"",
+   "title": "Western Sydney University allows AI in grading for all assignment types",
+   "summary": "Western Sydney University in Australia now permits AI to help **grade every kind of assignment**, while saying academic staff remain responsible for **final grades and feedback**. The National Tertiary Education Union warned against work that is both produced and graded by AI.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -14,7 +14,7 @@
    "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html",
    "addedAt": 1797799590004,
    "curated": true,
-   "whyItMatters": "Using AI in marking is one of the most sensitive choices a university can make. It's a test case for questions instructors everywhere face: being transparent with students, checking accuracy, and staying accountable for grades.",
+   "whyItMatters": "Using **AI in grading** is one of the most sensitive choices a university can make. It's a test case for questions instructors everywhere face: **being transparent with students, checking accuracy, and staying accountable for grades**.",
    "forInstructors": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "id": "uk-computing-grads-ai-jobs",
    "title": "UK computing graduates face a tougher entry-level market as AI coding tools spread",
-   "summary": "The Telegraph reports that UK graduate software-development vacancies on Indeed were down 20% year on year in the week to Dec. 4, against a 12% fall in all graduate openings. Digital and IT employers averaged 139 applications per entry-level job, according to the Institute of Student Employers.",
+   "summary": "The Telegraph reports that UK graduate software-development vacancies on Indeed were down 20% from a year earlier in the week to Dec. 4, against a 12% fall in all graduate openings. Digital and IT employers averaged 139 applications per entry-level job, according to the Institute of Student Employers.",
    "whyItMatters": "Computing has long been seen as a safe degree, and this suggests junior roles are where AI is hitting hardest. Students and advisers may need to plan earlier for internships, projects and skills that set graduates apart from what AI coding tools already do.",
    "category": "careers",
    "freeEdu": false,
@@ -451,10 +451,10 @@
  "intro": {
   "date": "2026-12-20",
   "publishedAt": "2026-12-20T20:51:04Z",
-  "title": "Free campus AI nears as universities rethink AI in marking",
+  "title": "Free campus AI nears as universities rethink AI in grading",
   "paragraphs": [
    {
-    "text": "While France deployed 70,000 police and security forces on Dec. 20 for nationwide cost-of-living protests that began as student demonstrations over schools and university reforms, with more than 600 arrests reported, students, faculty and staff at the University of Virginia are preparing for free campus-wide ChatGPT Edu access, including agents and coding tools, starting Jan. 5. In the United States, eligible college students have until Dec. 31 to claim Google's free year of Google AI Pro, which renews at full price unless cancelled.",
+    "text": "In France, authorities deployed **70,000 police and security forces** on Dec. 20 for nationwide cost-of-living protests that grew out of student demonstrations over school and university reforms, with more than 600 arrests reported. **Meanwhile, in AI news,** students, faculty and staff at the **University of Virginia** are preparing for **free campus-wide ChatGPT Edu access**, including agents and coding tools, starting **Jan. 5**. In the United States, eligible college students have until **Dec. 31** to claim **Google's free year of Google AI Pro**, which renews at full price unless canceled.",
     "sources": [
      {
       "name": "ABC News (Australia)",
@@ -471,7 +471,7 @@
     ]
    },
    {
-    "text": "Assessment rules are shifting. Western Sydney University in Australia now lets AI take part in marking all types of assignments, with academic staff keeping the final say, a move the National Tertiary Education Union criticised. In the Netherlands, Radboud University asked course teams to define what students must be able to do without AI, ahead of degree-wide reviews starting in January 2027. Security remains a concern too: Hong Kong Shue Yan University reported its second breach this month, exposing names and contact details linked to more than 7,700 accounts in its online form system, and notified police and the privacy commissioner.",
+    "text": "Closer to the classroom, **assessment rules are shifting**. **Western Sydney University** in Australia now lets AI take part in **grading all types of assignments**, with academic staff keeping the final say, a move the National Tertiary Education Union criticized. In the Netherlands, **Radboud University** asked course teams to define **what students must be able to do without AI**, ahead of degree-wide reviews starting in January 2027. Security remains a concern too: **Hong Kong Shue Yan University** reported its **second data breach this month**, exposing names and contact details linked to more than 7,700 accounts in its online form system, and notified police and the privacy commissioner.",
     "sources": [
      {
       "name": "The Sydney Morning Herald",
@@ -488,7 +488,7 @@
     ]
    },
    {
-    "text": "For graduates, the squeeze on junior tech roles is showing up in the data. In the UK, graduate software-development vacancies on Indeed were down 20% year on year in early December, compared with a 12% drop across all graduate openings, and digital and IT employers averaged 139 applications per entry-level job. LinkedIn co-founder Reid Hoffman, meanwhile, told students that rejecting AI would be a \"massive mistake\" for their careers.",
+    "text": "For graduates, **the squeeze on junior tech roles** is showing up in the data. In the UK, **graduate software-development vacancies** on Indeed were **down 20% from a year earlier** in early December, compared with a 12% drop across all graduate openings, and digital and IT employers averaged **139 applications per entry-level job**. LinkedIn co-founder **Reid Hoffman**, meanwhile, told students that rejecting AI would be a \"massive mistake\" for their careers.",
     "sources": [
      {
       "name": "The Telegraph (via Yahoo Finance)",

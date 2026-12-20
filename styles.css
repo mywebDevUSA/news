@@ -44,4 +44,25 @@ main{padding:24px 0 40px}
 .src{margin-top:auto;padding-top:6px;font-weight:700;font-size:15px;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
 .src:hover span{text-decoration:underline}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:32px;color:var(--slate)}
-footer{color:var(--slate);font-size:14px;padding-bottom:40px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:28px 0 40px;color:var(--slate);font-size:15px}
+footer p{margin:0}
+
+strong{font-weight:800;color:inherit}
+.card{position:relative}
+.card .row{padding-right:36px}
+.x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:999px;background:transparent;color:var(--slate);font-size:22px;line-height:1;cursor:pointer}
+.x:hover{background:var(--soft);color:var(--ink)}
+.actions{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.actions .src{margin-top:0;padding-top:0}
+.share{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;min-height:40px;font-weight:700;font-size:14px;cursor:pointer}
+.share:hover{border-color:var(--ink)}
+.sharemenu{position:absolute;z-index:20;min-width:190px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:6px;display:grid}
+.sharemenu[hidden]{display:none}
+.sharemenu a,.sharemenu button{display:block;text-align:left;padding:10px 12px;border-radius:8px;text-decoration:none;border:0;background:transparent;font-size:15px;font-weight:600;cursor:pointer;min-height:40px}
+.sharemenu a:hover,.sharemenu button:hover,.sharemenu a:focus-visible,.sharemenu button:focus-visible{background:var(--soft)}
+.intro .signoff{font-weight:700;padding-top:4px}
+.restore{text-align:center;margin:24px 0 0}
+.restore button{border:0;background:none;color:var(--slate);text-decoration:underline;font-size:15px;cursor:pointer;padding:8px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:30;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-weight:600;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:calc(100vw - 32px)}
+.toast button{margin-left:10px;border:0;background:var(--yel);color:var(--yel-ink);border-radius:8px;padding:6px 12px;font-weight:800;cursor:pointer}
+.card.hl{outline:3px solid var(--yel);outline-offset:2px}
