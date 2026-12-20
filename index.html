@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI in higher education news</title>
+<meta name="description" content="News about AI in colleges and universities, with tools that are free for .edu accounts first.">
+<meta name="theme-color" content="#ffd84a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>AI in higher education</h1>
+    <p class="meta" id="meta">Loading the latest stories…</p>
+    <div class="bar">
+      <div class="chips" id="chips" role="group" aria-label="Filter stories"></div>
+      <label class="search"><span class="sr">Search stories</span><input id="q" type="search" placeholder="Search stories or tools" autocomplete="off"></label>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="lead" aria-label="Top story"></section>
+  <section class="grid" id="grid" aria-label="Stories" aria-live="polite"></section>
+</main>
+<footer class="wrap">
+  <p>Summaries link to the original reporting. Check each offer's terms at the source before signing up.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

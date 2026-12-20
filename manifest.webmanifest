@@ -1,0 +1,9 @@
+{
+  "name": "AI in higher education news",
+  "short_name": "AI Higher Ed",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffd84a",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

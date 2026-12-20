@@ -1,0 +1,12 @@
+{
+  "name": "ai-higher-ed-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "News about AI in higher education, with tools that are free for .edu accounts first.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "update": "node scripts/update-news.mjs",
+    "preview": "npx --yes serve ."
+  }
+}

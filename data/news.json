@@ -1,0 +1,178 @@
+{
+ "updatedAt": "2026-12-18T22:55:00Z",
+ "items": [
+  {
+   "addedAt": 1797634500000,
+   "category": "policy",
+   "date": "2026-12-16",
+   "source": "Inside Higher Ed",
+   "summary": "Chancellor John King says the new expectations aim to keep core academic skills intact while preparing students for jobs that assume AI skills.",
+   "title": "SUNY sets systemwide rules to protect learning as AI spreads",
+   "tools": [],
+   "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
+   "id": "suny-expectations",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-12-16",
+   "freeEdu": true,
+   "offer": "Free for UVA accounts starting Jan. 5",
+   "source": "C-VILLE Weekly",
+   "summary": "The university is adding chatbots, agents and coding tools for everyone and says vendors can't train on its users' prompts or files. Some on campus worry it's arriving with little training.",
+   "title": "UVA opens ChatGPT Edu to all students, faculty and staff on Jan. 5",
+   "tools": [
+    "ChatGPT Edu"
+   ],
+   "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access",
+   "id": "uva-chatgpt-edu",
+   "curated": true
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-12-15",
+   "source": "Stanford University IT",
+   "summary": "University IT lists what's new across ChatGPT Edu, Gemini Enterprise and Claude for Education, including newer models now in the pickers.",
+   "title": "Stanford's campus AI tools get December model updates",
+   "tools": [
+    "ChatGPT Edu",
+    "Gemini Enterprise",
+    "Claude for Education"
+   ],
+   "url": "https://uit.stanford.edu/news/stanford-ai-tools-december-2026-platform-updates",
+   "id": "stanford-dec-updates",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "research",
+   "date": "2026-12-14",
+   "source": "eCampus News",
+   "summary": "An analysis pulls together recent surveys: nearly all students now use AI, including for graded work, while campus guidance and support lag behind.",
+   "title": "Colleges are adopting AI faster than they can manage it",
+   "tools": [],
+   "url": "https://www.ecampusnews.com/ai-in-education/2026/12/14/colleges-are-adopting-ai-faster-than-they-can-manage-it/",
+   "id": "colleges-outpaced",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "policy",
+   "date": "2026-12-09",
+   "source": "Inside Higher Ed",
+   "summary": "Grants to 35 institutions will fund work on AI in curricula, ethics, IT infrastructure and faculty development. A separate AAUP report finds many faculty use AI only reluctantly.",
+   "title": "Indiana colleges get nearly $292 million to explore AI",
+   "tools": [],
+   "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai",
+   "id": "indiana-grants",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "policy",
+   "date": "2026-12-06",
+   "freeEdu": true,
+   "offer": "Free for Korean university students from March 2027",
+   "source": "Korea JoongAng Daily",
+   "summary": "Starting with the March 2027 semester, a government-funded program run through university consortiums will cover generative AI subscriptions so students don't pay out of pocket.",
+   "title": "South Korea will pay for college students' AI subscriptions",
+   "tools": [],
+   "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901",
+   "id": "korea-free-ai",
+   "curated": true
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-12-04",
+   "source": "Microsoft 365 Message Center",
+   "summary": "Microsoft is making the tutoring agent the default in Copilot Chat for higher-education tenants. Students can dismiss it, and campus admins can turn it off or lock it on.",
+   "title": "Copilot now opens in its Study and Learn tutor for college students",
+   "tools": [
+    "Microsoft Copilot",
+    "Study and Learn"
+   ],
+   "url": "https://mc.merill.net/message/MC1579695",
+   "id": "ms-study-learn-higher-ed",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-12-03",
+   "freeEdu": true,
+   "offer": "Free for Stanford accounts through summer 2027",
+   "source": "The Stanford Daily",
+   "summary": "Faculty, students and staff can use all three tools at no cost through summer 2027. About 15,000 students have tried them so far, though some on campus question the deals.",
+   "title": "Stanford gives everyone on campus free ChatGPT Edu, Gemini and Claude",
+   "tools": [
+    "ChatGPT Edu",
+    "Gemini Enterprise",
+    "Claude"
+   ],
+   "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships/",
+   "id": "stanford-three-tools",
+   "curated": true
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-11-23",
+   "freeEdu": true,
+   "offer": "Free for UC accounts through Dec 2027",
+   "source": "The Daily Californian",
+   "summary": "A one-year, $1.2 million agreement covers students, faculty and staff from December 2026 to December 2027, with AI literacy workshops included. Faculty leaders say they weren't consulted enough.",
+   "title": "All 10 UC campuses get free ChatGPT Edu and Codex",
+   "tools": [
+    "ChatGPT Edu",
+    "Codex"
+   ],
+   "url": "https://www.dailycal.org/news/uc/uc-expands-1-2m-partnership-with-openai-offers-free-chatgpt-edu-to-students-and-staff/article_7d319690-0e8d-41b1-ba72-ec3669fb3a1d.html",
+   "id": "uc-chatgpt-edu",
+   "curated": true
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "research",
+   "date": "2026-11-12",
+   "source": "Inside Higher Ed",
+   "summary": "Built from thousands of development and learning studies, the tool suggests when AI use may help or hurt learning, including for college students.",
+   "title": "Harvard-linked researchers release an AI guidance-by-age matrix",
+   "tools": [],
+   "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/11/12/new-ai-learning-matrix-brings-nuance-wild",
+   "id": "ai-guidance-matrix",
+   "curated": true,
+   "freeEdu": false,
+   "offer": ""
+  },
+  {
+   "addedAt": 1797634500000,
+   "category": "tools",
+   "date": "2026-08-19",
+   "freeEdu": true,
+   "offer": "Free for 12 months · redeem by Dec 31, 2026",
+   "source": "Google",
+   "summary": "Eligible US college students 18 and older get 12 months of Google AI Pro, normally $19.99 a month, including higher Gemini limits and extra storage. Students verify enrollment with SheerID and must add a payment method. The plan renews at full price unless canceled.",
+   "title": "Last call: a free year of Google AI Pro for US college students",
+   "tools": [
+    "Google AI Pro",
+    "Gemini"
+   ],
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+   "id": "google-ai-pro-students",
+   "curated": true
+  }
+ ]
+}

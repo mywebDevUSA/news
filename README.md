@@ -1,0 +1,97 @@
+# AI in higher education news
+
+A small web app that shows news about AI in colleges and universities as cards, each linking to the original article. AI tools that are free with a .edu or university account come first and get a yellow **Free with .edu** badge. Readers can filter by Free for .edu, Campus AI tools, Research and Policy, and search by keyword.
+
+It's a static site: plain HTML, CSS and JavaScript with no build step and no server code. Stories live in `data/news.json`. A small script (`scripts/update-news.mjs`) adds new stories from Google News, and a GitHub Actions workflow runs it every weekday morning.
+
+## What's in the folder
+
+| File | What it does |
+|---|---|
+| `index.html`, `styles.css`, `app.js` | The app itself |
+| `data/news.json` | The stories (starts with 11 hand-picked ones) |
+| `scripts/update-news.mjs` | Finds new stories and adds them to `news.json` |
+| `scripts/config.mjs` | Search terms, extra RSS feeds and how long to keep stories |
+| `.github/workflows/update-news.yml` | Runs the updater on GitHub every weekday at 6:17 AM Arizona time |
+| `favicon.svg`, `manifest.webmanifest` | Icon, and lets people add the app to a phone's home screen |
+
+## Preview it on your computer
+
+The page loads `data/news.json`, so it has to be opened through a web server, not by double-clicking `index.html`. From this folder, run one of these:
+
+```
+npx serve .
+```
+or
+```
+python3 -m http.server 8000
+```
+
+Then open the address it prints (for example http://localhost:8000).
+
+## Host it
+
+### Option A: GitHub Pages (free, and the news updates itself)
+
+1. Create a new repository on GitHub and upload everything in this folder, including the hidden `.github` folder. On a Mac, press Cmd+Shift+. in Finder to show it.
+2. In the repository, go to **Settings → Pages**. Under "Build and deployment," choose **Deploy from a branch**, pick `main` and `/ (root)`, and save.
+3. Go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, and save. This lets the updater save new stories.
+4. To test it, open the **Actions** tab, choose **Update news**, and click **Run workflow**.
+
+Your site will be at `https://<your-username>.github.io/<repository-name>/`. After that it updates itself every weekday morning.
+
+### Option B: Netlify, Vercel or Cloudflare Pages
+
+Put the folder in a GitHub repository (step 1 above) and connect the repository to the service. No build command is needed, and the publish directory is the root folder. The GitHub workflow still adds new stories, and the service redeploys after each one.
+
+### Option C: Your own web server
+
+Copy the files to the server. To keep the news current, run the updater once a day with cron (needs Node 18 or newer):
+
+```
+17 6 * * 1-5  cd /path/to/ai-higher-ed-news && node scripts/update-news.mjs
+```
+
+## Changing what it collects
+
+Edit `scripts/config.mjs`:
+
+- **`QUERIES`**: the Google News searches. Free-for-.edu and campus-wide deals come first.
+- **`FEEDS`**: any extra RSS feeds you want included.
+- **`FREE`**: the phrases that earn the Free with .edu badge.
+- **`KEEP_DAYS`** and **`MAX_STORIES`**: how long stories stay and how many are kept.
+
+To see what a run would add without changing anything:
+
+```
+node scripts/update-news.mjs --dry-run
+```
+
+## Adding a story by hand
+
+Add an entry to `items` in `data/news.json`:
+
+```json
+{
+  "id": "short-unique-id",
+  "title": "Headline",
+  "summary": "One or two sentences.",
+  "category": "tools",
+  "freeEdu": true,
+  "offer": "Free for 12 months · redeem by Dec 31, 2026",
+  "tools": ["Tool name"],
+  "date": "2026-12-19",
+  "source": "Outlet name",
+  "url": "https://...",
+  "addedAt": 0,
+  "curated": true
+}
+```
+
+`category` is `tools`, `research` or `policy`. Hand-added stories marked `"curated": true` that are free with .edu stay in the feed even after `KEEP_DAYS`, until you remove them.
+
+## Good to know
+
+- **Automatic stories are less polished than hand-picked ones.** The updater sorts and badges stories by keywords, so now and then a story may be miscategorized. Automatic stories also show the outlet's headline, usually without a summary or an "offer" line. Always check an offer's terms at the source.
+- **Links from automatic stories open through Google News**, which forwards readers to the original article.
+- **Google News could change or limit its RSS search.** If stories stop arriving, check the **Actions** tab on GitHub for errors, or add other feeds in `FEEDS`.
