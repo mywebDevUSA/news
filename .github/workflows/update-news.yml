@@ -3,6 +3,7 @@ name: Update news
 on:
   schedule:
     - cron: "7 5 * * 1-5"     # 12:07 AM Eastern (1:07 AM during daylight time), weekdays; runs before the Claude briefing
+    - cron: "7 19 * * 0-4"    # 2:07 PM Eastern (3:07 PM during daylight time), Sun-Thu; runs before the evening Claude briefing for Asia and Australia
   workflow_dispatch:           # adds a "Run workflow" button on GitHub
 
 permissions:

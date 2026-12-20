@@ -14,7 +14,7 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | `data/news.json` | The stories (starts with 11 hand-picked ones) |
 | `scripts/update-news.mjs` | Finds new stories and adds them to `news.json` |
 | `scripts/config.mjs` | Search terms, extra RSS feeds and how long to keep stories |
-| `.github/workflows/update-news.yml` | Runs the updater on GitHub every weekday just after midnight Eastern time |
+| `.github/workflows/update-news.yml` | Runs the updater on GitHub just after midnight Eastern on weekdays, and mid-afternoon Eastern Sunday through Thursday |
 | `favicon.svg`, `manifest.webmanifest` | Icon, and lets people add the app to a phone's home screen |
 
 ## Preview it on your computer
@@ -58,7 +58,7 @@ Copy the files to the server. To keep the news current, run the updater once a d
 
 ## Who writes the briefing and notes
 
-The GitHub updater runs at 12:07 AM Eastern time (1:07 AM during daylight saving time) on weekdays, and a Claude scheduled task runs at 1:41 AM Eastern, so a fresh briefing is up before morning in Europe and the Americas. The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
+The GitHub updater runs at 12:07 AM Eastern time (1:07 AM during daylight saving time) on weekdays, and a Claude scheduled task runs at 1:41 AM Eastern, so a fresh briefing is up before morning in Europe and the Americas. A second edition runs Sunday through Thursday afternoons: GitHub pulls headlines at 2:07 PM Eastern (3:07 PM during daylight saving time) and Claude updates the briefing at 3:41 PM Eastern, in time for morning readers in Asia and Australia. The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
 
 ## Changing what it collects
 
