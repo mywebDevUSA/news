@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T20:46:30Z",
+ "updatedAt": "2026-12-20T20:51:04Z",
  "items": [
   {
    "id": "controversial-decision-by-a-sydney-university-to-allow-df0940",
@@ -10,8 +10,8 @@
    "offer": "",
    "tools": [],
    "date": "2026-12-20",
-   "source": "The Age",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkU5cGIzTUtnbWVDNkRVLVNJU2ptQ2Nud2NaZnpuRlNFUFhIVHgyUW5wNlBkS3REWU5USVNMT010TEFOMWxlUzB1WXhpb2dhMnlWZlBaOFM2LXJvY0RqbUZOeEQyY3ItM1dnTmhpSnExZzlVQVhHanJpNU4yQ2gyWHVNM2dYczd3aXRRamE4ODhVN3NkVXNWWHJid3RSMl9ZTFdleUFLV1h0N1U2UHRIQUd1Vl90YXJfX3c1S3RXWmJKNzNRanFZ?oc=5",
+   "source": "The Sydney Morning Herald",
+   "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html",
    "addedAt": 1797799590004,
    "curated": true,
    "whyItMatters": "Using AI in marking is one of the most sensitive choices a university can make. It's a test case for questions instructors everywhere face: being transparent with students, checking accuracy, and staying accountable for grades.",
@@ -101,17 +101,17 @@
   },
   {
    "id": "faculty-senate-endorses-university-wide-ai-principles-64dca5",
-   "title": "Faculty Senate Endorses University-Wide AI Principles",
-   "summary": "",
+   "title": "Georgetown Faculty Senate endorses university-wide AI principles",
+   "summary": "Georgetown's Faculty Senate voted 43-0, with six abstentions, on Dec. 17 to endorse six AI principles, including 'seek productive friction' and 'foster personal integrity'. They will guide an operational framework due next semester, with clear AI guidelines expected before fall 2027.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
    "tools": [],
    "date": "2026-12-18",
    "source": "The Hoya",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGU5MktfbGE0QkZLZ05vMEJCdk1aVDlLa0tLRWQ1UXRobHQxb1NNRzBWeXpEalFFTWtzVGw4eVFKaGtNSWNSb1hrNGxfa1Vsd1FrMjhfd3RQX1ZfVU1qbnZCMk1iaTlzWVZIUnRiU0hrYl9fOTVyRXk4UWJ0cUlPdnhTLV9rZw?oc=5",
+   "url": "https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/",
    "addedAt": 1797791303030,
-   "curated": false,
+   "curated": true,
    "whyItMatters": "Principles endorsed by faculty carry weight in how campus AI rules get written. It's a model for institutions where faculty want a say in AI policy rather than leaving it to administrators or vendors.",
    "forInstructors": true
   },
@@ -450,7 +450,7 @@
  ],
  "intro": {
   "date": "2026-12-20",
-  "publishedAt": "2026-12-20T20:46:30Z",
+  "publishedAt": "2026-12-20T20:51:04Z",
   "title": "Free campus AI nears as universities rethink AI in marking",
   "paragraphs": [
    {
@@ -471,19 +471,19 @@
     ]
    },
    {
-    "text": "Assessment rules are shifting. Western Sydney University in Australia now lets AI take part in marking all types of assignments, with academic staff keeping the final say, a move the National Tertiary Education Union criticised. In the Netherlands, Radboud University asked course teams to define what students must be able to do without AI, ahead of degree-wide reviews starting in January 2027. Security remains a concern too: TU Delft disclosed that hackers it suspects of being state-backed stole research data.",
+    "text": "Assessment rules are shifting. Western Sydney University in Australia now lets AI take part in marking all types of assignments, with academic staff keeping the final say, a move the National Tertiary Education Union criticised. In the Netherlands, Radboud University asked course teams to define what students must be able to do without AI, ahead of degree-wide reviews starting in January 2027. Security remains a concern too: Hong Kong Shue Yan University reported its second breach this month, exposing names and contact details linked to more than 7,700 accounts in its online form system, and notified police and the privacy commissioner.",
     "sources": [
      {
-      "name": "N Globe (citing The Sydney Morning Herald)",
-      "url": "https://nglobenews.com/en/article/australia-western-sydney-university-ai-marking-all-assignments-union-2026-12-20"
+      "name": "The Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
      },
      {
       "name": "EdTech Innovation Hub",
       "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai"
      },
      {
-      "name": "NL Times",
-      "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor"
+      "name": "Dimsum Daily",
+      "url": "https://www.dimsumdaily.hk/personal-data-of-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-eform-cyberattack/"
      }
     ]
    },
