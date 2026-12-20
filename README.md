@@ -14,7 +14,7 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | `data/news.json` | The stories (starts with 11 hand-picked ones) |
 | `scripts/update-news.mjs` | Finds new stories and adds them to `news.json` |
 | `scripts/config.mjs` | Search terms, extra RSS feeds and how long to keep stories |
-| `.github/workflows/update-news.yml` | Runs the updater on GitHub every weekday at 6:17 AM Arizona time |
+| `.github/workflows/update-news.yml` | Runs the updater on GitHub every weekday just after midnight Eastern time |
 | `favicon.svg`, `manifest.webmanifest` | Icon, and lets people add the app to a phone's home screen |
 
 ## Preview it on your computer
@@ -40,6 +40,8 @@ Then open the address it prints (for example http://localhost:8000).
 3. Go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, and save. This lets the updater save new stories.
 4. To test it, open the **Actions** tab, choose **Update news**, and click **Run workflow**.
 
+Dates on the site are shown in each reader's own time zone ("Today's briefing · published 7:41 AM", "2 hours ago").
+
 Your site will be at `https://<your-username>.github.io/<repository-name>/`. After that it updates itself every weekday morning.
 
 ### Option B: Netlify, Vercel or Cloudflare Pages
@@ -51,12 +53,12 @@ Put the folder in a GitHub repository (step 1 above) and connect the repository 
 Copy the files to the server. To keep the news current, run the updater once a day with cron (needs Node 18 or newer):
 
 ```
-17 6 * * 1-5  cd /path/to/ai-higher-ed-news && node scripts/update-news.mjs
+7 0 * * 1-5  cd /path/to/ai-higher-ed-news && node scripts/update-news.mjs
 ```
 
 ## Who writes the briefing and notes
 
-A Claude scheduled task runs each weekday morning after the GitHub updater. It reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
+The GitHub updater runs at 12:07 AM Eastern time (1:07 AM during daylight saving time) on weekdays, and a Claude scheduled task runs at 1:41 AM Eastern, so a fresh briefing is up before morning in Europe and the Americas. The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
 
 ## Changing what it collects
 

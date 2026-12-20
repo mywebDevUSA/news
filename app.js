@@ -17,6 +17,39 @@
     return m ? new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString(undefined, opts) : "";
   };
 
+  // Dates and times are shown relative to the reader's own clock and time zone,
+  // so the page reads as current wherever it's opened.
+  const rtf = (() => { try { return new Intl.RelativeTimeFormat(undefined, { numeric: "auto" }); } catch (e) { return null; } })();
+  const localDay = d => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? new Date(+m[1], m[2] - 1, +m[3]) : null; };
+  const startOfToday = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+  const daysAgo = day => Math.round((startOfToday() - day) / 864e5);
+  const cardDate = d => {
+    const day = localDay(d);
+    if (!day) return "";
+    const n = daysAgo(day);
+    return rtf && n >= 0 && n < 7 ? rtf.format(-n, "day") : fmt(d);
+  };
+  const timeAgo = iso => {
+    const t = new Date(iso);
+    if (isNaN(t) || !rtf) return "";
+    const mins = Math.round((Date.now() - t) / 6e4);
+    if (mins < 1) return rtf.format(0, "minute");
+    if (mins < 60) return rtf.format(-mins, "minute");
+    if (mins < 60 * 24) return rtf.format(-Math.round(mins / 60), "hour");
+    return rtf.format(-Math.round(mins / 1440), "day");
+  };
+  const fullLocal = iso => { const t = new Date(iso); return isNaN(t) ? "" : t.toLocaleString(undefined, { dateStyle: "full", timeStyle: "short" }); };
+  function introLabel() {
+    const pub = intro.publishedAt ? new Date(intro.publishedAt) : null;
+    if (pub && !isNaN(pub)) {
+      const n = daysAgo(new Date(pub.getFullYear(), pub.getMonth(), pub.getDate()));
+      const day = n === 0 ? "Today's briefing" : n === 1 ? "Yesterday's briefing"
+        : `Briefing from ${pub.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}`;
+      return `${day} · published ${pub.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}`;
+    }
+    return intro.date ? `Briefing for ${fmt(intro.date, { weekday: "long", month: "long", day: "numeric" })}` : "Today's briefing";
+  }
+
   // Free-for-.edu first everywhere. In the Campus AI tools tab, tools that help instructors come next.
   const rank = i => {
     if (i.freeEdu) return 0;
@@ -35,7 +68,7 @@
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
     const u = safeUrl(i.url);
     return `<article class="card">
-      <div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date">${esc(fmt(i.date))}</span></div>
+      <div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.offer ? `<div class="offer">${esc(i.offer)}</div>` : ""}
       <h3>${esc(i.title)}</h3>
       ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
@@ -50,7 +83,7 @@
     if (!paras.length || filter !== "all" || query) { el.hidden = true; return; }
     el.hidden = false;
     el.innerHTML = `
-      <p class="kicker">${esc(intro.date ? `Briefing for ${fmt(intro.date, { weekday: "long", month: "long", day: "numeric" })}` : "Today's briefing")}</p>
+      <p class="kicker"${intro.publishedAt ? ` title="${esc(fullLocal(intro.publishedAt))}"` : ""}>${esc(introLabel())}</p>
       ${intro.title ? `<h2>${esc(intro.title)}</h2>` : ""}
       ${paras.map(p => {
         const srcs = (p.sources || []).filter(s => safeUrl(s.url));
@@ -67,9 +100,10 @@
   }
 
   function setMeta() {
-    const d = updatedAt ? new Date(updatedAt) : null;
-    $("meta").textContent = `${items.length} stories · Free-for-.edu tools first` +
-      (d && !isNaN(d) ? ` · Updated ${d.toLocaleDateString(undefined, { month: "short", day: "numeric" })}` : "");
+    const ago = updatedAt ? timeAgo(updatedAt) : "";
+    const el = $("meta");
+    el.textContent = `${items.length} stories · Free-for-.edu tools first` + (ago ? ` · Updated ${ago}` : "");
+    el.title = updatedAt ? fullLocal(updatedAt) : "";
   }
 
   $("chips").addEventListener("click", e => {
@@ -82,19 +116,32 @@
   $("q").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); render(); });
   addEventListener("pagehide", () => { try { localStorage.setItem("seenAt", String(Date.now())); } catch (e) {} });
 
+  let lastLoad = 0;
+  function load() {
+    lastLoad = Date.now();
+    return fetch("data/news.json", { cache: "no-cache" })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(data => {
+        items = (data.items || []).filter(i => i && i.title);
+        intro = data.intro || null;
+        updatedAt = data.updatedAt || "";
+        setMeta();
+        render();
+      })
+      .catch(() => {
+        if (items.length) return;
+        $("meta").textContent = location.protocol === "file:"
+          ? "Open this through a web server to load stories (see README)."
+          : "Couldn't load stories right now. Try refreshing.";
+      });
+  }
+
   render();
-  fetch("data/news.json", { cache: "no-cache" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(data => {
-      items = (data.items || []).filter(i => i && i.title);
-      intro = data.intro || null;
-      updatedAt = data.updatedAt || "";
-      setMeta();
-      render();
-    })
-    .catch(() => {
-      $("meta").textContent = location.protocol === "file:"
-        ? "Open this through a web server to load stories (see README)."
-        : "Couldn't load stories right now. Try refreshing.";
-    });
+  load();
+  // Keep "2 hours ago" labels current, and fetch the latest stories when a reader
+  // comes back to a tab that has been open for a while.
+  setInterval(() => { if (items.length && !document.hidden) { setMeta(); render(); } }, 60000);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && Date.now() - lastLoad > 30 * 60000) load();
+  });
 })();
