@@ -32,7 +32,7 @@ main{padding:24px 0 40px}
 .why p{margin:0;font-size:15px;color:var(--ink)}
 .tag.teach{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
-.card{background:var(--card);border:2px solid var(--yel);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--yel);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .card h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
 .card p{margin:0;color:var(--slate);font-size:15.5px}
 .row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:13px}
