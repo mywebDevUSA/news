@@ -11,6 +11,7 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | File | What it does |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | The app itself |
+| `assets/icons/` | The seven icons (five topic icons plus Saved and Search). The page draws them from an inline copy (a "sprite") near the top of `index.html`; if you replace an icon file, update the sprite too |
 | `seasonal.js` | Date logic for the seasonal notes and the world-events line |
 | `data/seasonal-hooks.json` | The "This week on campus" notes and when each one shows |
 | `data/world-events.json` | The "Around the world" line (sports and other big events). **Refresh every year** |

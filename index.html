@@ -19,6 +19,17 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<!-- Icon sprite: copied from assets/icons/*.svg (artwork unchanged). Topic tiles use var(--accent); Saved and Search use currentColor. -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-freeForEdu" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" style="fill:var(--accent)" /><path d="M16 8L5.5 12.8L16 17.6L26.5 12.8L16 8Z" fill="#000000" /><path d="M10 15.6V20C10 22 12.5 23 16 23C19.5 23 22 22 22 20V15.6L16 18.4L10 15.6Z" fill="#000000" /><path d="M24 13.9V19.5" stroke="#000000" stroke-width="1.5" stroke-linecap="round" /><circle cx="24" cy="20.3" r="1.4" fill="#000000" /><circle cx="16" cy="12.8" r="1.2" fill="#ffffff" /></symbol>
+<symbol id="i-AItools" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" style="fill:var(--accent)" /><rect x="9" y="9" width="14" height="14" rx="2.5" fill="#000000" /><path d="M12 6.5V9 M16 6.5V9 M20 6.5V9 M12 23V25.5 M16 23V25.5 M20 23V25.5 M6.5 12H9 M6.5 16H9 M6.5 20H9 M23 12H25.5 M23 16H25.5 M23 20H25.5" stroke="#000000" stroke-width="1.5" stroke-linecap="round" /><path d="M16 11.8L10.8 14.2L16 16.6L21.2 14.2L16 11.8Z" fill="#ffffff" /><path d="M12.8 15.8V18.2C12.8 19.3 14.2 20 16 20C17.8 20 19.2 19.3 19.2 18.2V15.8L16 17.3L12.8 15.8Z" fill="#ffffff" /></symbol>
+<symbol id="i-research" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" style="fill:var(--accent)" /><rect x="9" y="24" width="14" height="2.5" rx="1" fill="#000000" /><path d="M17 24C21 22.5 22.8 18 21.6 14C20.8 11.6 19 10.8 17.4 11.3" stroke="#000000" stroke-width="2.5" stroke-linecap="round" fill="none" /><rect x="10" y="18.5" width="11" height="2" rx="0.8" fill="#000000" /><rect x="12.3" y="5" width="4.4" height="11.5" rx="1.2" fill="#000000" transform="rotate(30 14.5 10.75)" /><path d="M12.6 8.2L16.4 10.4" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" /></symbol>
+<symbol id="i-policy" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" style="fill:var(--accent)" /><path d="M8 6C6.9 6 6 6.9 6 8V24C6 25.1 6.9 26 8 26H24C25.1 26 26 25.1 26 24V12L20 6H8Z" fill="#000000" /><path d="M20 6V11C20 11.6 20.4 12 21 12H26L20 6Z" fill="#ffffff" /><rect x="9" y="9.5" width="8" height="1.5" rx="0.75" fill="#ffffff" /><rect x="9" y="13" width="9" height="1.5" rx="0.75" fill="#ffffff" /><circle cx="19.5" cy="19.5" r="4.5" fill="#ffffff" /><path d="M17.3 19.5L19 21.2L21.8 18.2" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /></symbol>
+<symbol id="i-careers" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" style="fill:var(--accent)" /><path d="M12.5 11.5V9C12.5 8.2 13.2 7.5 14 7.5H18C18.8 7.5 19.5 8.2 19.5 9V11.5" stroke="#000000" stroke-width="2" fill="none" /><rect x="6" y="11.5" width="20" height="13" rx="2.5" fill="#000000" /><rect x="14.5" y="11.5" width="3" height="2.2" rx="0.6" fill="#ffffff" /><circle cx="21" cy="20" r="4" fill="#ffffff" /><path d="M21 22.5V17.5 M18.8 19.7L21 17.5L23.2 19.7" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /></symbol>
+<symbol id="i-search" viewBox="5 5 22 22"><circle cx="14" cy="14" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5" /><path d="M19 19L25 25" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" /><path d="M11 12.5H17 M11 15.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></symbol>
+<mask id="i-saved-star" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32"><rect width="32" height="32" fill="#fff"/><path d="M16.00 9.00 L17.12 11.86 L20.18 12.04 L17.81 13.99 L18.59 16.96 L16.00 15.30 L13.41 16.96 L14.19 13.99 L11.82 12.04 L14.88 11.86Z" fill="#000" stroke="#000" stroke-width="0.6" stroke-linejoin="round" /></mask>
+<symbol id="i-saved" viewBox="6 6 20 20"><path d="M10.5 6H21.5C22.6 6 23.5 6.9 23.5 8V26L16 21.5L8.5 26V8C8.5 6.9 9.4 6 10.5 6Z" fill="currentColor"  mask="url(#i-saved-star)"/></symbol>
+</defs></svg>
 <header>
   <div class="wrap">
     <div class="toprow">
@@ -28,7 +39,7 @@
     <p class="meta" id="meta">Loading the latest stories…</p>
     <div class="bar">
       <div class="chips" id="chips" role="group" aria-label="Filter stories"></div>
-      <label class="search"><span class="sr">Search stories</span><input id="q" type="search" placeholder="Search stories or tools" autocomplete="off"></label>
+      <label class="search"><svg class="uicon" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><span class="sr">Search stories</span><input id="q" type="search" placeholder="Search stories or tools" autocomplete="off"></label>
     </div>
   </div>
 </header>

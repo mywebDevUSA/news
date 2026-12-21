@@ -15,6 +15,24 @@
   } catch (e) {}
   if (!CATS.some(([k]) => k === filter)) filter = "all";
 
+  // ---------- icons (inline sprite in index.html, copied from assets/icons) ----------
+  // One place to map topics to icons. Keys are the topic keys used by the tabs:
+  //   free = "Free for .edu", tools = "Campus AI tools", research, policy, careers.
+  const TOPIC_ICONS = { free: "freeForEdu", tools: "AItools", research: "research", policy: "policy", careers: "careers" };
+  const DEV = /^(localhost|127\.0\.0\.1)$|^dev--/.test(location.hostname);
+  const missingIcon = new Set();
+  const svgUse = (id, cls) => `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="#i-${id}"/></svg>`;
+  function topicIcon(topic, cls = "ticon") {
+    const id = TOPIC_ICONS[topic];
+    if (!id) {
+      if (DEV && topic && !missingIcon.has(topic)) { missingIcon.add(topic); console.info(`[icons] no icon for topic "${topic}"`); }
+      return "";
+    }
+    return svgUse(id, cls);
+  }
+  // A story's primary topic: free-for-.edu offers first, otherwise its category.
+  const primaryTopic = i => (i.freeEdu ? "free" : i.category);
+
   // ---------- seasonal hooks and world events (state) ----------
   const S = window.Seasonal;
   let hooksData = { hooks: [], fallback: null }, eventsData = [];
@@ -113,7 +131,7 @@
     const u = safeUrl(i.url);
     return `<article class="card" id="story-${esc(i.id)}">
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
-      <div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
+      <div class="row">${i.freeEdu ? `<span class="topic">${topicIcon("free")}<span class="tag free">Free with .edu</span></span>` : `<span class="topic">${topicIcon(i.category)}<span class="tag">${esc(LABEL[i.category] || "News")}</span></span>`}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${i.freeEdu ? `<span class="tag">${esc(LABEL[i.category] || "News")}</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
       <h3>${esc(plain(i.title))}</h3>
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
@@ -121,7 +139,7 @@
       <div class="actions">
         ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>Read at ${esc(i.source || "source")}</span> →</a>` : "<span></span>"}
         <span class="btns">
-          <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${isSaved(i.id) ? "Saved" : "Save"}</button>
+          <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
         </span>
       </div>
@@ -134,7 +152,7 @@
     return `
       <div class="introtop">
         <p class="kicker"${b.publishedAt ? ` title="${esc(fullLocal(b.publishedAt))}"` : ""}>${esc(inSaved ? savedBriefingLabel(b) : introLabel())}</p>
-        <button type="button" class="save on-yel" data-save-briefing="${esc(key)}" aria-pressed="${on}">${on ? "Saved" : "Save briefing"}</button>
+        <button type="button" class="save on-accent" data-save-briefing="${esc(key)}" aria-pressed="${on}">${on ? "Saved" : "Save briefing"}</button>
       </div>
       ${b.title ? `<h2>${esc(b.title)}</h2>` : ""}
       ${paras.map(p => {
@@ -234,7 +252,7 @@
     renderHooks();
     $("hookview").hidden = !hookView;
     $("chips").innerHTML = CATS.map(([k, l]) =>
-      `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${l}<span class="n">${k === "saved" ? saved.length : items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
+      `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${k === "saved" ? svgUse("saved", "uicon") : k === "all" ? "" : topicIcon(k, "cicon")}<span>${l}</span><span class="n">${k === "saved" ? saved.length : items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
     renderIntro();
     if (hookView) { $("intro").hidden = true; renderHookView(); return; }
     if (filter === "saved") { renderSaved(); return; }
