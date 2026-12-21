@@ -27,8 +27,8 @@ main{padding:24px 0 40px}
 .intro p{margin:0;font-size:17px;line-height:1.6;max-width:72ch}
 .intro .srcs{font-size:14px;font-weight:600;white-space:normal}
 .intro .srcs a{color:var(--yel-ink);text-underline-offset:3px}
-.why{background:var(--soft);border-radius:10px;padding:10px 12px;border-top:1px solid var(--yel);border-bottom:1px solid var(--yel)}
-.why h4{margin:0 0 4px;font-size:14px;font-weight:800}
+.why{background:var(--soft);border-radius:10px;padding:10px 12px}
+.why h4{margin:0 0 6px;padding:3px 0;font-size:14px;font-weight:800;border-top:1px solid var(--yel);border-bottom:1px solid var(--yel)}
 .why p{margin:0;font-size:15px;color:var(--ink)}
 .tag.teach{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
