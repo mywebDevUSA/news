@@ -2,7 +2,7 @@
 
 A small web app that shows news about AI in colleges and universities as cards, each linking to the original article. AI tools that are free with a .edu or university account come first and get a yellow **Free with .edu** badge. Readers can filter by Free for .edu, Campus AI tools, Research and Policy, and search by keyword.
 
-Each day starts with a **briefing**: a short intro that ties the week's big news to what's happening in higher-ed AI, followed by notes on campus security and policy and on students entering the workplace. Every card has a **Why it matters** note for professors and students. The **Campus AI tools** tab puts tools that help instructors first (marked **For instructors**), and a **Careers** tab collects stories about AI and jobs.
+Each day starts with a **briefing**: a short intro on the most important higher-ed AI news, followed by notes on campus security and policy and on students entering the workplace. Every card has a **Why it matters** note for professors and students. The **Campus AI tools** tab puts tools that help instructors first (marked **For instructors**), and a **Careers** tab collects stories about AI and jobs.
 
 It's a static site: plain HTML, CSS and JavaScript with no build step and no server code. Stories live in `data/news.json`. A small script (`scripts/update-news.mjs`) adds new stories from Google News, and a GitHub Actions workflow runs it every weekday morning.
 
