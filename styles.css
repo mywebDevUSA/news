@@ -28,11 +28,11 @@ main{padding:24px 0 40px}
 .intro .srcs{font-size:14px;font-weight:600;white-space:normal}
 .intro .srcs a{color:var(--yel-ink);text-underline-offset:3px}
 .why{background:var(--soft);border-radius:10px;padding:10px 12px}
-.why h4{margin:0 0 6px;padding:3px 0;font-size:14px;font-weight:800;border-top:1px solid var(--yel);border-bottom:1px solid var(--yel)}
+.why h4{margin:0 0 6px;padding:2px 0;width:fit-content;font-size:14px;font-weight:800;border-top:2px solid var(--yel);border-bottom:2px solid var(--yel)}
 .why p{margin:0;font-size:15px;color:var(--ink)}
 .tag.teach{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--yel);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
 .card h3{font-family:var(--font-headline);font-size:21px;line-height:1.22;margin:0;font-weight:600}
 .card p{margin:0;color:var(--slate);font-size:15.5px}
 .row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:13px}
