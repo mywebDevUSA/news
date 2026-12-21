@@ -1,10 +1,29 @@
 {
- "updatedAt": "2026-12-20T20:51:04Z",
+ "updatedAt": "2026-12-21T07:00:59Z",
  "items": [
+  {
+   "id": "google-ai-plus-singapore-students",
+   "title": "Singapore college students can claim a free year of Google AI Plus until Dec. 31",
+   "summary": "Google is giving eligible **college and university students in Singapore** aged 18 and over **12 months of Google AI Plus** at no cost, including students whose 2025 AI Pro trial has ended. Sign-up requires **a valid payment method**, and the plan then renews at **S$6.98 a month** unless canceled.",
+   "whyItMatters": "It's one of several **country-specific student offers** Google is running, and the **Dec. 31 deadline** is close. Instructors in Singapore can expect more students to have **Gemini's study tools** in spring, and students should set a reminder to cancel if they don't want to pay after a year.",
+   "category": "tools",
+   "freeEdu": true,
+   "forInstructors": false,
+   "offer": "Free for **12 months** for Singapore college students 18+ · redeem by **Dec. 31, 2026** · payment method required, renews at S$6.98/month",
+   "tools": [
+    "Google AI Plus",
+    "Gemini"
+   ],
+   "date": "2026-12-21",
+   "source": "HardwareZone Singapore",
+   "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026",
+   "addedAt": 1797836459002,
+   "curated": true
+  },
   {
    "id": "controversial-decision-by-a-sydney-university-to-allow-df0940",
    "title": "Western Sydney University allows AI in grading for all assignment types",
-   "summary": "Western Sydney University in Australia now permits AI to help **grade every kind of assignment**, while saying academic staff remain responsible for **final grades and feedback**. The National Tertiary Education Union warned against work that is both produced and graded by AI.",
+   "summary": "**Western Sydney University** in Australia now permits AI to help **grade every kind of assignment**, while saying academic staff remain responsible for **final grades and feedback**. The **National Tertiary Education Union** warned against work that is both produced and graded by AI.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -20,8 +39,8 @@
   {
    "id": "canvas-release-2026-12-19",
    "title": "Canvas adds practice quizzes and makes Enhanced Rubrics the only rubric option",
-   "summary": "Instructure's Canvas release of Dec. 19 adds a Practice Quiz type in New Quizzes that gives scores and feedback without counting toward grades, plus bulk download of file-upload answers; both must be switched on by the institution. Enhanced Rubrics replaces classic rubrics, and Canvas's native Portfolio tool shuts down on Dec. 30.",
-   "whyItMatters": "Low-stakes practice quizzes are an easy way to give students feedback before exams, if your campus turns the feature on. Instructors who still use Canvas Portfolio should save that content before Dec. 30, and anyone used to classic rubrics will see a new interface next term.",
+   "summary": "Instructure's Canvas release of **Dec. 19** adds a **Practice Quiz** type in New Quizzes that gives scores and feedback without counting toward grades, plus bulk download of file-upload answers; both must be switched on by the institution. **Enhanced Rubrics** replaces classic rubrics, and Canvas's native **Portfolio tool shuts down on Dec. 30**.",
+   "whyItMatters": "**Low-stakes practice quizzes** are an easy way to give students feedback before exams, if your campus turns the feature on. Instructors who still use **Canvas Portfolio** should save that content **before Dec. 30**, and anyone used to classic rubrics will see a new interface next term.",
    "category": "tools",
    "freeEdu": false,
    "forInstructors": true,
@@ -38,23 +57,23 @@
   {
    "id": "ai-is-shrinking-entry-level-jobs-4-ways-515ea8",
    "title": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare",
-   "summary": "",
+   "summary": "In a Forbes column, business-school dean **Andrew Abela** cites Anthropic figures showing **junior technical hires fell from 27% to 9%** in a year. He urges students to **solve real problems**, work with people, aim high and **do the hard thinking themselves** rather than leaving it to AI.",
    "category": "careers",
    "freeEdu": false,
    "offer": "",
    "tools": [],
    "date": "2026-12-19",
    "source": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVJlak5ROWMxNlROY0dkSy1mcnJKOEhFQkEtY0VMQVRCWTZRZ1A2eEUwT05qUk9Mb1c4bEdKX1k3Wkt6dFVIeUFHT1NXSVJfMDRkNWtWdHdhMU1XR3V1cEVVSS1XY0liMHhiV1BVaUZSbERsNHZBSnJySC1lSlQzS0s0ZFVYZXRoYjhsbVBfLUszSkhONDM3UmhhRFdINXFDR3ZNNjBNZHgxR05qNjhnZ2poU2lLbWVoOVNPOXV3?oc=5",
-   "addedAt": 1797791303030,
-   "curated": false,
-   "whyItMatters": "Students are asking faculty and career centers how to prepare for a job market where AI absorbs routine entry-level work. Advice like this can shape how instructors build real-world, AI-aware projects into their courses.",
+   "url": "https://www.forbes.com/sites/andrewabela/2026/12/19/ai-is-shrinking-entry-level-jobs-4-ways-college-students-can-prepare/",
+   "addedAt": 1797836459002,
+   "curated": true,
+   "whyItMatters": "Students are asking faculty and **career centers** how to prepare for a job market where AI absorbs routine **entry-level work**. Advice like this can shape how instructors build **real-world, AI-aware projects** into their courses.",
    "forInstructors": false
   },
   {
    "id": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d",
    "title": "Reid Hoffman says it's ‘fashionable’ for college students to be anti-AI —and that it’s a ‘massive mistake’",
-   "summary": "On The a16z Show, LinkedIn co-founder Reid Hoffman said being anti-AI is socially fashionable among college students but a \"massive mistake,\" arguing they should learn to use AI to get ahead of peers who don't. Business Insider reported the remarks.",
+   "summary": "On The a16z Show, LinkedIn co-founder **Reid Hoffman** said being anti-AI is socially fashionable among college students but a **\"massive mistake,\"** arguing they should **learn to use AI** to get ahead of peers who don't. Business Insider reported the remarks.",
    "category": "careers",
    "freeEdu": false,
    "offer": "",
@@ -64,14 +83,14 @@
    "url": "https://uk.news.yahoo.com/reid-hoffman-says-fashionable-college-104101544.html",
    "addedAt": 1797799590004,
    "curated": true,
-   "whyItMatters": "Student skepticism about AI is real on many campuses. A prominent tech investor arguing that it will hurt their careers adds to the debate over how much AI skill-building belongs in the curriculum.",
+   "whyItMatters": "**Student skepticism about AI** is real on many campuses. A prominent tech investor arguing that it will **hurt their careers** adds to the debate over how much **AI skill-building** belongs in the curriculum.",
    "forInstructors": false
   },
   {
    "id": "uk-computing-grads-ai-jobs",
    "title": "UK computing graduates face a tougher entry-level market as AI coding tools spread",
-   "summary": "The Telegraph reports that UK graduate software-development vacancies on Indeed were down 20% from a year earlier in the week to Dec. 4, against a 12% fall in all graduate openings. Digital and IT employers averaged 139 applications per entry-level job, according to the Institute of Student Employers.",
-   "whyItMatters": "Computing has long been seen as a safe degree, and this suggests junior roles are where AI is hitting hardest. Students and advisers may need to plan earlier for internships, projects and skills that set graduates apart from what AI coding tools already do.",
+   "summary": "The Telegraph reports that UK **graduate software-development vacancies** on Indeed were **down 20% from a year earlier** in the week to Dec. 4, against a 12% fall in all graduate openings. Digital and IT employers averaged **139 applications per entry-level job**, according to the Institute of Student Employers.",
+   "whyItMatters": "Computing has long been seen as a safe degree, and this suggests **junior roles** are where AI is hitting hardest. Students and advisers may need to plan earlier for **internships, projects and skills** that set graduates apart from what **AI coding tools** already do.",
    "category": "careers",
    "freeEdu": false,
    "forInstructors": false,
@@ -86,7 +105,7 @@
   {
    "id": "professor-duped-by-ai-agent-criticizes-college-degree-44d270",
    "title": "Professor Duped by AI Agent Criticizes College Degree Stunt",
-   "summary": "Riley Walz says an AI agent did his coursework for an associate degree from Newlane University, an accredited online school in Utah, while he read its answers aloud in 22 oral exams. An adjunct professor he interviewed without first disclosing the experiment called it unethical, and Newlane says it will review the case.",
+   "summary": "Riley Walz says an **AI agent did his coursework** for an associate degree from **Newlane University**, an accredited online school in Utah, while he read its answers aloud in **22 oral exams**. An adjunct professor he interviewed without first disclosing the experiment called it unethical, and Newlane says it will **review the case**.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -96,13 +115,13 @@
    "url": "https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163",
    "addedAt": 1797799590004,
    "curated": true,
-   "whyItMatters": "Reports that an AI agent completed coursework and live exams for a student go to the heart of assessment. Instructors who rely on online quizzes and remote exams may need new ways to confirm the work is the student's own.",
+   "whyItMatters": "Reports that an AI agent completed coursework and **live exams** for a student go to the heart of **assessment**. Instructors who rely on **online quizzes and remote exams** may need new ways to confirm the work is the student's own.",
    "forInstructors": true
   },
   {
    "id": "faculty-senate-endorses-university-wide-ai-principles-64dca5",
    "title": "Georgetown Faculty Senate endorses university-wide AI principles",
-   "summary": "Georgetown's Faculty Senate voted 43-0, with six abstentions, on Dec. 17 to endorse six AI principles, including 'seek productive friction' and 'foster personal integrity'. They will guide an operational framework due next semester, with clear AI guidelines expected before fall 2027.",
+   "summary": "**Georgetown's Faculty Senate** voted **43-0**, with six abstentions, on Dec. 17 to endorse **six AI principles**, including 'seek productive friction' and 'foster personal integrity'. They will guide an operational framework due next semester, with clear AI guidelines expected **before fall 2027**.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -112,7 +131,7 @@
    "url": "https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/",
    "addedAt": 1797791303030,
    "curated": true,
-   "whyItMatters": "Principles endorsed by faculty carry weight in how campus AI rules get written. It's a model for institutions where faculty want a say in AI policy rather than leaving it to administrators or vendors.",
+   "whyItMatters": "Principles endorsed by faculty carry weight in how **campus AI rules** get written. It's a model for institutions where faculty want **a say in AI policy** rather than leaving it to administrators or vendors.",
    "forInstructors": true
   },
   {
@@ -128,13 +147,13 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMmNYdzZ5dnlfdm96SXZaUnBZYmRBMmZDd1N1bHpHejdBem5BcHlLU1RSZ2xjb0otNTNLSVQ1aUxaM2NZWWFQQk9MTGlvbUtKdEVzQ2RTUk5sR2tJTmJQWTl6dEIzSU5tMWo2bG44dV95QzR0QmpaaFJWNnhuemNOZVYycnNfVWJtZndreDNoSHV2M2xmSVBzNGl3aHpNNk5WMUoxVm1jX0FqLXp4RFNTTUdMT2RjNGRQQzd0MlBodEZHb3luWUdWSGFpMXE2R2cwYkMyMjdiYklHYWc3RWZjTG5EeTZRY3ppSi0zeGh6akppdw?oc=5",
    "addedAt": 1797791303030,
    "curated": false,
-   "whyItMatters": "Community colleges often lack the resources for AI infrastructure. Grants like this help narrow the gap between well-funded universities and the colleges that train much of the local workforce.",
+   "whyItMatters": "**Community colleges** often lack the resources for **AI infrastructure**. Grants like this help narrow the gap between **well-funded universities** and the colleges that train much of the local workforce.",
    "forInstructors": false
   },
   {
    "id": "ai-is-changing-life-on-college-campuses-adding-79d1ae",
    "title": "AI is changing life on college campuses, adding to concerns about student mental health",
-   "summary": "An Associated Press report says US universities are worried AI is weakening campus social life: an MIT report warned AI threatens the university's \"shared social fabric,\" and only 24% of Stanford freshmen surveyed regularly attended office hours, down from almost half two years earlier.",
+   "summary": "An **Associated Press** report says US universities are worried AI is weakening campus social life: an **MIT** report warned AI threatens the university's \"shared social fabric,\" and only **24% of Stanford freshmen** surveyed regularly attended office hours, down from almost half two years earlier.",
    "category": "research",
    "freeEdu": false,
    "offer": "",
@@ -144,13 +163,13 @@
    "url": "https://ktar.com/national-news/ai-is-changing-life-on-college-campuses-adding-to-concerns-about-student-mental-health",
    "addedAt": 1797799590004,
    "curated": true,
-   "whyItMatters": "Student wellbeing is part of the AI conversation, not just academic integrity. Faculty and advisers are often the first to notice when students struggle, so it helps to know these concerns.",
+   "whyItMatters": "**Student wellbeing** is part of the AI conversation, not just **academic integrity**. Faculty and advisers are often the first to notice when students struggle, so it helps to know these concerns.",
    "forInstructors": false
   },
   {
    "id": "radboud-university-sets-ai-rules-for-student-assessment-730b12",
    "title": "Radboud University sets AI rules for student assessment",
-   "summary": "Radboud University in the Netherlands asked course teams to decide which skills students must show without AI and to explain when AI tools are allowed and why. Degree-wide reviews of assessment start in January 2027.",
+   "summary": "**Radboud University** in the Netherlands asked course teams to decide which skills students must show **without AI** and to explain when AI tools are allowed and why. Degree-wide reviews of assessment start in **January 2027**.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -160,7 +179,7 @@
    "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai",
    "addedAt": 1797799590004,
    "curated": true,
-   "whyItMatters": "Clear rules for AI in assessment tell instructors and students what's allowed before work is submitted, not after. They're a useful reference for departments drafting their own policies.",
+   "whyItMatters": "**Clear rules for AI in assessment** tell instructors and students what's allowed **before work is submitted**, not after. They're a useful reference for departments **drafting their own policies**.",
    "forInstructors": true
   },
   {
@@ -169,8 +188,8 @@
    "category": "policy",
    "tools": [],
    "date": "2026-12-18",
-   "summary": "The university reported a targeted hack in which research data was stolen. It discovered the theft in October but disclosed it only now, citing security reasons.",
-   "whyItMatters": "Research data is valuable, which makes universities attractive targets. Faculty on sensitive or grant-funded projects should know their institution's data-security rules, especially before uploading research material into AI tools.",
+   "summary": "**TU Delft** in the Netherlands says hackers it believes worked for a **foreign state** stole **research data** from one of its labs in October; it told staff on **Dec. 17**, having held the news back for security reasons. Servers, accounts and labs were shut down and the incident was reported to the authorities.",
+   "whyItMatters": "**Research data** is valuable, which makes universities attractive targets. Faculty on sensitive or **grant-funded projects** should know their institution's **data-security rules**, especially before uploading research material into AI tools.",
    "source": "NL Times",
    "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor",
    "freeEdu": false,
@@ -189,8 +208,8 @@
     "NotebookLM"
    ],
    "date": "2026-12-17",
-   "summary": "Recent updates include Immersive Audio Overviews in beta, newer Gemini models in chat with a switch to turn off web search, and a comic-style output in the Studio panel, according to an independent changelog.",
-   "whyItMatters": "Instructors like Gemini Notebook because it answers from the materials they upload. The new option to turn off web search matters for teaching: it keeps answers grounded in course readings rather than the open web.",
+   "summary": "Recent updates include **Immersive Audio Overviews** in beta, newer Gemini models in chat with a **switch to turn off web search**, and a comic-style output in the Studio panel, according to an independent changelog.",
+   "whyItMatters": "Instructors like **Gemini Notebook** because it answers from the materials they upload. The new option to **turn off web search** matters for teaching: it keeps answers grounded in **course readings** rather than the open web.",
    "source": "NotebookTools",
    "url": "https://www.notebooktools.com/blog/notebooklm-updates",
    "freeEdu": false,
@@ -203,7 +222,7 @@
    "category": "policy",
    "date": "2026-12-16",
    "source": "Inside Higher Ed",
-   "summary": "Chancellor John King says the new expectations aim to keep core academic skills intact while preparing students for jobs that assume AI skills.",
+   "summary": "**SUNY** Chancellor **John King** says the new systemwide expectations aim to keep **core academic skills** intact while preparing students for jobs that assume AI skills.",
    "title": "SUNY sets systemwide rules to protect learning as AI spreads",
    "tools": [],
    "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
@@ -211,7 +230,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "System-wide expectations set a shared baseline for how faculty across a large public system handle AI, and give students more consistent rules from one class to the next.",
+   "whyItMatters": "**System-wide expectations** set a shared baseline for how faculty across a large public system handle AI, and give students **more consistent rules** from one class to the next.",
    "forInstructors": true
   },
   {
@@ -219,9 +238,9 @@
    "category": "tools",
    "date": "2026-12-16",
    "freeEdu": true,
-   "offer": "Free for UVA accounts starting Jan. 5",
+   "offer": "Free for **UVA** accounts starting **Jan. 5**",
    "source": "C-VILLE Weekly",
-   "summary": "The university is adding chatbots, agents and coding tools for everyone and says vendors can't train on its users' prompts or files. Some on campus worry it's arriving with little training.",
+   "summary": "The **University of Virginia** is adding chatbots, **agents and coding tools** for everyone and says vendors **can't train on its users' prompts or files**. Some on campus worry it's arriving with little training.",
    "title": "UVA opens ChatGPT Edu to all students, faculty and staff on Jan. 5",
    "tools": [
     "ChatGPT Edu"
@@ -229,7 +248,7 @@
    "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access",
    "id": "uva-chatgpt-edu",
    "curated": true,
-   "whyItMatters": "Campus-wide access arriving at the start of a semester means instructors need to decide how ChatGPT Edu fits their courses before students start using it. The data protections matter too: faculty can work with an approved tool instead of consumer apps when student work is involved.",
+   "whyItMatters": "**Campus-wide access** arriving at the start of a semester means instructors need to decide how **ChatGPT Edu** fits their courses before students start using it. The **data protections** matter too: faculty can work with an approved tool instead of consumer apps when student work is involved.",
    "forInstructors": false
   },
   {
@@ -241,8 +260,8 @@
     "Canvas"
    ],
    "date": "2026-12-16",
-   "summary": "A year-end overview from Ball State's Teaching Innovation Blog highlights new and changed Canvas features released this year and links to Instructure's full release notes.",
-   "whyItMatters": "Canvas is where many instructors already teach, so its built-in features, including the IgniteAI tools, are often the easiest AI to adopt. A year-end roundup is a quick way to catch up before building spring courses.",
+   "summary": "A year-end overview from **Ball State's** Teaching Innovation Blog highlights **new and changed Canvas features** released this year and links to Instructure's full release notes.",
+   "whyItMatters": "**Canvas** is where many instructors already teach, so its built-in features, including the **IgniteAI** tools, are often the easiest AI to adopt. A **year-end roundup** is a quick way to catch up before building spring courses.",
    "source": "Ball State Teaching Innovation Blog",
    "url": "https://blogs.bsu.edu/teaching-innovation/2026/12/16/canvas-wrapped-2026/",
    "freeEdu": false,
@@ -255,7 +274,7 @@
    "category": "tools",
    "date": "2026-12-15",
    "source": "Stanford University IT",
-   "summary": "University IT lists what's new across ChatGPT Edu, Gemini Enterprise and Claude for Education, including newer models now in the pickers.",
+   "summary": "**Stanford** University IT lists what's new across **ChatGPT Edu, Gemini Enterprise and Claude for Education**, including newer models now in the pickers.",
    "title": "Stanford's campus AI tools get December model updates",
    "tools": [
     "ChatGPT Edu",
@@ -267,7 +286,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "Model updates can change how campus AI tools behave in the middle of a course. Instructors who built assignments around a particular tool should recheck their prompts and examples when the models change.",
+   "whyItMatters": "**Model updates** can change how campus AI tools behave in the middle of a course. Instructors who built assignments around a particular tool should **recheck their prompts and examples** when the models change.",
    "forInstructors": false
   },
   {
@@ -275,7 +294,7 @@
    "category": "research",
    "date": "2026-12-14",
    "source": "eCampus News",
-   "summary": "An analysis pulls together recent surveys: nearly all students now use AI, including for graded work, while campus guidance and support lag behind.",
+   "summary": "An analysis pulls together recent surveys: **nearly all students now use AI**, including for graded work, while **campus guidance and support lag behind**.",
    "title": "Colleges are adopting AI faster than they can manage it",
    "tools": [],
    "url": "https://www.ecampusnews.com/ai-in-education/2026/12/14/colleges-are-adopting-ai-faster-than-they-can-manage-it/",
@@ -283,7 +302,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "If nearly all students already use AI for coursework, course policies written for a world without it are out of date. The gap between student use and campus guidance is where academic-integrity problems and inequities grow.",
+   "whyItMatters": "If nearly all students already use AI for coursework, **course policies** written for a world without it are out of date. The **gap between student use and campus guidance** is where **academic-integrity problems** and inequities grow.",
    "forInstructors": false
   },
   {
@@ -292,8 +311,8 @@
    "category": "policy",
    "tools": [],
    "date": "2026-12-14",
-   "summary": "Trinity took some systems offline after an external cybersecurity incident over the weekend of Dec. 12–13. The university says the incident was contained, though a small number of computer-based exams were affected.",
-   "whyItMatters": "Exam season is when campuses can least afford downtime. Incidents like this test whether instructors have backup plans for online exams and course materials, and they show why student and staff accounts are prime targets.",
+   "summary": "**Trinity College Dublin** took some systems offline after an external **cybersecurity incident** over the weekend of **Dec. 12–13**. The university says the incident was contained, though a small number of **computer-based exams** were affected.",
+   "whyItMatters": "**Exam season** is when campuses can least afford downtime. Incidents like this test whether instructors have **backup plans for online exams** and course materials, and they show why **student and staff accounts** are prime targets.",
    "source": "Silicon Republic",
    "url": "https://www.siliconrepublic.com/enterprise/trinity-college-dublin-impacted-cyber-incident-system-disruption",
    "freeEdu": false,
@@ -307,7 +326,7 @@
    "category": "policy",
    "date": "2026-12-09",
    "source": "Inside Higher Ed",
-   "summary": "Grants to 35 institutions will fund work on AI in curricula, ethics, IT infrastructure and faculty development. A separate AAUP report finds many faculty use AI only reluctantly.",
+   "summary": "Grants to **35 Indiana institutions** will fund work on **AI in curricula**, ethics, IT infrastructure and **faculty development**. A separate **AAUP** report finds many faculty use AI only reluctantly.",
    "title": "Indiana colleges get nearly $292 million to explore AI",
    "tools": [],
    "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai",
@@ -315,7 +334,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "State-level funding at this scale signals that AI readiness is becoming an institutional priority, not a side project for individual faculty. Expect new curriculum expectations and professional development, and new funding faculty can apply for.",
+   "whyItMatters": "**State-level funding** at this scale signals that AI readiness is becoming an **institutional priority**, not a side project for individual faculty. Expect new curriculum expectations and professional development, and **new funding faculty can apply for**.",
    "forInstructors": false
   },
   {
@@ -329,8 +348,8 @@
     "Gradescope"
    ],
    "date": "2026-12-07",
-   "summary": "An updated guide covers AI options for college faculty, including IgniteAI in Canvas, D2L Lumi, Gradescope and Packback, listing what each vendor says its tool does and its published price as of Dec. 7.",
-   "whyItMatters": "Comparing tools by what they do and cost helps faculty choose without relying on marketing. Check with your campus first, since many institutions already license some of these.",
+   "summary": "An updated guide covers AI options for college faculty, including **IgniteAI in Canvas**, **D2L Lumi**, **Gradescope** and **Packback**, listing what each vendor says its tool does and its published price as of Dec. 7.",
+   "whyItMatters": "Comparing tools by **what they do and cost** helps faculty choose without relying on marketing. **Check with your campus first**, since many institutions already license some of these.",
    "source": "What About AI",
    "url": "https://whataboutai.com/ai-tools/college-professor",
    "freeEdu": false,
@@ -343,15 +362,15 @@
    "category": "policy",
    "date": "2026-12-06",
    "freeEdu": true,
-   "offer": "Free for Korean university students from March 2027",
+   "offer": "Free for **Korean university students** from **March 2027**",
    "source": "Korea JoongAng Daily",
-   "summary": "Starting with the March 2027 semester, a program seeded with about 20 billion won (roughly $15 million) and run through university consortiums will cover generative AI subscriptions so students don't pay out of pocket. 167 universities have said they want to join.",
+   "summary": "Starting with the **March 2027 semester**, a program seeded with about **20 billion won (roughly $15 million)** and run through university consortiums will cover **generative AI subscriptions** so students don't pay out of pocket. **167 universities** have said they want to join.",
    "title": "South Korea will pay for college students' AI subscriptions",
    "tools": [],
    "url": "https://www.koreajoongangdaily.com/korea/university-students-to-get-ai-subscription-access-for-free/13007901",
    "id": "korea-free-ai",
    "curated": true,
-   "whyItMatters": "A national government treating AI access as a basic study resource is a signal for policymakers elsewhere. For faculty, it previews a near future where every student has a paid AI tool, which raises the bar for assignment design.",
+   "whyItMatters": "**South Korea's** government treating AI access as a **basic study resource** is a signal for policymakers elsewhere. For faculty, it previews a near future where **every student has a paid AI tool**, which raises the bar for assignment design.",
    "forInstructors": false
   },
   {
@@ -359,7 +378,7 @@
    "category": "tools",
    "date": "2026-12-04",
    "source": "Microsoft 365 Message Center",
-   "summary": "Microsoft is making the tutoring agent the default in Copilot Chat for higher-education tenants. Students can dismiss it, and campus admins can turn it off or lock it on.",
+   "summary": "**Microsoft** is making the **Study and Learn** tutoring agent the default in **Copilot Chat** for higher-education tenants. Students can dismiss it, and **campus admins can turn it off or lock it on**.",
    "title": "Copilot now opens in its Study and Learn tutor for college students",
    "tools": [
     "Microsoft Copilot",
@@ -370,7 +389,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "Making a tutoring mode the default nudges students toward guided help instead of instant answers, which many instructors prefer. Faculty should know that campus IT decides whether it's on, off or locked.",
+   "whyItMatters": "Making a **tutoring mode the default** nudges students toward **guided help instead of instant answers**, which many instructors prefer. Faculty should know that **campus IT decides** whether it's on, off or locked.",
    "forInstructors": false
   },
   {
@@ -378,9 +397,9 @@
    "category": "tools",
    "date": "2026-12-03",
    "freeEdu": true,
-   "offer": "Free for Stanford accounts through summer 2027",
+   "offer": "Free for **Stanford** accounts through **summer 2027**",
    "source": "The Stanford Daily",
-   "summary": "Faculty, students and staff can use all three tools at no cost through summer 2027. About 15,000 students have tried them so far, though some on campus question the deals.",
+   "summary": "**Stanford** faculty, students and staff can use **ChatGPT Edu, Gemini and Claude** at no cost **through summer 2027**. About **15,000 students** have tried them so far, though some on campus question the deals.",
    "title": "Stanford gives everyone on campus free ChatGPT Edu, Gemini and Claude",
    "tools": [
     "ChatGPT Edu",
@@ -390,7 +409,7 @@
    "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships/",
    "id": "stanford-three-tools",
    "curated": true,
-   "whyItMatters": "Offering three major AI tools at once lets faculty pick the one that fits their discipline instead of worrying about personal accounts. It also means students in the same course may use different tools, so assignments and AI policies need to work regardless of which one they choose.",
+   "whyItMatters": "Offering **three major AI tools** at once lets faculty pick the one that fits their discipline instead of worrying about personal accounts. It also means students in the same course may use different tools, so **assignments and AI policies** need to work regardless of which one they choose.",
    "forInstructors": false
   },
   {
@@ -398,9 +417,9 @@
    "category": "tools",
    "date": "2026-11-23",
    "freeEdu": true,
-   "offer": "Free for UC accounts through Dec 2027",
+   "offer": "Free for **UC** accounts through **Dec. 2027**",
    "source": "The Daily Californian",
-   "summary": "A one-year, $1.2 million agreement covers students, faculty and staff from December 2026 to December 2027, with AI literacy workshops included. Faculty leaders say they weren't consulted enough.",
+   "summary": "A one-year, **$1.2 million** agreement covers **University of California** students, faculty and staff from **December 2026 to December 2027**, with AI literacy workshops included. **Faculty leaders say they weren't consulted** enough.",
    "title": "All 10 UC campuses get free ChatGPT Edu and Codex",
    "tools": [
     "ChatGPT Edu",
@@ -409,7 +428,7 @@
    "url": "https://www.dailycal.org/news/uc/uc-expands-1-2m-partnership-with-openai-offers-free-chatgpt-edu-to-students-and-staff/article_7d319690-0e8d-41b1-ba72-ec3669fb3a1d.html",
    "id": "uc-chatgpt-edu",
    "curated": true,
-   "whyItMatters": "One of the largest public university systems is standardizing on a single AI provider. For students it removes a cost barrier. For faculty, the pushback over consultation shows why a voice in governance and course-level choices still matters.",
+   "whyItMatters": "One of the largest public university systems is **standardizing on a single AI provider**. For students it **removes a cost barrier**. For faculty, the pushback over consultation shows why **a voice in governance** and course-level choices still matters.",
    "forInstructors": false
   },
   {
@@ -417,7 +436,7 @@
    "category": "research",
    "date": "2026-11-12",
    "source": "Inside Higher Ed",
-   "summary": "Built from thousands of development and learning studies, the tool suggests when AI use may help or hurt learning, including for college students.",
+   "summary": "Built from **thousands of development and learning studies**, the tool suggests **when AI use may help or hurt learning**, including for college students.",
    "title": "Harvard-linked researchers release an AI guidance-by-age matrix",
    "tools": [],
    "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/11/12/new-ai-learning-matrix-brings-nuance-wild",
@@ -425,7 +444,7 @@
    "curated": true,
    "freeEdu": false,
    "offer": "",
-   "whyItMatters": "A research-based way to judge when AI helps or hurts learning gives faculty something firmer than instinct when they write course AI policies.",
+   "whyItMatters": "A **research-based way** to judge when AI helps or hurts learning gives faculty something firmer than instinct when they write **course AI policies**.",
    "forInstructors": true
   },
   {
@@ -433,9 +452,9 @@
    "category": "tools",
    "date": "2026-08-19",
    "freeEdu": true,
-   "offer": "Free for 12 months · redeem by Dec 31, 2026",
+   "offer": "Free for **12 months** · redeem by **Dec. 31, 2026**",
    "source": "Google",
-   "summary": "Eligible US college students 18 and older get 12 months of Google AI Pro, normally $19.99 a month, including higher Gemini limits and extra storage. Students verify enrollment with SheerID and must add a payment method. The plan renews at full price unless canceled.",
+   "summary": "Eligible **US college students 18 and older** get **12 months of Google AI Pro**, normally **$19.99 a month**, including higher Gemini limits and extra storage. Students verify enrollment with SheerID and **must add a payment method**. The plan renews at full price unless canceled.",
    "title": "Last call: a free year of Google AI Pro for US college students",
    "tools": [
     "Google AI Pro",
@@ -444,59 +463,59 @@
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
    "id": "google-ai-pro-students",
    "curated": true,
-   "whyItMatters": "With the Dec. 31 deadline days away, this is the most time-sensitive free offer on the list. Instructors can expect more students to arrive in spring with Gemini and Gemini Notebook at hand, which is worth reflecting in course AI policies. Students should know it renews at $19.99 a month unless they cancel.",
+   "whyItMatters": "With the **Dec. 31 deadline** days away, this is the most time-sensitive free offer on the list. Instructors can expect more students to arrive in spring with **Gemini and Gemini Notebook** at hand, which is worth reflecting in course AI policies. Students should know it **renews at $19.99 a month** unless they cancel.",
    "forInstructors": false
   }
  ],
  "intro": {
-  "date": "2026-12-20",
-  "publishedAt": "2026-12-20T20:51:04Z",
-  "title": "Free campus AI nears as universities rethink AI in grading",
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T07:00:59Z",
+  "title": "Free student AI deadlines near as campuses tighten security",
   "paragraphs": [
    {
-    "text": "In France, authorities deployed **70,000 police and security forces** on Dec. 20 for nationwide cost-of-living protests that grew out of student demonstrations over school and university reforms, with more than 600 arrests reported. **Meanwhile, in AI news,** students, faculty and staff at the **University of Virginia** are preparing for **free campus-wide ChatGPT Edu access**, including agents and coding tools, starting **Jan. 5**. In the United States, eligible college students have until **Dec. 31** to claim **Google's free year of Google AI Pro**, which renews at full price unless canceled.",
+    "text": "In the Middle East, Yemen's **Houthis** said they carried out **three attacks on Saudi Arabia**, targeting the ports of **Jeddah and Jazan** and a pumping station on the East-West oil pipeline, a day after Saudi-led coalition strikes on Houthi sites at Ras Isa port. **Meanwhile, in AI news,** two free student offers from Google close on **Dec. 31**: eligible college students in **Singapore** can still claim **a free year of Google AI Plus**, and US students can claim **a free year of Google AI Pro**; both require a payment method and renew at full price unless canceled. At the **University of Virginia**, **free campus-wide ChatGPT Edu access** starts on **Jan. 5**.",
     "sources": [
      {
-      "name": "ABC News (Australia)",
-      "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040"
+      "name": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-21-2026/4165529"
      },
      {
-      "name": "C-VILLE Weekly",
-      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
+      "name": "HardwareZone Singapore",
+      "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026"
      },
      {
       "name": "Google",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/"
+     },
+     {
+      "name": "C-VILLE Weekly",
+      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
      }
     ]
    },
    {
-    "text": "Closer to the classroom, **assessment rules are shifting**. **Western Sydney University** in Australia now lets AI take part in **grading all types of assignments**, with academic staff keeping the final say, a move the National Tertiary Education Union criticized. In the Netherlands, **Radboud University** asked course teams to define **what students must be able to do without AI**, ahead of degree-wide reviews starting in January 2027. Security remains a concern too: **Hong Kong Shue Yan University** reported its **second data breach this month**, exposing names and contact details linked to more than 7,700 accounts in its online form system, and notified police and the privacy commissioner.",
+    "text": "For institutions, **research security** is in focus. **TU Delft** in the Netherlands told staff on **Dec. 17** that hackers it believes worked for a **foreign state** stole research data from one of its labs in October, and it urged caution with unexpected emails and login requests over the holidays. In the United States, **Georgetown's Faculty Senate** endorsed **six university-wide AI principles** by a 43-0 vote, a first step toward clear course guidelines expected before fall 2027.",
     "sources": [
      {
-      "name": "The Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
+      "name": "DutchNews.nl",
+      "url": "https://www.dutchnews.nl/2026/12/state-hackers-suspected-of-stealing-tu-delft-lab-research-data/"
      },
      {
-      "name": "EdTech Innovation Hub",
-      "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai"
-     },
-     {
-      "name": "Dimsum Daily",
-      "url": "https://www.dimsumdaily.hk/personal-data-of-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-eform-cyberattack/"
+      "name": "The Hoya",
+      "url": "https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/"
      }
     ]
    },
    {
-    "text": "For graduates, **the squeeze on junior tech roles** is showing up in the data. In the UK, **graduate software-development vacancies** on Indeed were **down 20% from a year earlier** in early December, compared with a 12% drop across all graduate openings, and digital and IT employers averaged **139 applications per entry-level job**. LinkedIn co-founder **Reid Hoffman**, meanwhile, told students that rejecting AI would be a \"massive mistake\" for their careers.",
+    "text": "For students heading into the workforce, the **entry-level squeeze** is the big story. Writing in Forbes, business-school dean **Andrew Abela** pointed to Anthropic figures showing **junior technical hires fell from 27% to 9%** in a year, and to a study of more than 54,000 employer responses across 91 countries that found the biggest graduate skill gaps in **problem solving, critical thinking, communication and resilience**. In the UK, **graduate software-development vacancies** were down **20% from a year earlier** in early December.",
     "sources": [
+     {
+      "name": "Forbes",
+      "url": "https://www.forbes.com/sites/andrewabela/2026/12/19/ai-is-shrinking-entry-level-jobs-4-ways-college-students-can-prepare/"
+     },
      {
       "name": "The Telegraph (via Yahoo Finance)",
       "url": "https://finance.yahoo.com/technology/ai/articles/computer-science-degrees-become-useless-060000688.html"
-     },
-     {
-      "name": "Business Insider (via Yahoo)",
-      "url": "https://uk.news.yahoo.com/reid-hoffman-says-fashionable-college-104101544.html"
      }
     ]
    }
