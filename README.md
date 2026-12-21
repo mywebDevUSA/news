@@ -60,7 +60,7 @@ Copy the files to the server. To keep the news current, run the updater once a d
 
 ## Who writes the briefing and notes
 
-A Claude scheduled task runs at 1:41 AM Eastern on weekdays, so a fresh briefing is up before morning in Europe and the Americas, and a second edition runs at 3:41 PM Eastern Sunday through Thursday, in time for morning readers in Asia and Australia. Each run first starts the GitHub updater, waits for it to finish, then edits the results. (GitHub's own timer isn't used, because GitHub often runs scheduled jobs hours late.) The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
+A Claude scheduled task runs at 1:41 AM Eastern on weekdays, so a fresh briefing is up before morning in Europe and the Americas, and a second edition runs at 3:41 PM Eastern Sunday through Thursday, in time for morning readers in Asia and Australia. Each run first starts the GitHub updater, waits for it to finish, then edits the results. (GitHub's own timer isn't used, because GitHub often runs scheduled jobs hours late.) The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If a run is skipped, the site still works: it keeps the last briefing and stories until the next run.
 
 ## Changing what it collects
 
