@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--bg:#ffffff;--ink:#101418;--slate:#4b5563;--line:#e3e6ea;--card:#ffffff;--soft:#eef0f3;--yel:#ffd84a;--yel-ink:#101418}
+:root{color-scheme:light dark;--font-headline:"Newsreader",Georgia,"Times New Roman",serif;--bg:#ffffff;--ink:#101418;--slate:#4b5563;--line:#e3e6ea;--card:#ffffff;--soft:#eef0f3;--yel:#ffd84a;--yel-ink:#101418}
 [hidden]{display:none!important}
 @media (prefers-color-scheme:dark){:root{--bg:#101418;--ink:#eef1f4;--slate:#a3acb8;--line:#262c33;--card:#161b21;--soft:#232931}}
 *{box-sizing:border-box;min-width:0}
@@ -11,7 +11,7 @@ button,input{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 header{border-bottom:1px solid var(--line);padding:28px 0 18px}
-h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+h1{font-family:var(--font-headline);font-size:clamp(34px,5.2vw,52px);line-height:1.15;margin:0;font-weight:600;letter-spacing:-.01em}
 .meta{color:var(--slate);font-size:14px;margin:8px 0 0}
 .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:18px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -23,7 +23,7 @@ h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:800;lett
 main{padding:24px 0 40px}
 .intro{background:var(--yel);color:var(--yel-ink);border-radius:18px;padding:clamp(20px,4vw,40px);margin-bottom:24px;display:grid;gap:14px}
 .intro .kicker{margin:0;font-weight:700;font-size:14px}
-.intro h2{font-size:clamp(26px,3.6vw,40px);line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em;max-width:28ch}
+.intro h2{font-family:var(--font-headline);font-size:clamp(28px,3.8vw,42px);line-height:1.15;margin:0;font-weight:600;letter-spacing:-.005em;max-width:28ch}
 .intro p{margin:0;font-size:17px;line-height:1.6;max-width:72ch}
 .intro .srcs{font-size:14px;font-weight:600;white-space:normal}
 .intro .srcs a{color:var(--yel-ink);text-underline-offset:3px}
@@ -33,7 +33,7 @@ main{padding:24px 0 40px}
 .tag.teach{background:var(--ink);color:var(--bg)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--yel);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
-.card h3{font-size:19px;line-height:1.25;margin:0;font-weight:700}
+.card h3{font-family:var(--font-headline);font-size:21px;line-height:1.22;margin:0;font-weight:600}
 .card p{margin:0;color:var(--slate);font-size:15.5px}
 .row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:13px}
 .tag{border-radius:6px;padding:2px 8px;font-weight:700;font-size:13px;background:var(--soft)}
@@ -89,7 +89,7 @@ strong{font-weight:800;color:inherit}
 .hooks{margin-bottom:20px;display:grid;gap:10px}
 .hook{position:relative;border:1px solid var(--line);border-left:6px solid var(--yel);background:var(--card);border-radius:16px;padding:18px 56px 18px 20px;display:grid;gap:8px}
 .hookkick{margin:0;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
-.hook h2,.hookview h2{margin:0;font-size:clamp(20px,2.6vw,26px);line-height:1.2;font-weight:800}
+.hook h2,.hookview h2{font-family:var(--font-headline);margin:0;font-size:clamp(22px,2.8vw,28px);line-height:1.2;font-weight:600}
 .hook p{margin:0;max-width:75ch;color:var(--slate);font-size:16px}
 .hookcta{justify-self:start;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:9px 18px;min-height:44px;font-weight:700;font-size:15px;cursor:pointer}
 .also{margin:0;font-size:15px;color:var(--slate);padding:0 4px}
