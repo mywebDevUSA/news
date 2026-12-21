@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { createHash } from "node:crypto";
 import * as C from "./config.mjs";
+import { americanize } from "./style.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data", "news.json");
@@ -119,11 +120,16 @@ for (const raw of feeds.flatMap(parseRss)) {
   if (!FIX && raw.pub && raw.pub.getTime() < cutoff) continue;
   const c = classify(raw);
   if (!c) continue;
-  const dup = x => x.url === raw.url || similar(x.title, raw.title);
+  // Catch repeats even after an editor rewrote a story's headline or swapped its link:
+  // compare against the original headline (sourceTitle) and the id, which is built from it.
+  const rawSlug = slug(raw.title);
+  const dup = x => x.url === raw.url || similar(x.title, raw.title) ||
+    (x.sourceTitle && similar(x.sourceTitle, raw.title)) ||
+    (rawSlug.length > 20 && String(x.id || "").startsWith(rawSlug.slice(0, 40)));
   if (existing.some(dup) || fresh.some(dup)) continue;
   fresh.push({
     id: `${slug(raw.title)}-${createHash("sha1").update(raw.url).digest("hex").slice(0, 6)}`,
-    title: raw.title, summary: raw.summary, whyItMatters: "", category: c.category, freeEdu: c.freeEdu,
+    title: americanize(raw.title), sourceTitle: raw.title, summary: americanize(raw.summary), whyItMatters: "", category: c.category, freeEdu: c.freeEdu,
     forInstructors: c.forInstructors, offer: "",
     tools: c.tools, date: isoDay(raw.pub || new Date()), source: raw.source || new URL(raw.url).hostname,
     url: raw.url, addedAt: now, curated: false,

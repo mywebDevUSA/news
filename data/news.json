@@ -19,7 +19,7 @@
   },
   {
    "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
-   "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "title": "AI in schools and colleges: Center highlights restrictions on tracking children's data",
    "summary": "",
    "whyItMatters": "",
    "category": "policy",
@@ -277,22 +277,6 @@
    "curated": false
   },
   {
-   "id": "controversial-decision-by-a-sydney-university-to-allow-1c9df0",
-   "title": "Controversial decision by a Sydney university to allow AI in all marking",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-20",
-   "source": "SMH.com.au",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmlNODIydHZsczByZVJyZld5aGR5NS1qVjBJWmdxblpBa3o5Z3dqR1ZIbU1CSk5zM3dTWWk4SmEzWUJYTzRqMlgwa2JwMnAzdnpGQ1drZHVOYU8weHk1MVk2RTk4eWZmcVVTTDVEWldIek95cHo5dG05NEI0ZFhjRy1mM2JINHN3R1ZENTVaM3RhaHRrTjQzY0pmNmlPOUJrOGtMUkFSYW0tS1h5T3dkWE5ic2ZPRzd3YnE4Y055LWpMOVU?oc=5",
-   "addedAt": 1797880836549,
-   "curated": false
-  },
-  {
    "id": "are-you-interested-in-studying-ai-for-your-b28d5e",
    "title": "Are you interested in studying AI for your Bachelor's? Here are the colleges in Nepal offering it and their fees.",
    "summary": "",
@@ -386,7 +370,8 @@
    "addedAt": 1797799590004,
    "curated": true,
    "whyItMatters": "Using **AI in grading** is one of the most sensitive choices a university can make. It's a test case for questions instructors everywhere face: **being transparent with students, checking accuracy, and staying accountable for grades**.",
-   "forInstructors": true
+   "forInstructors": true,
+   "sourceTitle": "Controversial decision by a Sydney university to allow AI in all marking"
   },
   {
    "id": "meet-noah-shinn-the-24-year-old-college-46dda6",

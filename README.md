@@ -78,6 +78,16 @@ To see what a run would add without changing anything:
 node scripts/update-news.mjs --dry-run
 ```
 
+## House style: American English
+
+The site uses American English ("grading", not "marking"). `scripts/style.mjs` holds the list of British words and their American replacements. The headline updater converts new headlines automatically, and the Claude briefing runs check the whole file before saving with:
+
+```
+node scripts/check-style.mjs --fix
+```
+
+It fixes the clear-cut cases and lists anything left to fix or review. Add words to the list in `style.mjs` if you spot others.
+
 ## Adding a story by hand
 
 Add an entry to `items` in `data/news.json`:
