@@ -40,7 +40,7 @@ Then open the address it prints (for example http://localhost:8000).
 3. Go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions**, and save. This lets the updater save new stories.
 4. To test it, open the **Actions** tab, choose **Update news**, and click **Run workflow**.
 
-Readers can **share** any story (X, Facebook, LinkedIn, WhatsApp, text, email or a copied link) with a link that opens that story on this site, and **dismiss** stories they've read with the × in a card's corner (stored only in their own browser, with Undo and a "Show dismissed stories" link). Text in `news.json` can mark key phrases as `**bold**`.
+Readers can **share** any story (X, Facebook, LinkedIn, WhatsApp, text, email or a copied link) with a link that opens that story on this site, **save** stories or the day's briefing for later (a full copy is kept in their browser and shown in the **Saved** tab, even after the story leaves the feed), and **dismiss** stories they've read with the × in a card's corner (stored only in their own browser, with Undo and a "Show dismissed stories" link). Text in `news.json` can mark key phrases as `**bold**`.
 
 Dates on the site are shown in each reader's own time zone ("Today's briefing · published 7:41 AM", "2 hours ago").
 

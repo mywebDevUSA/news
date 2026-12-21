@@ -1,14 +1,17 @@
 (() => {
   const $ = id => document.getElementById(id);
-  const CATS = [["all", "All"], ["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
+  const CATS = [["all", "All"], ["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"], ["saved", "Saved"]];
   const LABEL = { tools: "Campus AI tool", research: "Research", policy: "Policy", careers: "Careers" };
 
   let items = [], intro = null, filter = "all", query = "", lastSeen = 0, updatedAt = "";
   let dismissed = new Set();
+  // Saved for later: full copies kept on this device, so they survive feed updates.
+  let saved = [];
   try {
     lastSeen = +localStorage.getItem("seenAt") || 0;
     filter = localStorage.getItem("filter") || "all";
     dismissed = new Set(JSON.parse(localStorage.getItem("dismissed") || "[]"));
+    saved = JSON.parse(localStorage.getItem("saved") || "[]").filter(x => x && x.key && x.data);
   } catch (e) {}
   if (!CATS.some(([k]) => k === filter)) filter = "all";
 
@@ -16,6 +19,15 @@
   // Text from news.json may mark key words as **bold**; everything else stays plain text.
   const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   const plain = s => String(s ?? "").replace(/\*\*/g, "");
+  const storeSaved = () => { try { localStorage.setItem("saved", JSON.stringify(saved)); return true; } catch (e) { return false; } };
+  const briefingKey = b => `briefing-${b.publishedAt || b.date || ""}`;
+  const isSaved = key => saved.some(x => x.key === key);
+  function toggleSave(key, type, data) {
+    if (isSaved(key)) { saved = saved.filter(x => x.key !== key); storeSaved(); return false; }
+    saved.unshift({ key, type, data, savedAt: Date.now() });
+    if (!storeSaved()) { saved.shift(); toast("Couldn't save on this device. Storage may be full or turned off."); return null; }
+    return true;
+  }
   const saveDismissed = () => { try { localStorage.setItem("dismissed", JSON.stringify([...dismissed])); } catch (e) {} };
   const safeUrl = u => /^https:\/\//i.test(String(u || "")) ? String(u) : "";
   const fmt = (d, opts = { month: "short", day: "numeric", year: "numeric" }) => {
@@ -74,7 +86,7 @@
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
     const u = safeUrl(i.url);
     return `<article class="card" id="story-${esc(i.id)}">
-      <button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>
+      ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${i.freeEdu ? `<span class="tag free">Free with .edu</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}<span class="tag">${esc(LABEL[i.category] || "News")}</span>${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
       <h3>${esc(plain(i.title))}</h3>
@@ -82,9 +94,32 @@
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
       <div class="actions">
         ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>Read at ${esc(i.source || "source")}</span> →</a>` : "<span></span>"}
-        <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
+        <span class="btns">
+          <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${isSaved(i.id) ? "Saved" : "Save"}</button>
+          <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
+        </span>
       </div>
     </article>`;
+  }
+
+  function briefingHTML(b, inSaved) {
+    const paras = (b.paragraphs || []).filter(p => p && p.text);
+    const key = briefingKey(b), on = isSaved(key);
+    return `
+      <div class="introtop">
+        <p class="kicker"${b.publishedAt ? ` title="${esc(fullLocal(b.publishedAt))}"` : ""}>${esc(inSaved ? savedBriefingLabel(b) : introLabel())}</p>
+        <button type="button" class="save on-yel" data-save-briefing="${esc(key)}" aria-pressed="${on}">${on ? "Saved" : "Save briefing"}</button>
+      </div>
+      ${b.title ? `<h2>${esc(b.title)}</h2>` : ""}
+      ${paras.map(p => {
+        const srcs = (p.sources || []).filter(s => safeUrl(s.url));
+        return `<p>${rich(p.text)}${srcs.length ? ` <span class="srcs">${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name || "Source")}</a>`).join(" · ")}</span>` : ""}</p>`;
+      }).join("")}
+      ${inSaved ? "" : `<p class="signoff">That's it for today's briefing from our team. Check out other stories you might have missed below.</p>`}`;
+  }
+  function savedBriefingLabel(b) {
+    const t = b.publishedAt ? new Date(b.publishedAt) : null;
+    return t && !isNaN(t) ? `Saved briefing · ${t.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })}` : "Saved briefing";
   }
 
   function renderIntro() {
@@ -92,20 +127,24 @@
     const paras = (intro && Array.isArray(intro.paragraphs)) ? intro.paragraphs.filter(p => p && p.text) : [];
     if (!paras.length || filter !== "all" || query) { el.hidden = true; return; }
     el.hidden = false;
-    el.innerHTML = `
-      <p class="kicker"${intro.publishedAt ? ` title="${esc(fullLocal(intro.publishedAt))}"` : ""}>${esc(introLabel())}</p>
-      ${intro.title ? `<h2>${esc(intro.title)}</h2>` : ""}
-      ${paras.map(p => {
-        const srcs = (p.sources || []).filter(s => safeUrl(s.url));
-        return `<p>${rich(p.text)}${srcs.length ? ` <span class="srcs">${srcs.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name || "Source")}</a>`).join(" · ")}</span>` : ""}</p>`;
-      }).join("")}
-      <p class="signoff">That's it for today's briefing from our team. Check out other stories you might have missed below.</p>`;
+    el.innerHTML = briefingHTML(intro, false);
+  }
+
+  function renderSaved() {
+    const q = query;
+    const entries = saved.map(x => x.type === "story" ? { ...x, data: items.find(i => i.id === x.key) || x.data } : x)
+      .filter(x => !q || JSON.stringify(x.data).toLowerCase().includes(q));
+    $("grid").innerHTML = entries.length
+      ? entries.map(x => x.type === "briefing" ? `<article class="intro savedbrief">${briefingHTML(x.data, true)}</article>` : card(x.data)).join("")
+      : `<div class="empty">${saved.length ? "No saved items match your search." : "Nothing saved yet. Tap <strong>Save</strong> on a story or on the day's briefing to keep it here on this device."}</div>`;
+    $("restore").innerHTML = "";
   }
 
   function render() {
     $("chips").innerHTML = CATS.map(([k, l]) =>
-      `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${l}<span class="n">${items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
+      `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${l}<span class="n">${k === "saved" ? saved.length : items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
     renderIntro();
+    if (filter === "saved") { renderSaved(); return; }
     const l = list();
     $("grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
     const hidden = items.filter(i => dismissed.has(i.id)).length;
@@ -139,7 +178,34 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => { t.hidden = true; }, 6000);
   }
+  function onSaveClick(e) {
+    const s1 = e.target.closest("[data-save]");
+    if (s1) {
+      const id = s1.dataset.save;
+      const it = items.find(i => i.id === id) || (saved.find(x => x.key === id) || {}).data;
+      if (!it) return true;
+      const r = toggleSave(id, "story", it);
+      render();
+      if (r === true) toast("Saved for later. Find it in the <strong>Saved</strong> tab.");
+      else if (r === false) toast("Removed from Saved.");
+      return true;
+    }
+    const s2 = e.target.closest("[data-save-briefing]");
+    if (s2) {
+      const key = s2.dataset.saveBriefing;
+      const b = (intro && briefingKey(intro) === key) ? intro : (saved.find(x => x.key === key) || {}).data;
+      if (!b) return true;
+      const r = toggleSave(key, "briefing", b);
+      render();
+      if (r === true) toast("Briefing saved. Find it in the <strong>Saved</strong> tab.");
+      else if (r === false) toast("Removed from Saved.");
+      return true;
+    }
+    return false;
+  }
+  $("intro").addEventListener("click", onSaveClick);
   $("grid").addEventListener("click", e => {
+    if (onSaveClick(e)) return;
     const x = e.target.closest("[data-dismiss]");
     if (x) {
       const id = x.dataset.dismiss;

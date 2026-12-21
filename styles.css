@@ -1,4 +1,5 @@
 :root{color-scheme:light dark;--bg:#ffffff;--ink:#101418;--slate:#4b5563;--line:#e3e6ea;--card:#ffffff;--soft:#eef0f3;--yel:#ffd84a;--yel-ink:#101418}
+[hidden]{display:none!important}
 @media (prefers-color-scheme:dark){:root{--bg:#101418;--ink:#eef1f4;--slate:#a3acb8;--line:#262c33;--card:#161b21;--soft:#232931}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -66,3 +67,12 @@ strong{font-weight:800;color:inherit}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:30;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-weight:600;font-size:15px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:calc(100vw - 32px)}
 .toast button{margin-left:10px;border:0;background:var(--yel);color:var(--yel-ink);border-radius:8px;padding:6px 12px;font-weight:800;cursor:pointer}
 .card.hl{outline:3px solid var(--yel);outline-offset:2px}
+.introtop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.btns{display:inline-flex;gap:8px;flex-wrap:wrap}
+.save{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;min-height:40px;font-weight:700;font-size:14px;cursor:pointer}
+.save:hover{border-color:var(--ink)}
+.save[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.save[aria-pressed=true]::before{content:"✓ "}
+.save.on-yel{background:transparent;border-color:rgba(16,20,24,.45);color:var(--yel-ink)}
+.save.on-yel[aria-pressed=true]{background:var(--yel-ink);color:var(--yel);border-color:var(--yel-ink)}
+.grid .savedbrief{grid-column:1/-1;margin-bottom:0}
