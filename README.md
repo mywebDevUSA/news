@@ -14,7 +14,7 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | `data/news.json` | The stories (starts with 11 hand-picked ones) |
 | `scripts/update-news.mjs` | Finds new stories and adds them to `news.json` |
 | `scripts/config.mjs` | Search terms, extra RSS feeds and how long to keep stories |
-| `.github/workflows/update-news.yml` | Runs the updater on GitHub just after midnight Eastern on weekdays, and mid-afternoon Eastern Sunday through Thursday |
+| `.github/workflows/update-news.yml` | Runs the updater on GitHub when a Claude briefing run starts it (or when you click **Run workflow**) |
 | `favicon.svg`, `manifest.webmanifest` | Icon, and lets people add the app to a phone's home screen |
 
 ## Preview it on your computer
@@ -44,7 +44,7 @@ Readers can **share** any story (X, Facebook, LinkedIn, WhatsApp, text, email or
 
 Dates on the site are shown in each reader's own time zone ("Today's briefing · published 7:41 AM", "2 hours ago").
 
-Your site will be at `https://<your-username>.github.io/<repository-name>/`. After that it updates itself every weekday morning.
+Your site will be at `https://<your-username>.github.io/<repository-name>/`. After that it's updated by the daily Claude briefing runs.
 
 ### Option B: Netlify, Vercel or Cloudflare Pages
 
@@ -60,7 +60,7 @@ Copy the files to the server. To keep the news current, run the updater once a d
 
 ## Who writes the briefing and notes
 
-The GitHub updater runs at 12:07 AM Eastern time (1:07 AM during daylight saving time) on weekdays, and a Claude scheduled task runs at 1:41 AM Eastern, so a fresh briefing is up before morning in Europe and the Americas. A second edition runs Sunday through Thursday afternoons: GitHub pulls headlines at 2:07 PM Eastern (3:07 PM during daylight saving time) and Claude updates the briefing at 3:41 PM Eastern, in time for morning readers in Asia and Australia. The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
+A Claude scheduled task runs at 1:41 AM Eastern on weekdays, so a fresh briefing is up before morning in Europe and the Americas, and a second edition runs at 3:41 PM Eastern Sunday through Thursday, in time for morning readers in Asia and Australia. Each run first starts the GitHub updater, waits for it to finish, then edits the results. (GitHub's own timer isn't used, because GitHub often runs scheduled jobs hours late.) The Claude task reviews the new stories, removes duplicates and off-topic items, writes the **Why it matters** notes and the day's briefing, and saves `data/news.json` back to this repository. The briefing lives in the `intro` part of `news.json`. If that task doesn't run, the site still works: new headlines arrive without notes, and the last briefing stays up.
 
 ## Changing what it collects
 
