@@ -40,11 +40,16 @@ function matchCase(src, out) {
   return out;
 }
 
+// Often part of a name when capitalized ("the Centre" = India's government, "Labour" party,
+// "Ministry of Defence", "Centre for Teaching"): only lowercase uses are replaced automatically.
+const NAMEISH = new Set(["centre", "centres", "labour", "defence", "programme", "licence", "uni"]);
+const autoOk = m => !(NAMEISH.has(m.toLowerCase()) && m[0] === m[0].toUpperCase());
+
 // Replace British spellings/terms in a piece of text. Leaves URLs untouched.
 export function americanize(text) {
   if (!text) return text;
   return String(text).split(/(https?:\/\/\S+)/).map((part, i) =>
-    i % 2 ? part : part.replace(RE, m => matchCase(m, WORDS[m.toLowerCase()]))).join("");
+    i % 2 ? part : part.replace(RE, m => autoOk(m) ? matchCase(m, WORDS[m.toLowerCase()]) : m)).join("");
 }
 
 // Words to flag for review even though they aren't auto-replaced.
@@ -54,7 +59,9 @@ const FLAG = /\b(marks?|marked|marker|markers)\b/gi;
 export function findBritish(text) {
   const out = [];
   const t = String(text || "").replace(/https?:\/\/\S+/g, "");
-  for (const m of t.matchAll(RE)) out.push({ word: m[0], suggestion: matchCase(m[0], WORDS[m[0].toLowerCase()]) });
+  for (const m of t.matchAll(RE)) out.push(autoOk(m[0])
+    ? { word: m[0], suggestion: matchCase(m[0], WORDS[m[0].toLowerCase()]) }
+    : { word: m[0], suggestion: `check: keep if it's part of a name; otherwise use "${matchCase(m[0], WORDS[m[0].toLowerCase()])}"` });
   for (const m of t.matchAll(FLAG)) out.push({ word: m[0], suggestion: "check: use grade/grades/graded if this is about grading" });
   return out;
 }
