@@ -1,0 +1,747 @@
+{
+ "_about": "Seasonal hooks for collegeainews. Windows are 'fixed' (MM-DD, may wrap past New Year) or 'relative' to term anchors (springStart, springCensus, springBreak, springFinals, fallStart, fallCensus, fallBreak, fallFinals), which readers can adjust in Settings. Priority 1 = highest. Copy rules: name what faculty are doing first, one concrete action, 1-3 sentences, no unverified statistics, laws or deadlines.",
+ "hooks": [
+  {
+   "id": "winter-break-prep",
+   "title": "What did last semester teach you about AI?",
+   "blurbs": [
+    "Before you rebuild your syllabus, spend ten minutes on last term. Which assignments did AI make too easy? Which ones held up? Start your revisions there.",
+    "Last term's AI-heavy assignments are worth a second look. Redesigning one key assignment often does more than rewriting the whole policy."
+   ],
+   "cta": {
+    "label": "Stories on course and assignment redesign",
+    "tag": "course-design"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "12-18",
+     "end": "01-07"
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "course-design",
+    "assessment-redesign",
+    "syllabus-policy"
+   ],
+   "keywords": [
+    "redesign",
+    "assignment",
+    "syllabus",
+    "assessment",
+    "course design"
+   ]
+  },
+  {
+   "id": "spring-semester-start",
+   "title": "New semester, new AI policy?",
+   "blurbs": [
+    "Students meet a different AI policy in every class. A clear, one-paragraph statement in your syllabus, plus a two-minute talk on day one, prevents most of the confusion later.",
+    "Try this on day one: ask students how they already use AI. You'll learn more than you expect, and they'll take your policy more seriously because you asked."
+   ],
+   "cta": {
+    "label": "Stories on syllabus AI policies",
+    "tag": "syllabus-policy"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springStart",
+     "startOffsetDays": -14,
+     "endOffsetDays": 10
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "syllabus-policy",
+    "academic-integrity",
+    "first-day",
+    "student-perspectives"
+   ],
+   "keywords": [
+    "syllabus",
+    "AI policy",
+    "acceptable use",
+    "first day",
+    "guidelines"
+   ]
+  },
+  {
+   "id": "add-drop-baseline",
+   "title": "Get a baseline before AI blurs it",
+   "blurbs": [
+    "A short, in-class, handwritten or spoken response in the first weeks shows you each student's own voice. You'll use it later when a polished submission doesn't sound like them.",
+    "Early, low-stakes writing done in class helps students and helps you. It also tells you more about who wrote what than any AI detector."
+   ],
+   "cta": {
+    "label": "Stories on assessment and integrity",
+    "tag": "assessment-redesign"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springStart",
+     "startOffsetDays": 11,
+     "endOffsetDays": 28
+    },
+    {
+     "type": "relative",
+     "anchor": "fallStart",
+     "startOffsetDays": 11,
+     "endOffsetDays": 28
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "assessment-redesign",
+    "academic-integrity",
+    "ai-detection"
+   ],
+   "keywords": [
+    "assessment",
+    "integrity",
+    "detector",
+    "detection",
+    "cheating"
+   ]
+  },
+  {
+   "id": "census-day",
+   "title": "The 45th-day snapshot: who's still with you?",
+   "blurbs": [
+    "Census day is when the institution counts who stayed. It's also a good time for your own count: which students have gone quiet? AI-driven early-alert and analytics tools promise to flag them sooner. See what's working, and where privacy concerns come in.",
+    "By census day you've seen enough work to spot patterns, including students who lean on AI to cover for falling behind. Often the fix is outreach, not a penalty.",
+    "Retention is everyone's metric now. See how campuses are using AI tutors and chat-based advising to support students before they drop."
+   ],
+   "cta": {
+    "label": "Stories on retention and student support",
+    "tag": "retention"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springCensus",
+     "startOffsetDays": -5,
+     "endOffsetDays": 7
+    },
+    {
+     "type": "relative",
+     "anchor": "fallCensus",
+     "startOffsetDays": -5,
+     "endOffsetDays": 7
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "retention",
+    "learning-analytics",
+    "early-alert",
+    "ai-tutoring",
+    "student-privacy"
+   ],
+   "keywords": [
+    "retention",
+    "early alert",
+    "analytics",
+    "tutor",
+    "advising",
+    "FERPA",
+    "privacy"
+   ]
+  },
+  {
+   "id": "midterms",
+   "title": "Midterms in the age of AI",
+   "blurbs": [
+    "Questions that ask students to apply ideas to something from your class (a discussion, a local case, a dataset you built together) are much harder to outsource than recall questions.",
+    "Grading a stack of midterms? AI can help you draft feedback faster. You still decide what's true and fair. See how faculty are setting those limits."
+   ],
+   "cta": {
+    "label": "Stories on exams and AI feedback",
+    "tag": "exam-design"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springStart",
+     "startOffsetDays": 42,
+     "endOffsetDays": 56
+    },
+    {
+     "type": "relative",
+     "anchor": "fallStart",
+     "startOffsetDays": 42,
+     "endOffsetDays": 56
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "assessment-redesign",
+    "exam-design",
+    "ai-feedback",
+    "academic-integrity"
+   ],
+   "keywords": [
+    "exam",
+    "midterm",
+    "feedback",
+    "grading",
+    "assessment",
+    "integrity"
+   ]
+  },
+  {
+   "id": "spring-break",
+   "title": "Spring break: a low-stakes week to try AI yourself",
+   "blurbs": [
+    "Give AI the hardest assignment you'll set this semester and see what it produces. Twenty minutes of that will teach you more than reading another think piece.",
+    "Your spring break reading list: the AI-in-higher-ed stories you missed while you were teaching.",
+    "Rest is allowed. If you do want to tinker, try one 15-minute AI experiment that will pay off in the second half of the semester."
+   ],
+   "cta": {
+    "label": "What you missed",
+    "tag": "digest"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springBreak",
+     "startOffsetDays": -3,
+     "endOffsetDays": 9
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "faculty-development",
+    "try-it",
+    "digest"
+   ],
+   "keywords": [
+    "faculty",
+    "training",
+    "professional development",
+    "workshop"
+   ]
+  },
+  {
+   "id": "advising-planning",
+   "title": "Advising students for an AI-shaped job market",
+   "blurbs": [
+    "Students are asking whether their major will still matter. See what employers say they want from graduates who use AI, and what that means for advising.",
+    "Planning next term? See how departments are adding AI literacy, whether as a new course or a module inside existing ones."
+   ],
+   "cta": {
+    "label": "Stories on careers and AI literacy",
+    "tag": "careers"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springBreak",
+     "startOffsetDays": 10,
+     "endOffsetDays": 40
+    },
+    {
+     "type": "relative",
+     "anchor": "fallStart",
+     "startOffsetDays": 60,
+     "endOffsetDays": 92
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "careers",
+    "ai-literacy",
+    "curriculum",
+    "advising"
+   ],
+   "keywords": [
+    "jobs",
+    "employers",
+    "graduates",
+    "careers",
+    "AI literacy",
+    "curriculum",
+    "advising"
+   ]
+  },
+  {
+   "id": "tenure-review",
+   "title": "Your AI teaching work counts. Document it.",
+   "blurbs": [
+    "If you redesigned assignments or piloted AI tools this year, that's teaching innovation. See how faculty are presenting it in tenure and review files.",
+    "Can AI help draft your teaching statement? Many institutions now have policies on this. Check yours first."
+   ],
+   "cta": {
+    "label": "Stories on faculty careers and policy",
+    "tag": "faculty-careers"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "02-01",
+     "end": "02-28"
+    },
+    {
+     "type": "fixed",
+     "start": "09-15",
+     "end": "10-10"
+    }
+   ],
+   "priority": 4,
+   "boostTags": [
+    "faculty-careers",
+    "scholarship-of-teaching",
+    "institutional-policy"
+   ],
+   "keywords": [
+    "tenure",
+    "promotion",
+    "faculty",
+    "teaching statement",
+    "policy"
+   ]
+  },
+  {
+   "id": "earth-day",
+   "title": "The environmental cost of a prompt",
+   "blurbs": [
+    "AI uses a lot of energy and water. See what the research says, and how faculty are discussing it with students who care about sustainability."
+   ],
+   "cta": {
+    "label": "Stories on sustainability and AI ethics",
+    "tag": "sustainability"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "04-18",
+     "end": "04-23"
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "sustainability",
+    "ai-ethics"
+   ],
+   "keywords": [
+    "energy",
+    "water",
+    "climate",
+    "sustainability",
+    "environment",
+    "ethics"
+   ]
+  },
+  {
+   "id": "final-projects",
+   "title": "Show the thinking, not just the product",
+   "blurbs": [
+    "Ask for process: drafts, a short reflection, a 3-minute oral defense. These make AI help visible and keep the thinking with the student.",
+    "Final projects are where students are most tempted to hand the work to AI. A quick check-in conference gets the work back on track."
+   ],
+   "cta": {
+    "label": "Stories on process-based assessment",
+    "tag": "process-pedagogy"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springFinals",
+     "startOffsetDays": -21,
+     "endOffsetDays": -8
+    },
+    {
+     "type": "relative",
+     "anchor": "fallFinals",
+     "startOffsetDays": -21,
+     "endOffsetDays": -8
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "assessment-redesign",
+    "process-pedagogy",
+    "oral-assessment"
+   ],
+   "keywords": [
+    "project",
+    "drafts",
+    "oral",
+    "process",
+    "assessment"
+   ]
+  },
+  {
+   "id": "finals",
+   "title": "AI as a tool, human thought as the requirement",
+   "blurbs": [
+    "Encouraging AI use and requiring original thinking can go together. Final assessments are where you show students that the thinking is the part that's theirs.",
+    "As you grade, ask one question: could this answer exist without the student having learned anything? If so, change that question for next term.",
+    "Integrity cases peak during finals. Before you rely on an AI detector, read what the research says about false positives, especially for multilingual writers."
+   ],
+   "cta": {
+    "label": "Stories on grading and integrity",
+    "tag": "academic-integrity"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springFinals",
+     "startOffsetDays": -7,
+     "endOffsetDays": 7
+    },
+    {
+     "type": "relative",
+     "anchor": "fallFinals",
+     "startOffsetDays": -7,
+     "endOffsetDays": 7
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "academic-integrity",
+    "ai-detection",
+    "assessment-redesign",
+    "grading"
+   ],
+   "keywords": [
+    "grading",
+    "integrity",
+    "detector",
+    "exam",
+    "assessment"
+   ]
+  },
+  {
+   "id": "course-evaluations",
+   "title": "What are students saying about AI in your class?",
+   "blurbs": [
+    "Think about adding one question to your end-of-term survey: \"How did AI help or hurt your learning in this course?\" The answers will help you plan next term.",
+    "Some campuses now use AI to summarize course evaluations. See what that means for faculty."
+   ],
+   "cta": {
+    "label": "Stories on student perspectives",
+    "tag": "student-perspectives"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "springFinals",
+     "startOffsetDays": -14,
+     "endOffsetDays": 7
+    },
+    {
+     "type": "relative",
+     "anchor": "fallFinals",
+     "startOffsetDays": -14,
+     "endOffsetDays": 7
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "student-perspectives",
+    "course-evaluation",
+    "institutional-policy"
+   ],
+   "keywords": [
+    "students",
+    "survey",
+    "evaluation",
+    "feedback"
+   ]
+  },
+  {
+   "id": "commencement",
+   "title": "Sending graduates into an AI workplace",
+   "blurbs": [
+    "Your graduates are going into jobs that are changing as they start them. See what recent alumni and employers say helped most, and what didn't."
+   ],
+   "cta": {
+    "label": "Stories on careers",
+    "tag": "careers"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "05-08",
+     "end": "05-25"
+    },
+    {
+     "type": "fixed",
+     "start": "12-12",
+     "end": "12-20"
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "careers",
+    "ai-literacy",
+    "workforce"
+   ],
+   "keywords": [
+    "graduates",
+    "jobs",
+    "employers",
+    "hiring",
+    "entry-level",
+    "workforce"
+   ]
+  },
+  {
+   "id": "summer-redesign",
+   "title": "Summer is for redesign",
+   "blurbs": [
+    "Pick one course, one assignment, and one change. A summer AI redesign can fit into a few afternoons.",
+    "Summer reading: the year's most useful research on AI and learning, in short summaries.",
+    "Teaching a compressed summer session? AI-supported practice and feedback can help students keep up with the faster pace."
+   ],
+   "cta": {
+    "label": "Stories on course design and research",
+    "tag": "course-design"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "06-01",
+     "end": "07-31"
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "course-design",
+    "faculty-development",
+    "research",
+    "summer-teaching"
+   ],
+   "keywords": [
+    "redesign",
+    "course",
+    "research",
+    "study",
+    "faculty"
+   ]
+  },
+  {
+   "id": "accessibility-check",
+   "title": "Accessible by design, with AI's help",
+   "blurbs": [
+    "AI captioning, alt-text drafting, and document remediation can help make course materials accessible before term starts. Check the output carefully: some of it is reliable, and some still needs a human."
+   ],
+   "cta": {
+    "label": "Stories on accessibility",
+    "tag": "accessibility"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "07-10",
+     "end": "08-10"
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "accessibility",
+    "course-design"
+   ],
+   "keywords": [
+    "accessibility",
+    "accessible",
+    "captioning",
+    "alt text",
+    "disability"
+   ]
+  },
+  {
+   "id": "fall-semester-start",
+   "title": "A new class has arrived, and they grew up with AI",
+   "blurbs": [
+    "This fall's first-year students may have used AI through much of high school. Find out what they already know, and what they think they know.",
+    "New faculty: get oriented to your campus's AI landscape: policies, tools, and the people to ask.",
+    "Day-one AI conversation starters that actually get students talking."
+   ],
+   "cta": {
+    "label": "Stories on syllabus policies and students",
+    "tag": "syllabus-policy"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "fallStart",
+     "startOffsetDays": -14,
+     "endOffsetDays": 10
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "syllabus-policy",
+    "first-day",
+    "student-perspectives",
+    "new-faculty"
+   ],
+   "keywords": [
+    "syllabus",
+    "AI policy",
+    "first-year",
+    "students",
+    "orientation"
+   ]
+  },
+  {
+   "id": "cybersecurity-month",
+   "title": "Is your AI tool FERPA-safe?",
+   "blurbs": [
+    "Pasting student work into a public chatbot may put student data at risk. Learn how to tell whether a tool meets your campus's privacy rules.",
+    "AI-written phishing emails are getting better, and faculty inboxes are a target. Here's what to watch for."
+   ],
+   "cta": {
+    "label": "Stories on privacy and security",
+    "tag": "data-security"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "10-01",
+     "end": "10-31"
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "student-privacy",
+    "data-security",
+    "institutional-policy"
+   ],
+   "keywords": [
+    "privacy",
+    "FERPA",
+    "security",
+    "cyberattack",
+    "breach",
+    "phishing",
+    "hack"
+   ]
+  },
+  {
+   "id": "open-access-week",
+   "title": "AI and your scholarship",
+   "blurbs": [
+    "Publishers, journals, and funders are setting AI disclosure rules. See how the policies compare, and what they mean for your next submission or review."
+   ],
+   "cta": {
+    "label": "Stories on research and publishing",
+    "tag": "research"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "10-19",
+     "end": "10-26"
+    }
+   ],
+   "priority": 2,
+   "boostTags": [
+    "research",
+    "publishing",
+    "peer-review"
+   ],
+   "keywords": [
+    "journal",
+    "publishing",
+    "peer review",
+    "research",
+    "disclosure"
+   ]
+  },
+  {
+   "id": "halloween",
+   "title": "AI horror stories from the classroom",
+   "blurbs": [
+    "Hallucinated citations, detectors that flag famous historical texts as AI-written. This week's real stories, and what they teach us."
+   ],
+   "cta": {
+    "label": "Stories on AI literacy and detection",
+    "tag": "ai-detection"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "10-27",
+     "end": "10-31"
+    }
+   ],
+   "priority": 4,
+   "boostTags": [
+    "ai-literacy",
+    "ai-detection"
+   ],
+   "keywords": [
+    "hallucination",
+    "citation",
+    "detector",
+    "mistake",
+    "error"
+   ]
+  },
+  {
+   "id": "thanksgiving-break",
+   "title": "A pause before the final push",
+   "blurbs": [
+    "One thing AI saved you time on this semester, and one thing it didn't. Use the break to reflect, then finish strong.",
+    "Catch-up reading for the long weekend: the stories you missed this fall."
+   ],
+   "cta": {
+    "label": "What you missed",
+    "tag": "digest"
+   },
+   "windows": [
+    {
+     "type": "relative",
+     "anchor": "fallBreak",
+     "startOffsetDays": -3,
+     "endOffsetDays": 4
+    }
+   ],
+   "priority": 1,
+   "boostTags": [
+    "digest",
+    "faculty-development"
+   ],
+   "keywords": []
+  },
+  {
+   "id": "year-in-review",
+   "title": "The year in AI and higher ed",
+   "blurbs": [
+    "The policies, tools, lawsuits, and classroom experiments that shaped this year, plus what to watch next semester."
+   ],
+   "cta": {
+    "label": "Top stories from recent weeks",
+    "tag": "year-in-review"
+   },
+   "windows": [
+    {
+     "type": "fixed",
+     "start": "12-12",
+     "end": "12-31"
+    }
+   ],
+   "priority": 3,
+   "boostTags": [
+    "digest",
+    "year-in-review"
+   ],
+   "keywords": []
+  }
+ ],
+ "fallback": {
+  "id": "evergreen",
+  "title": "Keep the thinking human",
+  "blurbs": [
+   "AI can draft, summarize, and brainstorm. The judgment is still the student's, and yours. Today's stories on getting that balance right."
+  ],
+  "cta": null,
+  "boostTags": [],
+  "keywords": []
+ }
+}

@@ -11,6 +11,9 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | File | What it does |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | The app itself |
+| `seasonal.js` | Date logic for the seasonal notes and the world-events line |
+| `data/seasonal-hooks.json` | The "This week on campus" notes and when each one shows |
+| `data/world-events.json` | The "Around the world" line (sports and other big events). **Refresh every year** |
 | `data/news.json` | The stories (starts with 11 hand-picked ones) |
 | `scripts/update-news.mjs` | Finds new stories and adds them to `news.json` |
 | `scripts/config.mjs` | Search terms, extra RSS feeds and how long to keep stories |
@@ -103,6 +106,7 @@ Add an entry to `items` in `data/news.json`:
   "whyItMatters": "A few lines on why this matters to professors and students.",
   "forInstructors": false,
   "tools": ["Tool name"],
+  "tags": ["syllabus-policy", "academic-integrity"],
   "date": "2026-12-19",
   "source": "Outlet name",
   "url": "https://...",
@@ -112,6 +116,23 @@ Add an entry to `items` in `data/news.json`:
 ```
 
 `category` is `tools`, `research`, `policy` or `careers`. Hand-added stories marked `"curated": true` that are free with .edu stay in the feed even after `KEEP_DAYS`, until you remove them.
+
+`tags` is optional. It helps a story rise to the top when it fits the current seasonal note (see below).
+
+## Seasonal notes ("This week on campus")
+
+At the top of the All tab, readers see one short note tied to the academic calendar (syllabus prep, census day, midterms, finals, commencement and so on), plus at most one "Also this week" line. Each note has two or three versions that rotate between visits, a button that opens the matching stories, and an × to hide it. When nothing is in season, the evergreen note "Keep the thinking human" shows instead.
+
+- **Timing:** notes are set from typical US semester dates. Readers can change their own term dates, pick a quarter calendar, and set census day (10, 12, 21 or 45) under the ⚙ **Settings** button. Settings stay on that reader's device. Thanksgiving is worked out automatically.
+- **Stories that fit the note** move up the feed, right after free-for-.edu stories. Nothing is hidden. A story fits when its `tags` include one of the note's `boostTags`, or its text includes one of the note's `keywords`. The daily Claude runs add tags from this list: `syllabus-policy`, `academic-integrity`, `ai-detection`, `assessment-redesign`, `exam-design`, `process-pedagogy`, `oral-assessment`, `grading`, `ai-feedback`, `course-design`, `course-evaluation`, `student-perspectives`, `first-day`, `retention`, `learning-analytics`, `early-alert`, `ai-tutoring`, `student-privacy`, `data-security`, `institutional-policy`, `faculty-development`, `faculty-careers`, `new-faculty`, `careers`, `workforce`, `ai-literacy`, `curriculum`, `advising`, `research`, `publishing`, `peer-review`, `sustainability`, `ai-ethics`, `accessibility`.
+- **To edit a note**, change `data/seasonal-hooks.json`. Windows are either fixed dates (`"start": "10-01", "end": "10-31"`) or days before/after a term date (`"anchor": "fallStart", "startOffsetDays": -14, "endOffsetDays": 10`). Priority 1 wins. Keep the copy in American English and leave out statistics you can't source.
+- **Preview another day:** add `?asof=2027-03-15` to the address (for example `https://collegeainews.netlify.app/?asof=2027-03-15`).
+
+## Around the world line
+
+A one-line strip under the header names one big event at a time (Super Bowl, March Madness, the Women's World Cup and so on), from a few days before it starts until the day after it ends. Readers can hide an event with × or turn the line off in Settings. It uses plain text and an emoji only, no logos.
+
+**Refresh `data/world-events.json` every year.** The dates are for 2027 only. Add an event only once its dates are confirmed.
 
 ## Good to know
 

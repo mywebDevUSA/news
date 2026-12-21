@@ -76,3 +76,44 @@ strong{font-weight:800;color:inherit}
 .save.on-yel{background:transparent;border-color:rgba(16,20,24,.45);color:var(--yel-ink)}
 .save.on-yel[aria-pressed=true]{background:var(--yel-ink);color:var(--yel);border-color:var(--yel-ink)}
 .grid .savedbrief{grid-column:1/-1;margin-bottom:0}
+
+/* seasonal notes, world line, settings */
+.toprow{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.gear{border:1px solid var(--line);background:var(--card);border-radius:999px;width:44px;height:44px;font-size:20px;line-height:1;cursor:pointer;flex:none}
+.gear:hover{border-color:var(--ink)}
+.world{border-bottom:1px solid var(--line);background:var(--soft);font-size:14.5px}
+.world .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px;position:relative;padding-right:56px}
+.wkick{font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--slate);flex:none}
+.wtext{flex:1}
+.world .x{top:50%;transform:translateY(-50%);right:clamp(8px,3vw,32px)}
+.hooks{margin-bottom:20px;display:grid;gap:10px}
+.hook{position:relative;border:1px solid var(--line);border-left:6px solid var(--yel);background:var(--card);border-radius:16px;padding:18px 56px 18px 20px;display:grid;gap:8px}
+.hookkick{margin:0;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+.hook h2,.hookview h2{margin:0;font-size:clamp(20px,2.6vw,26px);line-height:1.2;font-weight:800}
+.hook p{margin:0;max-width:75ch;color:var(--slate);font-size:16px}
+.hookcta{justify-self:start;border:0;background:var(--ink);color:var(--bg);border-radius:999px;padding:9px 18px;min-height:44px;font-weight:700;font-size:15px;cursor:pointer}
+.also{margin:0;font-size:15px;color:var(--slate);padding:0 4px}
+.also span{font-weight:700}
+.also strong{color:var(--ink)}
+.linkbtn{border:0;background:none;padding:4px 2px;text-decoration:underline;text-underline-offset:3px;font-weight:700;cursor:pointer;color:var(--ink)}
+.linkbtn.dim{color:var(--slate);font-weight:600;margin-left:6px}
+.hookview{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.settings{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:0;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
+.settings::backdrop{background:rgba(0,0,0,.45)}
+.settings form{padding:20px 22px;display:grid;gap:14px}
+.sethead{display:flex;align-items:center;justify-content:space-between}
+.sethead h2{margin:0;font-size:22px}
+.settings .x{position:static}
+.sethelp,.hint{margin:0;color:var(--slate);font-size:14px;font-weight:400}
+.settings fieldset{border:1px solid var(--line);border-radius:12px;margin:0;padding:10px 14px 14px;display:grid;gap:10px}
+.settings legend{font-weight:800;padding:0 6px}
+.settings .dates label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;font-size:15px}
+.settings input[type=date],.settings select{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 8px;min-height:40px}
+.settings .radio{display:flex;align-items:center;gap:8px;font-size:15px;min-height:32px}
+.settings .inline{font-size:15px}
+.setbtns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.setbtns button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:700;cursor:pointer}
+.setbtns .primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (max-width:560px){.world .wrap{flex-wrap:wrap;gap:4px 10px}.settings .dates label{grid-template-columns:1fr}}
+main.wrap{padding-top:24px;padding-bottom:40px}
+@media (max-width:560px){.wkick{flex-basis:100%}.wtext{flex-basis:calc(100% - 40px)}.world .x{top:8px;transform:none}}

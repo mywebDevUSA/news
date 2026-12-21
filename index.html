@@ -21,7 +21,10 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>AI in higher education</h1>
+    <div class="toprow">
+      <h1>AI in higher education</h1>
+      <button type="button" class="gear" id="gear" aria-haspopup="dialog" aria-label="Settings" title="Settings">⚙</button>
+    </div>
     <p class="meta" id="meta">Loading the latest stories…</p>
     <div class="bar">
       <div class="chips" id="chips" role="group" aria-label="Filter stories"></div>
@@ -29,18 +32,55 @@
     </div>
   </div>
 </header>
+<div class="world" id="world" hidden></div>
 <main class="wrap">
+  <section id="hooks" class="hooks" aria-label="This week on campus" hidden></section>
+  <div id="hookview" class="hookview" hidden></div>
   <section id="intro" class="intro" aria-label="Today's briefing" hidden></section>
   <section class="grid" id="grid" aria-label="Stories" aria-live="polite"></section>
   <p class="restore" id="restore"></p>
 </main>
 <div class="sharemenu" id="sharemenu" role="menu" aria-label="Share this story" hidden></div>
+<dialog class="settings" id="settings" aria-labelledby="setTitle">
+  <form method="dialog" id="setForm">
+    <div class="sethead"><h2 id="setTitle">Settings</h2><button type="submit" class="x" aria-label="Close settings">×</button></div>
+    <p class="sethelp">These settings stay on this device. They set the timing of the seasonal notes at the top of the page.</p>
+    <fieldset>
+      <legend>Academic calendar</legend>
+      <label class="radio"><input type="radio" name="calendar" value="semester"> Semester</label>
+      <label class="radio"><input type="radio" name="calendar" value="quarter"> Quarter</label>
+    </fieldset>
+    <fieldset class="dates">
+      <legend>Term dates <span class="hint">(month and day; the year doesn't matter)</span></legend>
+      <label><span id="lblSpring">Spring term starts</span><input type="date" name="springStart"></label>
+      <label><span id="lblBreak">Spring break</span><input type="date" name="springBreak"></label>
+      <label><span id="lblSpringFinals">Spring finals begin</span><input type="date" name="springFinals"></label>
+      <label><span id="lblFall">Fall term starts</span><input type="date" name="fallStart"></label>
+      <label><span>Fall finals begin</span><input type="date" name="fallFinals"></label>
+      <p class="hint">Thanksgiving break is set automatically.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Census / 45th day</legend>
+      <label class="inline">Census is day <select name="census"><option>10</option><option>12</option><option>21</option><option>45</option></select> of the term</label>
+    </fieldset>
+    <fieldset>
+      <legend>Around the world</legend>
+      <label class="radio"><input type="checkbox" name="world"> Show the sports and world events line</label>
+    </fieldset>
+    <div class="setbtns">
+      <button type="button" id="setRestore">Bring back hidden notes</button>
+      <button type="button" id="setReset">Reset to defaults</button>
+      <button type="submit" class="primary">Done</button>
+    </div>
+  </form>
+</dialog>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <footer>
   <div class="wrap">
     <p>Thank you for reading today's updates. Opinions expressed are our own.</p>
   </div>
 </footer>
+<script src="seasonal.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

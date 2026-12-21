@@ -15,6 +15,28 @@
   } catch (e) {}
   if (!CATS.some(([k]) => k === filter)) filter = "all";
 
+  // ---------- seasonal hooks and world events (state) ----------
+  const S = window.Seasonal;
+  let hooksData = { hooks: [], fallback: null }, eventsData = [];
+  let settings = {}, hookDismissed = new Set(), worldDismissed = new Set(), visits = 0;
+  let hookView = null; // the hook whose stories are being shown, if any
+  try {
+    settings = JSON.parse(localStorage.getItem("settings") || "{}") || {};
+    hookDismissed = new Set(JSON.parse(localStorage.getItem("hookDismissed") || "[]"));
+    worldDismissed = new Set(JSON.parse(localStorage.getItem("worldDismissed") || "[]"));
+    visits = (+localStorage.getItem("visits") || 0) + 1;
+    localStorage.setItem("visits", String(visits));
+  } catch (e) {}
+  const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  // ?asof=2027-03-15 previews the page as of another day (for checking the seasonal notes).
+  const today = () => {
+    const m = /[?&]asof=(\d{4}-\d{2}-\d{2})/.exec(location.search);
+    return (m && S && S.parseYMD(m[1])) || new Date();
+  };
+  const activeHooks = () => S ? S.activeHooks(hooksData.hooks, today(), settings, hookDismissed) : [];
+  const heroHook = () => { const a = activeHooks(); return a.length ? a[0].hook : null; };
+  const fits = (i, h) => !!(S && h && S.matches(i, h));
+
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // Text from news.json may mark key words as **bold**; everything else stays plain text.
   const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
@@ -69,8 +91,11 @@
   }
 
   // Free-for-.edu first everywhere. In the Campus AI tools tab, tools that help instructors come next.
+  // Stories that fit this week's seasonal note come right after free-for-.edu ones. Nothing is hidden.
+  let boostHook = null;
   const rank = i => {
     if (i.freeEdu) return 0;
+    if (boostHook && fits(i, boostHook)) return 0.5;
     if (filter === "tools" && i.forInstructors) return 1;
     return i.category === "tools" ? 2 : i.category === "research" ? 3 : i.category === "careers" ? 4 : 5;
   };
@@ -78,6 +103,7 @@
   const matchQ = i => !query || [i.title, i.summary, i.whyItMatters, i.source, i.offer, ...(i.tools || [])].join(" ").toLowerCase().includes(query);
 
   function list() {
+    boostHook = heroHook();
     return items.filter(i => !dismissed.has(i.id) && matchCat(i, filter) && matchQ(i))
       .sort((a, b) => rank(a) - rank(b) || String(b.date).localeCompare(String(a.date)));
   }
@@ -140,10 +166,77 @@
     $("restore").innerHTML = "";
   }
 
+  // ---------- seasonal notes ----------
+  const pick = (arr, salt) => arr && arr.length ? arr[(visits + salt) % arr.length] : "";
+  const hash = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0);
+  function renderHooks() {
+    const el = $("hooks");
+    if (filter !== "all" || query || hookView || !S) { el.hidden = true; return; }
+    const act = activeHooks();
+    const hero = act[0] || null, also = act[1] || null;
+    const h = hero ? hero.hook : hooksData.fallback;
+    if (!h || (!hero && hookDismissed.has(`evergreen@${S.ymd(today())}`))) { el.hidden = true; return; }
+    const key = hero ? hero.key : `evergreen@${S.ymd(today())}`;
+    const cta = h.cta ? `<button type="button" class="hookcta" data-hookcta="${esc(h.id)}">${esc(h.cta.label)} →</button>` : "";
+    el.innerHTML = `<article class="hook">
+        <button type="button" class="x" data-hookx="${esc(key)}" aria-label="Hide this note" title="Hide this note">×</button>
+        <p class="hookkick">This week on campus</p>
+        <h2>${esc(h.title)}</h2>
+        <p>${rich(pick(h.blurbs, hash(h.id)))}</p>
+        ${cta}
+      </article>
+      ${also ? `<p class="also"><span>Also this week:</span> <strong>${esc(also.hook.title)}</strong>${also.hook.cta ? ` <button type="button" class="linkbtn" data-hookcta="${esc(also.hook.id)}">${esc(also.hook.cta.label)}</button>` : ""} <button type="button" class="linkbtn dim" data-hookx="${esc(also.key)}" aria-label="Hide: ${esc(also.hook.title)}">Hide</button></p>` : ""}`;
+    el.hidden = false;
+  }
+
+  function hookList(h) {
+    const live = items.filter(i => !dismissed.has(i.id));
+    const tag = h.cta && h.cta.tag;
+    if (tag === "digest") { // what you missed: the last two weeks, newest first
+      const cut = S.ymd(new Date(today() - 14 * 864e5));
+      return live.filter(i => String(i.date) >= cut).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    }
+    if (tag === "year-in-review") { // the biggest recent stories: free offers and annotated stories first
+      return live.slice().sort((a, b) => (!!b.freeEdu - !!a.freeEdu) || (!!b.whyItMatters - !!a.whyItMatters) || String(b.date).localeCompare(String(a.date))).slice(0, 24);
+    }
+    return live.filter(i => fits(i, h) || (tag && (i.tags || []).includes(tag)))
+      .sort((a, b) => (!!b.freeEdu - !!a.freeEdu) || String(b.date).localeCompare(String(a.date)));
+  }
+  function renderHookView() {
+    const h = hookView, l = hookList(h);
+    $("hookview").hidden = false;
+    $("hookview").innerHTML = `<div><p class="hookkick">This week on campus</p><h2>${esc(h.cta ? h.cta.label : h.title)}</h2></div>
+      <button type="button" class="share" data-hookback>← All stories</button>`;
+    $("grid").innerHTML = l.length ? l.map(card).join("")
+      : `<div class="empty">No stories on this yet. New ones arrive with each briefing. <button type="button" class="linkbtn" data-hookback>See all stories</button></div>`;
+    $("restore").innerHTML = "";
+  }
+
+  // ---------- around the world ----------
+  function renderWorld() {
+    const el = $("world");
+    const s = S ? S.settingsWithDefaults(settings) : { world: false };
+    const ev = s.world && S ? S.activeEvent(eventsData, today(), worldDismissed) : null;
+    if (!ev) { el.hidden = true; return; }
+    el.innerHTML = `<div class="wrap"><span class="wkick">Around the world</span>
+      <span class="wtext"><span aria-hidden="true">${esc(ev.emoji || "")}</span> <strong>${esc(ev.label)}</strong>${ev.location ? ` · ${esc(ev.location)}` : ""}. ${esc(ev.line)}</span>
+      <button type="button" class="x" data-worldx="${esc(ev.id)}" aria-label="Hide this line" title="Hide">×</button></div>`;
+    el.hidden = false;
+  }
+  $("world").addEventListener("click", e => {
+    const x = e.target.closest("[data-worldx]");
+    if (x) { worldDismissed.add(x.dataset.worldx); store("worldDismissed", [...worldDismissed]); renderWorld(); }
+  });
+
   function render() {
+    if (filter !== "all" || query) hookView = null;
+    renderWorld();
+    renderHooks();
+    $("hookview").hidden = !hookView;
     $("chips").innerHTML = CATS.map(([k, l]) =>
       `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${l}<span class="n">${k === "saved" ? saved.length : items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
     renderIntro();
+    if (hookView) { $("intro").hidden = true; renderHookView(); return; }
     if (filter === "saved") { renderSaved(); return; }
     const l = list();
     $("grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
@@ -161,7 +254,7 @@
   $("chips").addEventListener("click", e => {
     const b = e.target.closest("button[data-k]");
     if (!b) return;
-    filter = b.dataset.k;
+    filter = b.dataset.k; hookView = null;
     try { localStorage.setItem("filter", filter); } catch (err) {}
     render();
   });
@@ -205,7 +298,7 @@
   }
   $("intro").addEventListener("click", onSaveClick);
   $("grid").addEventListener("click", e => {
-    if (onSaveClick(e)) return;
+    if (onSaveClick(e) || onHookClick(e)) return;
     const x = e.target.closest("[data-dismiss]");
     if (x) {
       const id = x.dataset.dismiss;
@@ -223,6 +316,70 @@
   $("restore").addEventListener("click", e => {
     if (e.target.closest("#restoreBtn")) { dismissed.clear(); saveDismissed(); render(); }
   });
+
+  const hookById = id => (hooksData.hooks || []).find(h => h.id === id) || (hooksData.fallback && hooksData.fallback.id === id ? hooksData.fallback : null);
+  function onHookClick(e) {
+    const c = e.target.closest("[data-hookcta]");
+    if (c) {
+      const h = hookById(c.dataset.hookcta);
+      if (h) { hookView = h; render(); $("hookview").scrollIntoView({ block: "start" }); }
+      return true;
+    }
+    const x = e.target.closest("[data-hookx]");
+    if (x) {
+      hookDismissed.add(x.dataset.hookx); store("hookDismissed", [...hookDismissed]); render();
+      toast("Note hidden. You can bring it back in <strong>Settings</strong>.");
+      return true;
+    }
+    if (e.target.closest("[data-hookback]")) { hookView = null; render(); return true; }
+    return false;
+  }
+  $("hooks").addEventListener("click", onHookClick);
+  $("hookview").addEventListener("click", onHookClick);
+
+  // ---------- settings ----------
+  const dlg = $("settings"), form = $("setForm");
+  const toDateInput = mmdd => `${new Date().getFullYear()}-${mmdd}`;
+  function fillSettings() {
+    const s = S.settingsWithDefaults(settings);
+    form.calendar.value = s.calendar;
+    for (const k of ["springStart", "springBreak", "springFinals", "fallStart", "fallFinals"]) form[k].value = toDateInput(s[k]);
+    const sel = form.census;
+    if (![...sel.options].some(o => +o.value === s.census)) sel.add(new Option(String(s.census)));
+    sel.value = String(s.census);
+    form.world.checked = s.world;
+    const q = s.calendar === "quarter";
+    $("lblSpring").textContent = q ? "Winter quarter starts" : "Spring term starts";
+    $("lblBreak").textContent = q ? "Break between winter and spring quarters" : "Spring break";
+    $("lblSpringFinals").textContent = q ? "Spring quarter finals begin" : "Spring finals begin";
+    $("lblFall").textContent = q ? "Fall quarter starts" : "Fall term starts";
+  }
+  function readSettings(changedCalendar) {
+    if (changedCalendar) settings = { calendar: form.calendar.value, world: form.world.checked };
+    else {
+      const next = { calendar: form.calendar.value, census: +form.census.value, world: form.world.checked };
+      for (const k of ["springStart", "springBreak", "springFinals", "fallStart", "fallFinals"]) {
+        const m = /^\d{4}-(\d{2}-\d{2})$/.exec(form[k].value);
+        if (m) next[k] = m[1];
+      }
+      settings = next;
+    }
+    store("settings", settings);
+    fillSettings();
+    render();
+  }
+  $("gear").addEventListener("click", () => {
+    if (!S) return;
+    fillSettings();
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  });
+  form.addEventListener("change", e => readSettings(e.target.name === "calendar"));
+  $("setReset").addEventListener("click", () => { settings = {}; store("settings", settings); fillSettings(); render(); toast("Settings reset."); });
+  $("setRestore").addEventListener("click", () => {
+    hookDismissed.clear(); worldDismissed.clear(); store("hookDismissed", []); store("worldDismissed", []); render();
+    toast("Hidden notes are back.");
+  });
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
   // ---------- share ----------
   // Links point back to this site (whatever domain it's on) and open the shared story.
@@ -286,7 +443,7 @@
     const id = decodeURIComponent(m[1]);
     if (!items.some(i => i.id === id)) return;
     if (dismissed.delete(id)) saveDismissed();
-    filter = "all"; query = ""; $("q").value = "";
+    filter = "all"; query = ""; hookView = null; $("q").value = "";
     render();
     const el = document.getElementById(`story-${id}`);
     if (el) {
@@ -318,8 +475,18 @@
       });
   }
 
+  function loadSeasonal() {
+    const get = u => fetch(u, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null);
+    return Promise.all([get("data/seasonal-hooks.json"), get("data/world-events.json")]).then(([h, w]) => {
+      if (h && Array.isArray(h.hooks)) hooksData = h;
+      if (w && Array.isArray(w.events)) eventsData = w.events;
+      render();
+    });
+  }
+
   render();
   load();
+  if (S) loadSeasonal();
   // Keep "2 hours ago" labels current, and fetch the latest stories when a reader
   // comes back to a tab that has been open for a while.
   setInterval(() => { if (items.length && !document.hidden) { setMeta(); render(); } }, 60000);
