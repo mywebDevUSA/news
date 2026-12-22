@@ -13,6 +13,8 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | `index.html`, `styles.css`, `app.js` | The app itself |
 | `assets/favicons/`, `data/sources.json` | Saved favicons for news sources, and the list that matches each source's domain to its name and favicon file |
 | `scripts/favicons.py` | Collects favicons for new sources (see "Source favicons" below) |
+| `scripts/thumbnails.py`, `data/thumbs.json`, `assets/thumbs/` | Article images for Careers cards (see "Careers card images" below) |
+| `assets/illustrations/careers/`, `data/illustrations.json` | AI interview illustrations used on Careers cards without an article image |
 | `assets/icons/` | The seven icons (five topic icons plus Saved and Search). The page draws them from an inline copy (a "sprite") near the top of `index.html`; if you replace an icon file, update the sprite too |
 | `seasonal.js` | Date logic for the seasonal notes and the world-events line |
 | `data/seasonal-hooks.json` | The "This week on campus" notes and when each one shows |
@@ -140,6 +142,15 @@ Each card shows the source's favicon in the line under the headline and in "Read
 - **If a fetch fails** for any reason, the source is quietly recorded as `"favicon": "fallback"` and its cards show our own `favicon.svg`. Fallback sources are retried once a week.
 - **To use your own icon for a source,** drop a file named for the domain into `assets/favicons/` (for example `assets/favicons/insidehighered.com.png`; PNG, SVG, ICO, JPG, GIF or WebP) and push it. GitHub then updates `data/sources.json` by itself. The script never replaces a file that is already there.
 - **Matching stories to sources:** by the publisher's address (`sourceUrl`, saved by the headline pull for Google News stories), otherwise by the story's link, otherwise by the source name.
+
+## Careers card images
+
+Careers cards show an image across the top.
+
+- **Article images first.** `python scripts/thumbnails.py` runs on GitHub right after the favicon script. For each Careers story with a direct article link, it reads the article's `og:image`, keeps it only if it looks like a real photo (big enough, landscape, not a logo or a site-wide default), and saves a 750 × 393 WebP in `assets/thumbs/` with an "Image: <publisher>" credit. Stories linked through Google News have no article address to read. A story with no good image is retried on up to 3 days.
+- **Illustrations otherwise.** Cards without an article image get one of the AI interview illustrations, labeled "Illustration". Each story keeps the same one, and the same student doesn't appear on neighboring cards.
+- **To replace or block an image:** drop your own `assets/thumbs/<story-id>.webp` (the script never replaces it), or set `"reject": true` on the story's entry in `data/thumbs.json` and delete its file, and the card falls back to an illustration.
+- Images are fetched on GitHub, never by readers' browsers.
 
 ## Around the world line
 

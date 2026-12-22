@@ -21,14 +21,15 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Fetch source favicons
+      - name: Fetch source favicons and article images
         continue-on-error: true
         run: |
           pip install --quiet pillow cairosvg || pip install --quiet pillow
           python scripts/favicons.py
+          python scripts/thumbnails.py
       - name: Save new stories
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add data/news.json data/sources.json assets/favicons
+          git add data/news.json data/sources.json assets/favicons data/thumbs.json assets/thumbs
           git diff --cached --quiet || (git commit -m "Update news $(date -u +%F)" && git push)

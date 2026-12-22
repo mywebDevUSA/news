@@ -145,3 +145,10 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 .actions .src{display:inline-block;line-height:1.45;padding:10px 0;min-height:44px;box-sizing:border-box}
 .src .lead{white-space:nowrap}
 .src .fav,.src .fav-own{display:inline-flex;vertical-align:-3px;margin:0 2px}
+
+/* card images (Careers): full width across the top */
+.thumb{position:relative;margin:-20px -20px 4px;border-radius:15px 15px 0 0;overflow:hidden;background:var(--soft)}
+.thumb img{display:block;width:100%;height:auto;aspect-ratio:750/393;object-fit:cover}
+.thumb figcaption{position:absolute;left:10px;bottom:10px;background:rgba(17,17,17,.74);color:#fff;font-size:12px;font-weight:600;line-height:1;padding:5px 8px;border-radius:6px;max-width:calc(100% - 20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card.has-thumb .x{top:10px;right:10px;background:rgba(255,255,255,.92);color:#111;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.card.has-thumb .x:hover{background:#fff;color:#111}

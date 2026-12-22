@@ -1,0 +1,161 @@
+{
+ "_about": "AI-generated interview illustrations used on Careers cards that have no article image. 'base' groups an image with its face crop and mirrored copies, so neighbors never repeat a student.",
+ "careers": [
+  {
+   "file": "f20AsRobot-face-flip.webp",
+   "base": "f20AsRobot"
+  },
+  {
+   "file": "f20AsRobot-face.webp",
+   "base": "f20AsRobot"
+  },
+  {
+   "file": "f20AsRobot-flip.webp",
+   "base": "f20AsRobot"
+  },
+  {
+   "file": "f20AsRobot.webp",
+   "base": "f20AsRobot"
+  },
+  {
+   "file": "f20Bl-face-flip.webp",
+   "base": "f20Bl"
+  },
+  {
+   "file": "f20Bl-face.webp",
+   "base": "f20Bl"
+  },
+  {
+   "file": "f20Bl-flip.webp",
+   "base": "f20Bl"
+  },
+  {
+   "file": "f20Bl.webp",
+   "base": "f20Bl"
+  },
+  {
+   "file": "f20Wh-face-flip.webp",
+   "base": "f20Wh"
+  },
+  {
+   "file": "f20Wh-face.webp",
+   "base": "f20Wh"
+  },
+  {
+   "file": "f20Wh-flip.webp",
+   "base": "f20Wh"
+  },
+  {
+   "file": "f20Wh.webp",
+   "base": "f20Wh"
+  },
+  {
+   "file": "f30La-face-flip.webp",
+   "base": "f30La"
+  },
+  {
+   "file": "f30La-face.webp",
+   "base": "f30La"
+  },
+  {
+   "file": "f30La-flip.webp",
+   "base": "f30La"
+  },
+  {
+   "file": "f30La.webp",
+   "base": "f30La"
+  },
+  {
+   "file": "f30Me-face-flip.webp",
+   "base": "f30Me"
+  },
+  {
+   "file": "f30Me-face.webp",
+   "base": "f30Me"
+  },
+  {
+   "file": "f30Me-flip.webp",
+   "base": "f30Me"
+  },
+  {
+   "file": "f30Me.webp",
+   "base": "f30Me"
+  },
+  {
+   "file": "f30Na-face-flip.webp",
+   "base": "f30Na"
+  },
+  {
+   "file": "f30Na-face.webp",
+   "base": "f30Na"
+  },
+  {
+   "file": "f30Na.webp",
+   "base": "f30Na"
+  },
+  {
+   "file": "m20A-face-flip.webp",
+   "base": "m20A"
+  },
+  {
+   "file": "m20A-face.webp",
+   "base": "m20A"
+  },
+  {
+   "file": "m20A-flip.webp",
+   "base": "m20A"
+  },
+  {
+   "file": "m20A.webp",
+   "base": "m20A"
+  },
+  {
+   "file": "m20Bl-face-flip.webp",
+   "base": "m20Bl"
+  },
+  {
+   "file": "m20Bl-face.webp",
+   "base": "m20Bl"
+  },
+  {
+   "file": "m20Bl-flip.webp",
+   "base": "m20Bl"
+  },
+  {
+   "file": "m20Bl.webp",
+   "base": "m20Bl"
+  },
+  {
+   "file": "m20Wh-face-flip.webp",
+   "base": "m20Wh"
+  },
+  {
+   "file": "m20Wh-face.webp",
+   "base": "m20Wh"
+  },
+  {
+   "file": "m20Wh-flip.webp",
+   "base": "m20Wh"
+  },
+  {
+   "file": "m20Wh.webp",
+   "base": "m20Wh"
+  },
+  {
+   "file": "m40Bl-face-flip.webp",
+   "base": "m40Bl"
+  },
+  {
+   "file": "m40Bl-face.webp",
+   "base": "m40Bl"
+  },
+  {
+   "file": "m40Bl-flip.webp",
+   "base": "m40Bl"
+  },
+  {
+   "file": "m40Bl.webp",
+   "base": "m40Bl"
+  }
+ ]
+}

@@ -63,6 +63,39 @@
     }
   }, true);
 
+  // ---------- card images (Careers only) ----------
+  // Article images are saved by scripts/thumbnails.py (data/thumbs.json, assets/thumbs/).
+  // Careers stories without one get an AI interview illustration (data/illustrations.json).
+  const IMAGE_TOPICS = new Set(["careers"]);
+  let thumbs = {}, illustrations = [];
+  const pickedIllustration = new Map();
+  const hashStr = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
+  // Give each image-less Careers card an illustration: stable per story, and never the same
+  // student (base image) as the previous two such cards in the list.
+  function assignIllustrations(list) {
+    pickedIllustration.clear();
+    if (!illustrations.length) return;
+    const recent = [];
+    for (const i of list) {
+      if (!i || !IMAGE_TOPICS.has(i.category) || (thumbs[i.id] && thumbs[i.id].file)) continue;
+      let k = hashStr(i.id) % illustrations.length;
+      for (let n = 0; n < illustrations.length && recent.includes(illustrations[k].base); n++) k = (k + 1) % illustrations.length;
+      pickedIllustration.set(i.id, illustrations[k]);
+      recent.push(illustrations[k].base);
+      if (recent.length > 2) recent.shift();
+    }
+  }
+  function cardImage(i, src) {
+    if (!IMAGE_TOPICS.has(i.category)) return "";
+    const t = thumbs[i.id];
+    if (t && t.file) {
+      return `<figure class="thumb"><img src="assets/thumbs/${encodeURIComponent(t.file)}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Image: ${esc(t.credit || src.name)}</figcaption></figure>`;
+    }
+    const il = pickedIllustration.get(i.id);
+    return il ? `<figure class="thumb"><img src="assets/illustrations/careers/${encodeURIComponent(il.file)}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Illustration</figcaption></figure>` : "";
+  }
+  const cards = list => { assignIllustrations(list); return list.map(card).join(""); };
+
   // A story's primary topic: free-for-.edu offers first, otherwise its category.
   const primaryTopic = i => (i.freeEdu ? "free" : i.category);
 
@@ -163,7 +196,9 @@
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
     const u = safeUrl(i.url);
     const src = sourceOf(i);
-    return `<article class="card" id="story-${esc(i.id)}">
+    const img = cardImage(i, src);
+    return `<article class="card${img ? " has-thumb" : ""}" id="story-${esc(i.id)}">
+      ${img}
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
@@ -213,6 +248,7 @@
     const q = query;
     const entries = saved.map(x => x.type === "story" ? { ...x, data: items.find(i => i.id === x.key) || x.data } : x)
       .filter(x => !q || JSON.stringify(x.data).toLowerCase().includes(q));
+    assignIllustrations(entries.filter(x => x.type !== "briefing").map(x => x.data));
     $("grid").innerHTML = entries.length
       ? entries.map(x => x.type === "briefing" ? `<article class="intro savedbrief">${briefingHTML(x.data, true)}</article>` : card(x.data)).join("")
       : `<div class="empty">${saved.length ? "No saved items match your search." : "Nothing saved yet. Tap <strong>Save</strong> on a story or on the day's briefing to keep it here on this device."}</div>`;
@@ -260,7 +296,7 @@
     $("hookview").hidden = false;
     $("hookview").innerHTML = `<div><p class="hookkick">This week on campus</p><h2>${esc(h.cta ? h.cta.label : h.title)}</h2></div>
       <button type="button" class="share" data-hookback>← All stories</button>`;
-    $("grid").innerHTML = l.length ? l.map(card).join("")
+    $("grid").innerHTML = l.length ? cards(l)
       : `<div class="empty">No stories on this yet. New ones arrive with each briefing. <button type="button" class="linkbtn" data-hookback>See all stories</button></div>`;
     $("restore").innerHTML = "";
   }
@@ -292,7 +328,7 @@
     if (hookView) { $("intro").hidden = true; renderHookView(); return; }
     if (filter === "saved") { renderSaved(); return; }
     const l = list();
-    $("grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
+    $("grid").innerHTML = l.length ? cards(l) : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
     const hidden = items.filter(i => dismissed.has(i.id)).length;
     $("restore").innerHTML = hidden ? `<button type="button" id="restoreBtn">Show ${hidden} dismissed ${hidden === 1 ? "story" : "stories"}</button>` : "";
   }
@@ -510,10 +546,16 @@
   let lastLoad = 0, linkedShown = false;
   function load() {
     lastLoad = Date.now();
-    const srcs = fetch("data/sources.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+    const side = u => fetch(u, { cache: "no-cache" }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+    const extras = Promise.all([side("data/sources.json"), side("data/thumbs.json"), side("data/illustrations.json")]);
     return fetch("data/news.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(data => srcs.then(sv => { sources = sv && typeof sv === "object" ? sv : {}; return data; }))
+      .then(data => extras.then(([sv, tv, iv]) => {
+        sources = sv && typeof sv === "object" ? sv : {};
+        thumbs = tv && typeof tv === "object" ? tv : {};
+        illustrations = iv && Array.isArray(iv.careers) ? iv.careers.filter(x => x && x.file) : [];
+        return data;
+      }))
       .then(data => {
         items = (data.items || []).filter(i => i && i.title);
         intro = data.intro || null;
