@@ -1,30 +1,13 @@
 {
- "updatedAt": "2026-12-22T06:42:04.772Z",
+ "updatedAt": "2026-12-22T06:50:34Z",
  "items": [
-  {
-   "id": "korea-university-says-120-students-admitted-ai-use-4fbbb1",
-   "title": "Korea University says 120 students admitted AI use on a final exam after a professor’s trap question",
-   "sourceTitle": "Korea University says 120 students admitted AI use on a final exam after a professor’s trap question",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-22",
-   "source": "CASRAI",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GN1loWXdUNXZ2QVhYOW43Q3FIVTNhNjhQZEhzYmo2RzFBXzJ1alUtRmNJb0xkRWJUVzgxZXhmLUt6d3ZpVTRnUGk4czJXa0t3XzNEaXpqZHFLbzRpSE1NajNxRjM1S3NWdWRrcmJoTC1tcVZSSWF4ZF9R?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
-  },
   {
    "id": "gujarat-ai-mission-to-train-five-lakh-college-1a76bb",
    "title": "Gujarat AI mission to train five lakh college students",
    "sourceTitle": "Gujarat AI mission to train five lakh college students",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "The Indian state of **Gujarat** is setting a target to train **five lakh (500,000) college students** in AI. State-run programs on this scale can shape what **AI skills** students bring to class and to employers, and colleges may be asked to host or credit the training.",
+   "category": "careers",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -33,82 +16,40 @@
    "source": "The Times of India",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjdCV2llcWhNV3hsQm9PWUJSQ2IxMGVZY3Ytb2hmeS1IbjFWa1FrZjZtY2Zrb0ZpY3JqanZDRTFiSTNwdEx3dnBfNDZtTkxlaDdNMEozUzNDWW5DOEc2S0VxTFZCOXMzaEdlRmZFeUxfZHdyZUpubFNZUHFXWlZlMGxhNzVEUTRTUWRmZnpONl9Bb0ZITzdPVGtHNDVaaEpPeFUzV2p4VVRSVXBJZlhBNlBBbS1sQlYweURrSDJpZVZkdXkza0RDXy1Jc9IB0AFBVV95cUxNWTdlVGZ1TERSbWJKV2l4dlFpcnNPQWczbnlpUHBqY1Zpa1h6bnVKVkFGOFF6MjVmcFpGMXFDUFlVOWczZ3ZELTF4Ym05bURlR2t3ZktRZWZCVjhxdllvRVNTTTIycEJodUYzX25MUEVwbFZEQy1vWnRzUm1HYkhMZVRlN2FSdFNQcFhlaDFnUHc5UjZ1LVNkVnJjYjY1SEtuX3pOb1hYR0lvVUVtQlJ1SU5ldzJGWVM4WHZxcGpZekVqMWVlQWRmeGtPSHVmZkkz?oc=5",
    "addedAt": 1797921724772,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "ai-literacy",
+    "workforce"
+   ]
   },
   {
    "id": "korean-universities-use-trap-questions-to-detect-ai-eb0607",
    "title": "Korean universities use trap questions to detect AI cheating, raising concerns",
    "sourceTitle": "Korean universities use trap questions to detect AI cheating, raising concerns",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "Several **South Korean** professors are planting **trap questions** in exams to catch students using AI. The tactic is quick to set up, but it can wrongly flag honest students, so instructors weighing it should pair it with **interviews or oral checks** and a clear appeals process.",
    "category": "policy",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-22",
    "source": "Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1JiUmpidjdGUVdTOVNLcTJMQmIwUlZGTVVpUFM0djNEc1ZxWGlDRWRoRFVoSVZJZ1RVZ1o3SmdQYXhnRHUyZlNfMTU3a3FKX1g4di1lYVRCMElRMnFrQ19IMkwzdHZ3RmVadnpPdDJvU3QtdVAyVTJ5eThwTlBoN9IBlAFBVV95cUxQZTJEZU9lZ3NvbXNzeV9CQ080bm9YNDc2dGYybWJlSmhCUDNEM0h1QVYtMzRjaEJmcG81dThnY0otV3FSajlJUmVHSldVblVhdk91bUVtOVlpOVYzRDVKM3VkLUFPMFUtZ2UwMWFiWC1qd1Z2dV9MNHl0SGc0ZTQ1RDlKTlZHX3YybnhDMG9fODdTWHc5?oc=5",
    "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "a-school-principal-in-ho-chi-minh-city-2f5997",
-   "title": "A school principal in Ho Chi Minh City raises the question: With the explosion of AI, is a university education still necessary?",
-   "sourceTitle": "A school principal in Ho Chi Minh City raises the question: With the explosion of AI, is a university education still necessary?",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-22",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmI5ank1Z0FPRXBLbmhocnJGeTJDa2VDa2Y5RHlpNVpEZE1KcmdWWmFmYVhERFFaXzdEbDVHT3hMSUNTVi0yTFcxVkNFdEZhQ0ZMS1laVjNRd0lQMTE0SWhSSFZXVG9tTV82MTFPRFRqWWx0UDlUV1NqWXVvUHVlMEVSOTdKSnRUU0s1MDV4Sl8?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
-   "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
-   "sourceTitle": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "ET Education",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXFSVHVHR1NsVVl2VDJscDZtUFVuS3ZaNnpKTjI3ZGlpYlVvNS1zS3NaZFktdUtkYkhZTlNlZWJ1d3p5ZEYxdkk3ZE1Vc3NnaVV0OGQxVnVMclVPSnhMdXZUZlU4a2NDRk1kWmQzVzBNd2hlejJOdGJvYlg1bVBhZ01pczR2MjJrb2ZueGF5bkZFVVVDaXhGT01XQXpCOWpQY0JYVjhtdEctQm83QlRzZi1HNldaZGkwZzdwSENnT3UzQi04WERXQ29NT3FIX01GbFkyRWRONVpfRDExZDZmbHpLV0VLVEpTYjByZWt0YXg4TEx0M0hleFR30gH_AUFVX3lxTE1CVHo3RVVkNnhkdUFCVW1zNTFPaG9mQi1yT1p3ckJlcWJBTG5UcHNtRTRQSlIwX0VKYnVja2VNYW1WYTFzZl9MSjNIa055cFVEMlJ4RTl4dV9YWFBIUGNGNy00Yi1jeDVUZGtraGVkbkRvblBtZ1gtQ0pDN0k3Mkx5TzdyUTAzM0M1MlpiVlJSd0R5bDBZQnl4Z0hKSHdqb2o4aDRJQWZqSHl6MEphMFNjakNBNTM0cDc4eFhUbXVTTEVnbF93T0wySTNXUVo0UElLVFQ3dzc1OGd0ckxDYW5HMmhaN2F4ZldwYWJOYW9HUm1LNWpiZDduV2FGcGxJcw?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "exclusive-ai-cheating-suspected-at-korea-university-final-f93084",
-   "title": "Exclusive: AI Cheating Suspected at Korea University Final Exam Too, 164 Students Notified of Oral Exams",
-   "sourceTitle": "Exclusive: AI Cheating Suspected at Korea University Final Exam Too, 164 Students Notified of Oral Exams",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdkRPWHdPQzlyUmlTNDNjX1pjNF9XS0hDRkpHTTgzYnZqM2Nock5DdkVWazV4cHlneW1jMG5QNTE1eTVIWk5TYWNYUWQ3UWctRzYtVEd3?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "academic-integrity",
+    "ai-detection",
+    "exam-design"
+   ]
   },
   {
    "id": "suny-oneonta-hartwick-college-leaders-navigate-ai-38dd39",
    "title": "SUNY Oneonta, Hartwick College leaders navigate AI",
    "sourceTitle": "SUNY Oneonta, Hartwick College leaders navigate AI",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "Leaders at **SUNY Oneonta** and **Hartwick College** in New York are working out how to handle AI on their campuses. Smaller institutions often face the same **policy and training** questions as large systems with far fewer resources, so their choices are useful comparisons.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -118,24 +59,11 @@
    "source": "thedailystar.com",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1BMRkVRcTd3cjJQYUstVzlPSzRRWVl0b0xVMHp5bF9pSThlb0lFbFo3Ym81ZkxCTlpXVnJBOF9KSHBsOE5YWi04b3J5XzVYd000VEVwUFR6cTJ0ekFaMGlLcHNZTmwxdUJocm5QMV9COFZOa1A3cTJTRVBTU0FCVEJ0NkNJVWNuMkhzblFiZlBwWXFrUC0yUkRYMkpmSXZLY1ZZb0IyUzlIbUxjXzdFOVd3SzlGbU1TNG9LOEtjSVBvd2l1QVZtM0p1TFJBYlIyM1BMTW1iZTBJVzg1?oc=5",
    "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "ai-college-degree-value-kiyosaki-revives-debate-with-610819",
-   "title": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
-   "sourceTitle": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "CoinGabbar",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzlmR0lrRWV3T1pLbjE4aGRMZGd6VTB1RHJ0bkxqdFVxUVdOWUdMcGFIVUZaZUlsRS1zY042amtVVzBrZ2ZSZ1FtbDRZclU2dlFwZEFmbVNSRHVlYXpGMTBzSGhZdnRaNUROQmFBZi1Fdm9yQ2pXam1MbTZ5S3d1SjV2RzVMcDE1T0U4?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "institutional-policy",
+    "faculty-development"
+   ]
   },
   {
    "id": "unr-ai-grading-motivation",
@@ -351,20 +279,20 @@
   },
   {
    "id": "about-120-korea-university-students-admit-to-ai-5e23db",
-   "title": "About 120 Korea University Students Admit to AI Use on Online Final, Others Get Chance to Explain",
-   "summary": "",
+   "title": "Korea University says 120 students admitted using AI on an online final after a professor's trap question",
+   "summary": "Of **956 students** who took an online final in a **Korea University** general education course on **Dec. 17**, **164** were flagged after answering a question on material never covered in class, and **120 admitted using AI** in interviews. The professor revised the process to put **interviews first** and use **oral exams** where explanations are unconvincing, and the university says the trap question was the professor's own initiative.",
    "whyItMatters": "**Korea University** is one of several top **South Korean** universities facing AI cheating on **online finals**. How it handles admissions of AI use and chances to explain will shape **due-process norms** that instructors elsewhere can learn from.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": true,
    "offer": "",
    "tools": [],
-   "date": "2026-12-21",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjcUNaZk96eVFYMnNERFV2cWdDUDIzdFVDNWhWRjQ0M2tfTGFiU1VjSUpoZmVUX0h1V0xaSzlUTXctb2s5T0N2ZWN4Q2NqMlA4Y2xQWGt3?oc=5",
-   "addedAt": 1797857487936,
-   "curated": false,
-   "sourceTitle": "",
+   "date": "2026-12-22",
+   "source": "CASRAI",
+   "url": "https://casrai.org/news/korea-university-ai-trap-question-120-students",
+   "addedAt": 1797922234764,
+   "curated": true,
+   "sourceTitle": "About 120 Korea University Students Admit to AI Use on Online Final, Others Get Chance to Explain",
    "tags": [
     "academic-integrity",
     "exam-design"
@@ -393,40 +321,6 @@
     "ai-literacy",
     "ai-tutoring"
    ]
-  },
-  {
-   "id": "free-ai-security-courses-2027-ai-security-university-fdd394",
-   "title": "Free AI Security Courses 2027: AI Security University Offers Online Training, Live Webinars and Professional Certificates",
-   "sourceTitle": "Free AI Security Courses 2027: AI Security University Offers Online Training, Live Webinars and Professional Certificates",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-20",
-   "source": "Global South Opportunities",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nUWZhcF9YYWFMbWVXOXJ5VW1mNVY5Vjl6QmN0aUp1clJHbXJ6aEVzUjRObFhLN0dCcU5aVVpWcy1SbDd5Sm94OUxSSFdQV3FGOEZyM3pvM09QaV80Ukg4OWxybnFMcDJBRjhsZ1JVb3pzMDFV?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "are-you-interested-in-studying-ai-for-your-b28d5e",
-   "title": "Are you interested in studying AI for your Bachelor's? Here are the colleges in Nepal offering it and their fees.",
-   "sourceTitle": "Are you interested in studying AI for your Bachelor's? Here are the colleges in Nepal offering it and their fees.",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-20",
-   "source": "TechPana",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tSS1TXzdYNnI3MnJ0WUVvUlZySXdZbVY0T3B6OWlwU09VNXdNQWhteGdreTNMMGpqRThydHZNRnZId19ibmhMaUd4UHZiQkZGUVBscUt0aXJEYVV5UTMwQVF5U0NzZVJjMUFkSW45V200dE5v?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
   },
   {
    "id": "carnegie-mellon-university-dealing-with-suspected-ai-powered-d4fcbe",
@@ -493,20 +387,24 @@
   },
   {
    "id": "google-gives-1-mn-students-a-free-year-c9731e",
-   "title": "Google gives 1 mn students a free year of AI Plus, but are universities ready for what they do with it?",
-   "summary": "",
+   "title": "Egypt and Google offer one million university students a free year of Google AI Plus",
+   "summary": "**Egypt's** communications ministry and **Google** are offering university students aged 18 and over **12 months of Google AI Plus** at no cost, including **Gemini** and **Gemini Notebook**, under a program aimed at **one million students**. Registration is open **until Dec. 31, 2026**, with training sessions planned through the year.",
    "whyItMatters": "Large free student offers put **Google's AI tools** in many students' hands at once. The headline asks whether universities are ready, which is a question about **policy, teaching and assessment** as much as access.",
    "category": "tools",
    "freeEdu": true,
    "forInstructors": false,
-   "offer": "",
-   "tools": [],
+   "offer": "Free for **12 months** for **Egyptian university students 18+** · register by **Dec. 31, 2026** through Google's student offer site",
+   "tools": [
+    "Google AI Plus",
+    "Gemini",
+    "Gemini Notebook"
+   ],
    "date": "2026-12-20",
-   "source": "EnterpriseAM",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTVrUHhITzZEQ0xIRWNCcTExQkdVWjFrQ2NaS2liVk1UZzk2dHRfb1d0ejNGZlNWcWZQbGh2ajR2X1MycnV0TW0tSEM4YVM0Qm1Ca3l5RXVvcjB6djBPRzhaRmZtTjFmSEZyUjltbmcxeDE2aFVIRHluMERCeWRwVWlramR1RGhMNmNMRVEwOFE0bVAzSHAyeFJGNm44OFRGMmpsWExaUzZLcmJBMnNkQVF1ei1ZWi1tMUd2TmtOQXZsZFJGQjdIRnpWRE5NOVZCMlQ0b282Z2MwZEhUQ3c?oc=5",
-   "addedAt": 1797857487936,
-   "curated": false,
-   "sourceTitle": "",
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/578797.aspx",
+   "addedAt": 1797922234764,
+   "curated": true,
+   "sourceTitle": "Google gives 1 mn students a free year of AI Plus, but are universities ready for what they do with it?",
    "tags": [
     "ai-literacy",
     "institutional-policy"
@@ -533,40 +431,6 @@
     "ai-feedback",
     "institutional-policy"
    ]
-  },
-  {
-   "id": "engineer-used-ai-to-earn-a-college-degree-d66e9f",
-   "title": "Engineer used AI to earn a college degree",
-   "sourceTitle": "Engineer used AI to earn a college degree",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "Investor Junkie",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTjdYQVhUeFF6WFk5NlFDZ2ZfdFdUUnJKWjZhVFZWSTRiS1dFNGFNOU1sb1UxeUJSVVp4ZEgtdmJRbVZHX1dzQ2g4MUs2R0hkZHozUks2UDRRNnNrTEJxdXA0cGVOWlNaVFFuU09RT3NJZ3NUQnFDc2dlR0FjX0ZPR2ppMEx1TV9lQlpOT2xWQ2Vabjl3aTBkVkxn?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
-  },
-  {
-   "id": "reid-hoffman-calls-college-students-anti-ai-stance-adb648",
-   "title": "Reid Hoffman calls college students' anti-AI stance trendy and a big mistake",
-   "sourceTitle": "Reid Hoffman calls college students' anti-AI stance trendy and a big mistake",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-19",
-   "source": "FlipItMoney",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTlGYUNDWjNFNFZtODRBX2RoaTFHc2xYRk9sRGcwNTRrWVhSTVYzWDBwdTJyb1l3SUgwSGNid2toaHhQem1TOXQ4Slg4M3lDWEdhTFo2QXg3dnRWSWxDWTdEdjVjeERySlRVcVNLN1hxQURTT2ZiWEUzcDBwdXVXc3Nfb0tXZDhBSGx4ZUd1RW1VamZtVDVvZW5sN04tTGlGdmgzTQ?oc=5",
-   "addedAt": 1797921724772,
-   "curated": false
   },
   {
    "id": "fewer-offers-lower-pay-longer-bonds-tech-campus-5a456a",
@@ -1254,58 +1118,71 @@
     "ai-literacy",
     "ai-tutoring"
    ]
+  },
+  {
+   "id": "duke-fuqua-cyberattack",
+   "title": "Duke limits access to business school sites after a weekend cyberattack",
+   "sourceTitle": "Duke University online services down amid cyber attack",
+   "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**.",
+   "whyItMatters": "Two major U.S. research universities were hit within days of each other during the **holiday period**, when campus IT staffing is thin. Faculty and students should expect **VPN-only access** and tighter logins, and should keep copies of course materials outside a single campus system before the **new term**.",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "tags": [
+    "data-security",
+    "institutional-policy"
+   ],
+   "date": "2026-12-21",
+   "source": "WRAL",
+   "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/",
+   "addedAt": 1797922234764,
+   "curated": true
   }
  ],
  "intro": {
-  "date": "2026-12-21",
-  "publishedAt": "2026-12-21T20:45:36Z",
-  "title": "AI grading debate grows as an AI-assisted hack hits Carnegie Mellon",
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T06:50:34Z",
+  "title": "Korea University's AI cheating case grows as free Google AI offers near their deadline",
   "paragraphs": [
    {
-    "text": "College students in **more than 140 markets**, including **India** and **Singapore**, have **until Dec. 31** to claim **a free year of Google AI Plus**; Google excludes the US, Canada, Hong Kong and Macau, and the plan needs a payment method and renews at about **$4.99 a month** unless canceled. In Australia, **Western Sydney University** now lets staff use AI to help **grade every type of assignment**, and a new **University of Nevada, Reno** study of **662 participants** found that people who expected AI to grade them were less motivated and more likely to lean on AI themselves.",
+    "text": "Free student AI offers are running out: university students in **Egypt** have **until Dec. 31** to register for **a free year of Google AI Plus**, part of a program aimed at **one million students**, and eligible U.S. college students must also redeem Google's **12-month AI Pro** offer by the same date, adding a payment method that is charged after the year unless they cancel. In January, the **University of Virginia** will open **free ChatGPT Edu** to all students, faculty and staff starting **Jan. 5**.",
     "sources": [
      {
-      "name": "Google India",
-      "url": "https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/"
+      "name": "Ahram Online",
+      "url": "https://english.ahram.org.eg/News/578797.aspx"
      },
      {
-      "name": "The Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/"
      },
      {
-      "name": "University of Nevada, Reno",
-      "url": "https://www.unr.edu/nevada-today/news/2026/ai-grading-and-student-motivation"
+      "name": "C-VILLE Weekly",
+      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
      }
     ]
    },
    {
-    "text": "For institutions, **Carnegie Mellon University** said it detected an **AI-assisted cyberattack** that spread quickly across its systems, took networks offline, and by **Dec. 21** said the attack was contained with **no evidence of data being compromised**; **Duke University** also restricted some online services after weekend incidents. In **South Korea**, AI cheating on finals is changing exam rules: a **Chung-Ang University** professor ordered **proctored retests**, and **Yonsei University** banned smart glasses, smartwatches and wireless earphones in exams.",
+    "text": "Closer to the classroom, **Korea University** in South Korea says **120 of 956 students** admitted using AI on an online final after a professor flagged **164** who answered a question on material never taught; the professor now holds **interviews first** and uses oral exams to check doubtful cases. For institutions, a weekend cyberattack forced **Duke University** to limit its **Fuqua School of Business** sites to campus network and VPN users, days after **Carnegie Mellon** reported an AI-assisted attack; both say they found **no evidence personal data was stolen**.",
     "sources": [
      {
-      "name": "WTAE",
-      "url": "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584"
+      "name": "CASRAI",
+      "url": "https://casrai.org/news/korea-university-ai-trap-question-120-students"
      },
      {
-      "name": "WPXI",
-      "url": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/"
-     },
-     {
-      "name": "Newsmax (via Yahoo News)",
-      "url": "https://www.yahoo.com/news/us/articles/cyberattacks-hit-duke-carnegie-mellon-180057544.html"
-     },
-     {
-      "name": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902711"
-     },
-     {
-      "name": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/society/2026/12/21/yonsei-students-who-topped-midterms-finish-last-under"
+      "name": "WRAL",
+      "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/"
      }
     ]
    },
    {
-    "text": "For students heading into the workforce, **India's campus tech hiring** is shrinking. College placement staff told Reuters that IT firms cut recruitment by **10% to 20%** in Chennai, Pune and Jaipur and by **up to 50% in Bhopal**, with lower pay and **employment bonds** stretching to as long as five years, as companies hand more junior work to AI.",
+    "text": "For students heading into the workforce, entry-level tech roles are getting harder to land. In the UK, **graduate software-development vacancies** on Indeed were **down 20% from a year earlier** in early December, with about **139 applications per entry-level job** at digital and IT employers, while placement staff in **India** told Reuters that IT firms cut campus hiring by **up to 50%** at some colleges as junior work shifts to AI.",
     "sources": [
+     {
+      "name": "The Telegraph (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/computer-science-degrees-become-useless-060000688.html"
+     },
      {
       "name": "Reuters (via Daily Sabah)",
       "url": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
