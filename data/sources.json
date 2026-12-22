@@ -1,4 +1,8 @@
 {
+ "analyticsinsight.net": {
+  "name": "Analytics Insight",
+  "favicon": "analyticsinsight.net.png"
+ },
  "biz.chosun.com": {
   "name": "Chosunbiz",
   "favicon": "biz.chosun.com.png"

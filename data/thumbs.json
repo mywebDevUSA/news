@@ -1,1 +1,28 @@
-{}
+{
+ "ai-entry-level-hiring-studies": {
+  "file": "ai-entry-level-hiring-studies.webp",
+  "src": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ai-regulation-1200x630.jpg",
+  "credit": "Quartz"
+ },
+ "ai-is-shrinking-entry-level-jobs-4-ways-515ea8": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-22",
+  "reason": "page not reachable"
+ },
+ "fewer-offers-lower-pay-longer-bonds-tech-campus-5a456a": {
+  "file": "fewer-offers-lower-pay-longer-bonds-tech-campus-5a456a.webp",
+  "src": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/19/thumbs/1200x675/475610.jpg",
+  "credit": "Reuters (via Daily Sabah)"
+ },
+ "reid-hoffman-says-it-s-fashionable-for-college-a2f21d": {
+  "file": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d.webp",
+  "src": "https://s.yimg.com/lo/mysterio/api/051cd84bc8a0ec229fed4ae676116ad92c76473bdbca311746198814b0250a68/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2Fd20534ceb080256bddef014c7415384d.jpg",
+  "credit": "Business Insider (via Yahoo)"
+ },
+ "uk-computing-grads-ai-jobs": {
+  "file": "uk-computing-grads-ai-jobs.webp",
+  "src": "https://s.yimg.com/lo/mysterio/api/a3fe31dd5ea79af7c1b6364664b21c3b9fd8ed7936b33fb44f453329679808ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F4a6d119fd313acb6e2ef30e816c43b61.jpg",
+  "credit": "The Telegraph (via Yahoo Finance)"
+ }
+}
