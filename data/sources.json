@@ -154,6 +154,10 @@
   "name": "Open Magazine",
   "favicon": "openthemagazine.com.png"
  },
+ "qz.com": {
+  "name": "Quartz",
+  "favicon": "qz.com.png"
+ },
  "sg.news.yahoo.com": {
   "name": "Yahoo News Singapore",
   "favicon": "sg.news.yahoo.com.png"
@@ -177,6 +181,10 @@
  "techtimes.co.uk": {
   "name": "www.techtimes.co.uk",
   "favicon": "techtimes.co.uk.png"
+ },
+ "thecrimson.com": {
+  "name": "The Harvard Crimson",
+  "favicon": "thecrimson.com.png"
  },
  "thedailystar.com": {
   "name": "thedailystar.com",
