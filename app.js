@@ -30,6 +30,39 @@
     }
     return svgUse(id, cls);
   }
+  // ---------- source favicons (files saved by scripts/favicons.py; never fetched from other sites) ----------
+  let sources = {};
+  const hostOf = u => { try { return new URL(u).hostname.toLowerCase().replace(/^www\./, ""); } catch (e) { return ""; } };
+  // Match stories to sources by domain (ignoring "www."): the publisher's address if we have it,
+  // else the story link; Google News links fall back to matching the source name.
+  function sourceOf(i) {
+    let d = hostOf(i.sourceUrl || "");
+    if (!d) { d = hostOf(i.url || ""); if (d === "news.google.com") d = ""; }
+    let e = d && sources[d];
+    if (!e && i.source) {
+      const n = i.source.trim().toLowerCase();
+      const k = Object.keys(sources).find(k => (sources[k].name || "").toLowerCase() === n);
+      if (k) { d = k; e = sources[k]; }
+    }
+    return { domain: d, name: i.source || (e && e.name) || d || "source", file: e && e.favicon && e.favicon !== "fallback" ? e.favicon : "" };
+  }
+  // Real favicons sit on a small white square; our own fallback already has its yellow tile.
+  const FALLBACK_ICON = "favicon.svg";
+  function favicon(src) {
+    return src.file
+      ? `<span class="fav"><img src="assets/favicons/${encodeURIComponent(src.file)}" width="16" height="16" alt="" loading="lazy" decoding="async"></span>`
+      : `<img class="fav-own" src="${FALLBACK_ICON}" width="16" height="16" alt="" loading="lazy" decoding="async">`;
+  }
+  // A favicon file that fails to load quietly becomes our own icon.
+  document.addEventListener("error", e => {
+    const img = e.target;
+    if (img && img.tagName === "IMG" && img.parentElement && img.parentElement.classList.contains("fav")) {
+      const own = document.createElement("img");
+      Object.assign(own, { className: "fav-own", src: FALLBACK_ICON, width: 16, height: 16, alt: "" });
+      img.parentElement.replaceWith(own);
+    }
+  }, true);
+
   // A story's primary topic: free-for-.edu offers first, otherwise its category.
   const primaryTopic = i => (i.freeEdu ? "free" : i.category);
 
@@ -129,15 +162,17 @@
   function card(i) {
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
     const u = safeUrl(i.url);
+    const src = sourceOf(i);
     return `<article class="card" id="story-${esc(i.id)}">
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
-      <div class="row">${i.freeEdu ? `<span class="topic">${topicIcon("free")}<span class="tag free">Free with .edu</span></span>` : `<span class="topic">${topicIcon(i.category)}<span class="tag">${esc(LABEL[i.category] || "News")}</span></span>`}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${i.freeEdu ? `<span class="tag">${esc(LABEL[i.category] || "News")}</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}<span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
+      <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
       <h3>${esc(plain(i.title))}</h3>
+      <div class="srcline">${favicon(src)}<span class="srcname">${esc(src.name)}</span><span class="dot" aria-hidden="true">·</span><span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
       <div class="actions">
-        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>Read at ${esc(i.source || "source")}</span> →</a>` : "<span></span>"}
+        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Read at ${favicon(src)}<span>${esc(src.name)}</span><span aria-hidden="true">→</span></a>` : "<span></span>"}
         <span class="btns">
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
@@ -475,8 +510,10 @@
   let lastLoad = 0, linkedShown = false;
   function load() {
     lastLoad = Date.now();
+    const srcs = fetch("data/sources.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
     return fetch("data/news.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(data => srcs.then(sv => { sources = sv && typeof sv === "object" ? sv : {}; return data; }))
       .then(data => {
         items = (data.items || []).filter(i => i && i.title);
         intro = data.intro || null;

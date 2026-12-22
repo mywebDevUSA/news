@@ -43,7 +43,7 @@ main{padding:24px 0 40px}
 .date{color:var(--slate)}
 .offer{font-weight:700;font-size:14.5px;border-left:4px solid var(--accent);padding-left:10px}
 .src{margin-top:auto;padding-top:6px;font-weight:700;font-size:15px;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
-.src:hover span{text-decoration:underline}
+.src:hover > span:not(.fav):not([aria-hidden]){text-decoration:underline}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:32px;color:var(--slate)}
 footer{border-top:1px solid var(--line);margin-top:24px;padding:28px 0 40px;color:var(--slate);font-size:15px}
 footer p{margin:0}
@@ -51,7 +51,7 @@ footer p{margin:0}
 strong{font-weight:800;color:inherit}
 .card{position:relative}
 .card .row{padding-right:36px}
-.x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:999px;background:transparent;color:var(--slate);font-size:22px;line-height:1;cursor:pointer}
+.x{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--slate);font-size:22px;line-height:1;cursor:pointer}
 .x:hover{background:var(--soft);color:var(--ink)}
 .actions{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .actions .src{margin-top:0;padding-top:0}
@@ -129,3 +129,16 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 .search{position:relative;display:block}
 .search .uicon{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--slate);pointer-events:none}
 .search input{padding-left:42px}
+
+/* card: topic row, source line, favicons */
+.card .row{padding-right:40px;gap:6px 8px}
+.card .row .ticon{width:24px;height:24px}
+.topicname{font-size:14px;font-weight:700}
+.dot{color:var(--slate)}
+.subtopic{font-size:14px;color:var(--slate)}
+.srcline{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--slate);margin-top:-4px;min-width:0}
+.srcname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.srcline .date,.srcline .dot{flex:none;white-space:nowrap}
+.fav{flex:none;width:16px;height:16px;border-radius:4px;background:#fff;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
+.fav img{display:block;width:16px;height:16px;object-fit:contain}
+.fav-own{flex:none;display:block;width:16px;height:16px}

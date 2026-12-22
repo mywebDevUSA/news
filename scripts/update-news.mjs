@@ -39,6 +39,8 @@ function parseRss(xml) {
     const it = m[0];
     let title = stripTags(tag(it, "title"));
     const source = stripTags(tag(it, "source"));
+    // Google News names the publisher's site here: <source url="https://www.example.com">Example</source>
+    const sourceUrl = decode((/<source\b[^>]*\burl="([^"]+)"/i.exec(it) || [])[1] || "").trim();
     // Google News titles end with " - Source"; drop it.
     if (source && title.endsWith(` - ${source}`)) title = title.slice(0, -(source.length + 3)).trim();
     let summary = stripTags(tag(it, "description"));
@@ -47,7 +49,7 @@ function parseRss(xml) {
     if (summary.length > 280) summary = summary.slice(0, 277).replace(/\s+\S*$/, "") + "…";
     const link = decode(tag(it, "link")).trim();
     const pub = new Date(decode(tag(it, "pubDate")).trim());
-    out.push({ title, summary, source: source || "", url: link, pub: isNaN(pub) ? null : pub });
+    out.push({ title, summary, source: source || "", sourceUrl, url: link, pub: isNaN(pub) ? null : pub });
   }
   return out;
 }
@@ -117,6 +119,8 @@ const cutoff = now - (C.SEARCH_DAYS + 1) * 864e5;
 const fresh = [];
 for (const raw of feeds.flatMap(parseRss)) {
   if (!raw.title || !/^https:\/\//i.test(raw.url)) continue;
+  // Fill in the publisher's address on stories we already have (used to match source favicons).
+  if (/^https:\/\//i.test(raw.sourceUrl)) for (const x of existing) if (x.url === raw.url && !x.sourceUrl) x.sourceUrl = raw.sourceUrl;
   if (!FIX && raw.pub && raw.pub.getTime() < cutoff) continue;
   const c = classify(raw);
   if (!c) continue;
@@ -132,7 +136,7 @@ for (const raw of feeds.flatMap(parseRss)) {
     title: americanize(raw.title), sourceTitle: raw.title, summary: americanize(raw.summary), whyItMatters: "", category: c.category, freeEdu: c.freeEdu,
     forInstructors: c.forInstructors, offer: "",
     tools: c.tools, date: isoDay(raw.pub || new Date()), source: raw.source || new URL(raw.url).hostname,
-    url: raw.url, addedAt: now, curated: false,
+    url: raw.url, ...(/^https:\/\//i.test(raw.sourceUrl) ? { sourceUrl: raw.sourceUrl } : {}), addedAt: now, curated: false,
   });
 }
 
