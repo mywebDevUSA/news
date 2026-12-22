@@ -6,7 +6,7 @@ name: Source favicons
 on:
   push:
     branches: [dev, main]
-    paths: [data/news.json]
+    paths: [data/news.json, "assets/favicons/**"]
   workflow_dispatch:
 
 permissions:

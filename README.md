@@ -138,7 +138,7 @@ Each card shows the source's favicon in the line under the headline and in "Read
 - **How they're collected:** `python scripts/favicons.py` (needs Pillow; `pip install pillow cairosvg`). For each new source domain it looks on the homepage for `apple-touch-icon`, then `icon` (largest size first), then `/favicon.ico`, converts what it finds to a 32×32 PNG, saves it as `assets/favicons/<domain>.png` and records it in `data/sources.json`. Domains ignore "www.".
 - **It runs on GitHub, automatically:** as part of the "Update news" workflow, and in the "Source favicons" workflow whenever `data/news.json` is pushed (for example by the daily Claude runs). It needs the open internet, which GitHub has.
 - **If a fetch fails** for any reason, the source is quietly recorded as `"favicon": "fallback"` and its cards show our own `favicon.svg`. Fallback sources are retried once a week.
-- **To use your own icon for a source,** drop a file named for the domain into `assets/favicons/` (for example `assets/favicons/insidehighered.com.png`). The script never replaces a file that is already there.
+- **To use your own icon for a source,** drop a file named for the domain into `assets/favicons/` (for example `assets/favicons/insidehighered.com.png`; PNG, SVG, ICO, JPG, GIF or WebP) and push it. GitHub then updates `data/sources.json` by itself. The script never replaces a file that is already there.
 - **Matching stories to sources:** by the publisher's address (`sourceUrl`, saved by the headline pull for Google News stories), otherwise by the story's link, otherwise by the source name.
 
 ## Around the world line
