@@ -59,7 +59,7 @@
  },
  "english.ahram.org.eg": {
   "name": "Ahram Online",
-  "favicon": "fallback",
+  "favicon": "english.ahram.org.eg.png",
   "checkedAt": "2026-12-22"
  },
  "finance.biggo.com": {
@@ -88,7 +88,7 @@
  },
  "indianexpress.com": {
   "name": "The Indian Express",
-  "favicon": "fallback",
+  "favicon": "indianexpress.com.png",
   "checkedAt": "2026-12-22"
  },
  "inquirer.com": {
@@ -105,7 +105,7 @@
  },
  "ktar.com": {
   "name": "Associated Press (via KTAR)",
-  "favicon": "fallback",
+  "favicon": "ktar.com.png",
   "checkedAt": "2026-12-22"
  },
  "mc.merill.net": {
@@ -114,7 +114,7 @@
  },
  "miragenews.com": {
   "name": "Mirage News",
-  "favicon": "fallback",
+  "favicon": "miragenews.com.png",
   "checkedAt": "2026-12-22"
  },
  "moneywise.com": {
@@ -196,7 +196,7 @@
  },
  "washingtonpost.com": {
   "name": "The Washington Post",
-  "favicon": "fallback",
+  "favicon": "washingtonpost.com.png",
   "checkedAt": "2026-12-22"
  },
  "whataboutai.com": {
