@@ -1,5 +1,5 @@
 {
- "_about": "AI-generated interview illustrations used on Careers cards that have no article image. 'base' groups an image with its face crop and mirrored copies, so neighbors never repeat a student.",
+ "_about": "AI-generated illustrations used on cards that have no article image, by topic (folder assets/illustrations/<topic>/). 'base' groups an image with its face crop and mirrored copies (and near-duplicates), so neighboring cards never repeat a scene.",
  "careers": [
   {
    "file": "f20AsRobot-face-flip.webp",
@@ -156,6 +156,168 @@
   {
    "file": "m40Bl.webp",
    "base": "m40Bl"
+  }
+ ],
+ "policy": [
+  {
+   "file": "policyA-face-flip.webp",
+   "base": "policyA"
+  },
+  {
+   "file": "policyA-face.webp",
+   "base": "policyA"
+  },
+  {
+   "file": "policyA-flip.webp",
+   "base": "policyA"
+  },
+  {
+   "file": "policyA.webp",
+   "base": "policyA"
+  },
+  {
+   "file": "policyb-face-flip.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyb-face.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyb-flip.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyb.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyc-face-flip.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyc-face.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyc-flip.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyc.webp",
+   "base": "policybc"
+  },
+  {
+   "file": "policyd-face-flip.webp",
+   "base": "policyd"
+  },
+  {
+   "file": "policyd-face.webp",
+   "base": "policyd"
+  },
+  {
+   "file": "policyd-flip.webp",
+   "base": "policyd"
+  },
+  {
+   "file": "policyd.webp",
+   "base": "policyd"
+  },
+  {
+   "file": "policye-face-flip.webp",
+   "base": "policye"
+  },
+  {
+   "file": "policye-face.webp",
+   "base": "policye"
+  },
+  {
+   "file": "policye-flip.webp",
+   "base": "policye"
+  },
+  {
+   "file": "policye.webp",
+   "base": "policye"
+  },
+  {
+   "file": "policyf-face-flip.webp",
+   "base": "policyf"
+  },
+  {
+   "file": "policyf-face.webp",
+   "base": "policyf"
+  },
+  {
+   "file": "policyf-flip.webp",
+   "base": "policyf"
+  },
+  {
+   "file": "policyf.webp",
+   "base": "policyf"
+  },
+  {
+   "file": "policyg-face-flip.webp",
+   "base": "policyg"
+  },
+  {
+   "file": "policyg-face.webp",
+   "base": "policyg"
+  },
+  {
+   "file": "policyg-flip.webp",
+   "base": "policyg"
+  },
+  {
+   "file": "policyg.webp",
+   "base": "policyg"
+  },
+  {
+   "file": "policyh-face-flip.webp",
+   "base": "policyh"
+  },
+  {
+   "file": "policyh-face.webp",
+   "base": "policyh"
+  },
+  {
+   "file": "policyh-flip.webp",
+   "base": "policyh"
+  },
+  {
+   "file": "policyh.webp",
+   "base": "policyh"
+  },
+  {
+   "file": "policyj-face-flip.webp",
+   "base": "policyj"
+  },
+  {
+   "file": "policyj-face.webp",
+   "base": "policyj"
+  },
+  {
+   "file": "policyj-flip.webp",
+   "base": "policyj"
+  },
+  {
+   "file": "policyj.webp",
+   "base": "policyj"
+  },
+  {
+   "file": "policyk-face-flip.webp",
+   "base": "policyk"
+  },
+  {
+   "file": "policyk-face.webp",
+   "base": "policyk"
+  },
+  {
+   "file": "policyk-flip.webp",
+   "base": "policyk"
+  },
+  {
+   "file": "policyk.webp",
+   "base": "policyk"
   }
  ]
 }

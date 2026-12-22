@@ -63,31 +63,32 @@
     }
   }, true);
 
-  // ---------- card images (Careers only) ----------
+  // ---------- card images (Careers and Policy) ----------
   // Article images are saved by scripts/thumbnails.py (data/thumbs.json, assets/thumbs/).
-  // Careers stories without one get an AI interview illustration (data/illustrations.json).
-  const IMAGE_TOPICS = new Set(["careers"]);
-  let thumbs = {}, illustrations = [];
+  // Stories without one get an AI illustration for their topic (data/illustrations.json).
+  const IMAGE_TOPICS = new Set(["careers", "policy"]);
+  let thumbs = {}, illustrations = {};
   const pickedIllustration = new Map();
   const hashStr = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
-  // Give each image-less Careers card an illustration, stable per story. No student (base image)
-  // repeats until every student has been used; after that, never the same as the last two cards.
+  // Give each image-less card an illustration from its topic's set, stable per story. Within a topic,
+  // no scene (base image) repeats until every scene has been used; after that, never the same as the
+  // last two cards of that topic.
   function assignIllustrations(list) {
     pickedIllustration.clear();
-    if (!illustrations.length) return;
-    const bases = new Set(illustrations.map(x => x.base));
-    let used = new Set();
-    const recent = [];
+    const state = {};
     for (const i of list) {
       if (!i || !IMAGE_TOPICS.has(i.category) || (thumbs[i.id] && thumbs[i.id].file)) continue;
-      if (used.size >= bases.size) used = new Set(recent);
-      let k = hashStr(i.id) % illustrations.length;
-      for (let n = 0; n < illustrations.length && (used.has(illustrations[k].base) || recent.includes(illustrations[k].base)); n++) k = (k + 1) % illustrations.length;
-      const pick = illustrations[k];
-      pickedIllustration.set(i.id, pick);
-      used.add(pick.base);
-      recent.push(pick.base);
-      if (recent.length > 2) recent.shift();
+      const set = illustrations[i.category] || [];
+      if (!set.length) continue;
+      const st = state[i.category] || (state[i.category] = { bases: new Set(set.map(x => x.base)), used: new Set(), recent: [] });
+      if (st.used.size >= st.bases.size) st.used = new Set(st.recent);
+      let k = hashStr(i.id) % set.length;
+      for (let n = 0; n < set.length && (st.used.has(set[k].base) || st.recent.includes(set[k].base)); n++) k = (k + 1) % set.length;
+      const pick = set[k];
+      pickedIllustration.set(i.id, { file: `${i.category}/${pick.file}` });
+      st.used.add(pick.base);
+      st.recent.push(pick.base);
+      if (st.recent.length > 2) st.recent.shift();
     }
   }
   function cardImage(i, src) {
@@ -97,7 +98,7 @@
       return `<figure class="thumb"><img src="assets/thumbs/${encodeURIComponent(t.file)}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Image: ${esc(t.credit || src.name)}</figcaption></figure>`;
     }
     const il = pickedIllustration.get(i.id);
-    return il ? `<figure class="thumb"><img src="assets/illustrations/careers/${encodeURIComponent(il.file)}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Illustration</figcaption></figure>` : "";
+    return il ? `<figure class="thumb"><img src="assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Illustration</figcaption></figure>` : "";
   }
   const cards = list => { assignIllustrations(list); return list.map(card).join(""); };
 
@@ -558,7 +559,8 @@
       .then(data => extras.then(([sv, tv, iv]) => {
         sources = sv && typeof sv === "object" ? sv : {};
         thumbs = tv && typeof tv === "object" ? tv : {};
-        illustrations = iv && Array.isArray(iv.careers) ? iv.careers.filter(x => x && x.file) : [];
+        illustrations = {};
+        if (iv && typeof iv === "object") for (const [k, v] of Object.entries(iv)) if (Array.isArray(v)) illustrations[k] = v.filter(x => x && x.file && x.base);
         return data;
       }))
       .then(data => {
