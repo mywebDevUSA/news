@@ -49,6 +49,10 @@
   "name": "EdTech Innovation Hub",
   "favicon": "edtechinnovationhub.com.png"
  },
+ "edtechmagazine.com": {
+  "name": "EdTech Magazine",
+  "favicon": "edtechmagazine.com.png"
+ },
  "education.economictimes.indiatimes.com": {
   "name": "ET Education",
   "favicon": "education.economictimes.indiatimes.com.png"
@@ -99,6 +103,10 @@
   "name": "Inside Higher Ed",
   "favicon": "insidehighered.com.png"
  },
+ "instagram.com": {
+  "name": "Instagram",
+  "favicon": "instagram.com.png"
+ },
  "koreajoongangdaily.com": {
   "name": "Korea JoongAng Daily",
   "favicon": "koreajoongangdaily.com.png"
@@ -142,6 +150,10 @@
   "name": "NotebookTools",
   "favicon": "notebooktools.com.png"
  },
+ "openthemagazine.com": {
+  "name": "Open Magazine",
+  "favicon": "openthemagazine.com.png"
+ },
  "sg.news.yahoo.com": {
   "name": "Yahoo News Singapore",
   "favicon": "sg.news.yahoo.com.png"
@@ -161,6 +173,10 @@
  "technical.ly": {
   "name": "Technical.ly",
   "favicon": "technical.ly.png"
+ },
+ "techtimes.co.uk": {
+  "name": "www.techtimes.co.uk",
+  "favicon": "techtimes.co.uk.png"
  },
  "thedailystar.com": {
   "name": "thedailystar.com",
