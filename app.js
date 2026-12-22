@@ -172,7 +172,7 @@
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
       <div class="actions">
-        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer">Read at ${favicon(src)}<span>${esc(src.name)}</span><span aria-hidden="true">→</span></a>` : "<span></span>"}
+        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
         <span class="btns">
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>

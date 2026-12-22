@@ -11,6 +11,8 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | File | What it does |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | The app itself |
+| `assets/favicons/`, `data/sources.json` | Saved favicons for news sources, and the list that matches each source's domain to its name and favicon file |
+| `scripts/favicons.py` | Collects favicons for new sources (see "Source favicons" below) |
 | `assets/icons/` | The seven icons (five topic icons plus Saved and Search). The page draws them from an inline copy (a "sprite") near the top of `index.html`; if you replace an icon file, update the sprite too |
 | `seasonal.js` | Date logic for the seasonal notes and the world-events line |
 | `data/seasonal-hooks.json` | The "This week on campus" notes and when each one shows |
@@ -128,6 +130,16 @@ At the top of the All tab, readers see one short note tied to the academic calen
 - **Stories that fit the note** move up the feed, right after free-for-.edu stories. Nothing is hidden. A story fits when its `tags` include one of the note's `boostTags`, or its text includes one of the note's `keywords`. The daily Claude runs add tags from this list: `syllabus-policy`, `academic-integrity`, `ai-detection`, `assessment-redesign`, `exam-design`, `process-pedagogy`, `oral-assessment`, `grading`, `ai-feedback`, `course-design`, `course-evaluation`, `student-perspectives`, `first-day`, `retention`, `learning-analytics`, `early-alert`, `ai-tutoring`, `student-privacy`, `data-security`, `institutional-policy`, `faculty-development`, `faculty-careers`, `new-faculty`, `careers`, `workforce`, `ai-literacy`, `curriculum`, `advising`, `research`, `publishing`, `peer-review`, `sustainability`, `ai-ethics`, `accessibility`.
 - **To edit a note**, change `data/seasonal-hooks.json`. Windows are either fixed dates (`"start": "10-01", "end": "10-31"`) or days before/after a term date (`"anchor": "fallStart", "startOffsetDays": -14, "endOffsetDays": 10`). Priority 1 wins. Keep the copy in American English and leave out statistics you can't source.
 - **Preview another day:** add `?asof=2027-03-15` to the address (for example `https://collegeainews.netlify.app/?asof=2027-03-15`).
+
+## Source favicons
+
+Each card shows the source's favicon in the line under the headline and in "Read at …". Favicons are saved in this repo, so readers' browsers only ever load files from our own site. Nothing is fetched from other sites when the page loads, and no outside favicon service is used.
+
+- **How they're collected:** `python scripts/favicons.py` (needs Pillow; `pip install pillow cairosvg`). For each new source domain it looks on the homepage for `apple-touch-icon`, then `icon` (largest size first), then `/favicon.ico`, converts what it finds to a 32×32 PNG, saves it as `assets/favicons/<domain>.png` and records it in `data/sources.json`. Domains ignore "www.".
+- **It runs on GitHub, automatically:** as part of the "Update news" workflow, and in the "Source favicons" workflow whenever `data/news.json` is pushed (for example by the daily Claude runs). It needs the open internet, which GitHub has.
+- **If a fetch fails** for any reason, the source is quietly recorded as `"favicon": "fallback"` and its cards show our own `favicon.svg`. Fallback sources are retried once a week.
+- **To use your own icon for a source,** drop a file named for the domain into `assets/favicons/` (for example `assets/favicons/insidehighered.com.png`). The script never replaces a file that is already there.
+- **Matching stories to sources:** by the publisher's address (`sourceUrl`, saved by the headline pull for Google News stories), otherwise by the story's link, otherwise by the source name.
 
 ## Around the world line
 

@@ -43,7 +43,7 @@ main{padding:24px 0 40px}
 .date{color:var(--slate)}
 .offer{font-weight:700;font-size:14.5px;border-left:4px solid var(--accent);padding-left:10px}
 .src{margin-top:auto;padding-top:6px;font-weight:700;font-size:15px;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
-.src:hover > span:not(.fav):not([aria-hidden]){text-decoration:underline}
+.src:hover .srcto{text-decoration:underline}
 .empty{border:1px dashed var(--line);border-radius:16px;padding:32px;color:var(--slate)}
 footer{border-top:1px solid var(--line);margin-top:24px;padding:28px 0 40px;color:var(--slate);font-size:15px}
 footer p{margin:0}
@@ -142,3 +142,6 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 .fav{flex:none;width:16px;height:16px;border-radius:4px;background:#fff;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}
 .fav img{display:block;width:16px;height:16px;object-fit:contain}
 .fav-own{flex:none;display:block;width:16px;height:16px}
+.actions .src{display:inline-block;line-height:1.45;padding:10px 0;min-height:44px;box-sizing:border-box}
+.src .lead{white-space:nowrap}
+.src .fav,.src .fav-own{display:inline-flex;vertical-align:-3px;margin:0 2px}
