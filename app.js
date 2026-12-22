@@ -70,18 +70,23 @@
   let thumbs = {}, illustrations = [];
   const pickedIllustration = new Map();
   const hashStr = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
-  // Give each image-less Careers card an illustration: stable per story, and never the same
-  // student (base image) as the previous two such cards in the list.
+  // Give each image-less Careers card an illustration, stable per story. No student (base image)
+  // repeats until every student has been used; after that, never the same as the last two cards.
   function assignIllustrations(list) {
     pickedIllustration.clear();
     if (!illustrations.length) return;
+    const bases = new Set(illustrations.map(x => x.base));
+    let used = new Set();
     const recent = [];
     for (const i of list) {
       if (!i || !IMAGE_TOPICS.has(i.category) || (thumbs[i.id] && thumbs[i.id].file)) continue;
+      if (used.size >= bases.size) used = new Set(recent);
       let k = hashStr(i.id) % illustrations.length;
-      for (let n = 0; n < illustrations.length && recent.includes(illustrations[k].base); n++) k = (k + 1) % illustrations.length;
-      pickedIllustration.set(i.id, illustrations[k]);
-      recent.push(illustrations[k].base);
+      for (let n = 0; n < illustrations.length && (used.has(illustrations[k].base) || recent.includes(illustrations[k].base)); n++) k = (k + 1) % illustrations.length;
+      const pick = illustrations[k];
+      pickedIllustration.set(i.id, pick);
+      used.add(pick.base);
+      recent.push(pick.base);
       if (recent.length > 2) recent.shift();
     }
   }
