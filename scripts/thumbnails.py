@@ -32,6 +32,8 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from favicons import ROOT, get, domain_of  # same fetch rules and test hooks as the favicon script
+import favicons
+favicons.MAX_BYTES = 8_000_000  # article photos can be much larger than favicons
 
 NEWS = os.path.join(ROOT, "data", "news.json")
 THUMBS = os.path.join(ROOT, "data", "thumbs.json")
