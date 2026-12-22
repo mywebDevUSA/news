@@ -1,1 +1,218 @@
-{}
+{
+ "biz.chosun.com": {
+  "name": "Chosunbiz",
+  "favicon": "biz.chosun.com.png"
+ },
+ "blog.google": {
+  "name": "Google",
+  "favicon": "blog.google.png"
+ },
+ "blogs.bsu.edu": {
+  "name": "Ball State Teaching Innovation Blog",
+  "favicon": "blogs.bsu.edu.png"
+ },
+ "c-ville.com": {
+  "name": "C-VILLE Weekly",
+  "favicon": "c-ville.com.png"
+ },
+ "casrai.org": {
+  "name": "CASRAI",
+  "favicon": "casrai.org.png"
+ },
+ "coingabbar.com": {
+  "name": "CoinGabbar",
+  "favicon": "coingabbar.com.png"
+ },
+ "community.instructure.com": {
+  "name": "Instructure Community",
+  "favicon": "community.instructure.com.png"
+ },
+ "courier-journal.com": {
+  "name": "The Courier-Journal",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "dailycal.org": {
+  "name": "The Daily Californian",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "dailysabah.com": {
+  "name": "Reuters (via Daily Sabah)",
+  "favicon": "dailysabah.com.png"
+ },
+ "ecampusnews.com": {
+  "name": "eCampus News",
+  "favicon": "ecampusnews.com.png"
+ },
+ "edtechinnovationhub.com": {
+  "name": "EdTech Innovation Hub",
+  "favicon": "edtechinnovationhub.com.png"
+ },
+ "education.economictimes.indiatimes.com": {
+  "name": "ET Education",
+  "favicon": "education.economictimes.indiatimes.com.png"
+ },
+ "en.sedaily.com": {
+  "name": "Seoul Economic Daily",
+  "favicon": "en.sedaily.com.png"
+ },
+ "english.ahram.org.eg": {
+  "name": "Ahram Online",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "finance.biggo.com": {
+  "name": "BigGo Finance",
+  "favicon": "finance.biggo.com.png"
+ },
+ "finance.yahoo.com": {
+  "name": "The Telegraph (via Yahoo Finance)",
+  "favicon": "finance.yahoo.com.png"
+ },
+ "forbes.com": {
+  "name": "Forbes",
+  "favicon": "forbes.com.png"
+ },
+ "gizmodo.com": {
+  "name": "Gizmodo",
+  "favicon": "gizmodo.com.png"
+ },
+ "globalsouthopportunities.com": {
+  "name": "Global South Opportunities",
+  "favicon": "globalsouthopportunities.com.png"
+ },
+ "hardwarezone.com.sg": {
+  "name": "HardwareZone Singapore",
+  "favicon": "hardwarezone.com.sg.png"
+ },
+ "indianexpress.com": {
+  "name": "The Indian Express",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "inquirer.com": {
+  "name": "Inquirer.com",
+  "favicon": "inquirer.com.png"
+ },
+ "insidehighered.com": {
+  "name": "Inside Higher Ed",
+  "favicon": "insidehighered.com.png"
+ },
+ "koreajoongangdaily.com": {
+  "name": "Korea JoongAng Daily",
+  "favicon": "koreajoongangdaily.com.png"
+ },
+ "ktar.com": {
+  "name": "Associated Press (via KTAR)",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "mc.merill.net": {
+  "name": "Microsoft 365 Message Center",
+  "favicon": "mc.merill.net.png"
+ },
+ "miragenews.com": {
+  "name": "Mirage News",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "moneywise.com": {
+  "name": "MoneyWise.com",
+  "favicon": "moneywise.com.png"
+ },
+ "news.sbs.co.kr": {
+  "name": "SBS News",
+  "favicon": "news.sbs.co.kr.png"
+ },
+ "news1.kr": {
+  "name": "뉴스1",
+  "favicon": "news1.kr.png"
+ },
+ "news18.com": {
+  "name": "News18",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "nltimes.nl": {
+  "name": "NL Times",
+  "favicon": "nltimes.nl.png"
+ },
+ "notebooktools.com": {
+  "name": "NotebookTools",
+  "favicon": "notebooktools.com.png"
+ },
+ "sg.news.yahoo.com": {
+  "name": "Yahoo News Singapore",
+  "favicon": "sg.news.yahoo.com.png"
+ },
+ "siliconrepublic.com": {
+  "name": "Silicon Republic",
+  "favicon": "siliconrepublic.com.png"
+ },
+ "smh.com.au": {
+  "name": "The Sydney Morning Herald",
+  "favicon": "smh.com.au.png"
+ },
+ "stanforddaily.com": {
+  "name": "The Stanford Daily",
+  "favicon": "stanforddaily.com.png"
+ },
+ "technical.ly": {
+  "name": "Technical.ly",
+  "favicon": "technical.ly.png"
+ },
+ "thedailystar.com": {
+  "name": "thedailystar.com",
+  "favicon": "thedailystar.com.png"
+ },
+ "thehoya.com": {
+  "name": "The Hoya",
+  "favicon": "thehoya.com.png"
+ },
+ "timesofindia.indiatimes.com": {
+  "name": "The Times of India",
+  "favicon": "timesofindia.indiatimes.com.png"
+ },
+ "uit.stanford.edu": {
+  "name": "Stanford University IT",
+  "favicon": "uit.stanford.edu.png"
+ },
+ "uk.news.yahoo.com": {
+  "name": "Business Insider (via Yahoo)",
+  "favicon": "uk.news.yahoo.com.png"
+ },
+ "universitybusiness.com": {
+  "name": "University Business",
+  "favicon": "universitybusiness.com.png"
+ },
+ "unr.edu": {
+  "name": "University of Nevada, Reno",
+  "favicon": "unr.edu.png"
+ },
+ "vietnam.vn": {
+  "name": "Vietnam.vn",
+  "favicon": "vietnam.vn.png"
+ },
+ "washingtonpost.com": {
+  "name": "The Washington Post",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-22"
+ },
+ "whataboutai.com": {
+  "name": "What About AI",
+  "favicon": "whataboutai.com.png"
+ },
+ "wpxi.com": {
+  "name": "WPXI",
+  "favicon": "wpxi.com.png"
+ },
+ "wral.com": {
+  "name": "WRAL",
+  "favicon": "wral.com.png"
+ },
+ "zaobao.com.sg": {
+  "name": "联合早报",
+  "favicon": "zaobao.com.sg.png"
+ }
+}
