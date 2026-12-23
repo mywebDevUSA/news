@@ -67,6 +67,8 @@
   // Article images are saved by scripts/thumbnails.py (data/thumbs.json, assets/thumbs/).
   // Stories without one get an AI illustration for their topic (data/illustrations.json).
   const IMAGE_TOPICS = new Set(["careers", "policy", "research", "tools"]);
+  // Which illustration set a card uses: "Free for .edu" stories get the free set, others their category's.
+  const imageTopic = i => (i.freeEdu && (illustrations.free || []).length ? "free" : i.category);
   let thumbs = {}, illustrations = {};
   const pickedIllustration = new Map();
   const hashStr = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -78,14 +80,15 @@
     const state = {};
     for (const i of list) {
       if (!i || !IMAGE_TOPICS.has(i.category) || (thumbs[i.id] && thumbs[i.id].file)) continue;
-      const set = illustrations[i.category] || [];
+      const topic = imageTopic(i);
+      const set = illustrations[topic] || [];
       if (!set.length) continue;
-      const st = state[i.category] || (state[i.category] = { bases: new Set(set.map(x => x.base)), used: new Set(), recent: [] });
+      const st = state[topic] || (state[topic] = { bases: new Set(set.map(x => x.base)), used: new Set(), recent: [] });
       if (st.used.size >= st.bases.size) st.used = new Set(st.recent);
       let k = hashStr(i.id) % set.length;
       for (let n = 0; n < set.length && (st.used.has(set[k].base) || st.recent.includes(set[k].base)); n++) k = (k + 1) % set.length;
       const pick = set[k];
-      pickedIllustration.set(i.id, { file: `${i.category}/${pick.file}` });
+      pickedIllustration.set(i.id, { file: `${topic}/${pick.file}` });
       st.used.add(pick.base);
       st.recent.push(pick.base);
       if (st.recent.length > 2) st.recent.shift();

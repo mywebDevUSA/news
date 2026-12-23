@@ -643,5 +643,167 @@
    "file": "tools9.webp",
    "base": "tools89"
   }
+ ],
+ "free": [
+  {
+   "file": "free1-face-flip.webp",
+   "base": "free1"
+  },
+  {
+   "file": "free1-face.webp",
+   "base": "free1"
+  },
+  {
+   "file": "free1-flip.webp",
+   "base": "free1"
+  },
+  {
+   "file": "free1.webp",
+   "base": "free1"
+  },
+  {
+   "file": "free10-face-flip.webp",
+   "base": "free10"
+  },
+  {
+   "file": "free10-face.webp",
+   "base": "free10"
+  },
+  {
+   "file": "free10-flip.webp",
+   "base": "free10"
+  },
+  {
+   "file": "free10.webp",
+   "base": "free10"
+  },
+  {
+   "file": "free2-face-flip.webp",
+   "base": "free2"
+  },
+  {
+   "file": "free2-face.webp",
+   "base": "free2"
+  },
+  {
+   "file": "free2-flip.webp",
+   "base": "free2"
+  },
+  {
+   "file": "free2.webp",
+   "base": "free2"
+  },
+  {
+   "file": "free3-face-flip.webp",
+   "base": "free3"
+  },
+  {
+   "file": "free3-face.webp",
+   "base": "free3"
+  },
+  {
+   "file": "free3-flip.webp",
+   "base": "free3"
+  },
+  {
+   "file": "free3.webp",
+   "base": "free3"
+  },
+  {
+   "file": "free4-face-flip.webp",
+   "base": "free4"
+  },
+  {
+   "file": "free4-face.webp",
+   "base": "free4"
+  },
+  {
+   "file": "free4-flip.webp",
+   "base": "free4"
+  },
+  {
+   "file": "free4.webp",
+   "base": "free4"
+  },
+  {
+   "file": "free5-face-flip.webp",
+   "base": "free5"
+  },
+  {
+   "file": "free5-face.webp",
+   "base": "free5"
+  },
+  {
+   "file": "free5-flip.webp",
+   "base": "free5"
+  },
+  {
+   "file": "free5.webp",
+   "base": "free5"
+  },
+  {
+   "file": "free6-face-flip.webp",
+   "base": "free6"
+  },
+  {
+   "file": "free6-face.webp",
+   "base": "free6"
+  },
+  {
+   "file": "free6-flip.webp",
+   "base": "free6"
+  },
+  {
+   "file": "free6.webp",
+   "base": "free6"
+  },
+  {
+   "file": "free7-face-flip.webp",
+   "base": "free7"
+  },
+  {
+   "file": "free7-face.webp",
+   "base": "free7"
+  },
+  {
+   "file": "free7-flip.webp",
+   "base": "free7"
+  },
+  {
+   "file": "free7.webp",
+   "base": "free7"
+  },
+  {
+   "file": "free8-face-flip.webp",
+   "base": "free8"
+  },
+  {
+   "file": "free8-face.webp",
+   "base": "free8"
+  },
+  {
+   "file": "free8-flip.webp",
+   "base": "free8"
+  },
+  {
+   "file": "free8.webp",
+   "base": "free8"
+  },
+  {
+   "file": "free9-face-flip.webp",
+   "base": "free9"
+  },
+  {
+   "file": "free9-face.webp",
+   "base": "free9"
+  },
+  {
+   "file": "free9-flip.webp",
+   "base": "free9"
+  },
+  {
+   "file": "free9.webp",
+   "base": "free9"
+  }
  ]
 }
