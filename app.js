@@ -64,9 +64,9 @@
   }, true);
   document.addEventListener("error", e => {
     const img = e.target, fig = img && img.tagName === "IMG" && img.parentElement;
-    if (!fig || !fig.matches || !fig.matches(".thumb, .side")) return;
+    if (!fig || !fig.matches || !fig.matches(".thumb")) return;
     const c = fig.closest(".card");
-    if (c) { c.querySelectorAll(".thumb, .side").forEach(f => f.remove()); c.classList.remove("has-thumb"); }
+    if (c) { fig.remove(); c.classList.remove("has-thumb"); }
   }, true);
 
   // ---------- card images (all topics) ----------
@@ -111,20 +111,18 @@
   // Images in the first row on screen load right away; the rest wait until they're near the screen.
   let eagerIds = new Set();
   const loadAttr = i => (eagerIds.has(i.id) ? `loading="eager" fetchpriority="high"` : `loading="lazy"`);
-  // Layout A: full-width image above the card body.
+  // Full-width image above the card body.
   const cardImage = (i, im) => im ? `<figure class="thumb"><img src="${esc(im.src)}" width="750" height="393" alt="" ${loadAttr(i)} decoding="async"><figcaption>${esc(im.credit)}</figcaption></figure>` : "";
-  // Layout B: portrait crop beside the headline (shown only in Layout B rows, by CSS).
-  const sideImage = (i, im) => im ? `<figure class="side"><img src="${esc(im.src)}" width="104" height="130" alt="" loading="lazy" decoding="async"><figcaption>${esc(im.credit)}</figcaption></figure>` : "";
   const cards = list => { assignIllustrations(list); return list.map(card).join(""); };
 
   // ---------- topic sections (desktop and tablet) ----------
-  // From about 740px wide the stories are grouped into topic sections with fixed 2- or 3-column grids,
-  // so each row can use one layout (see styles.css). Phones keep the single list of cards.
+  // From about 740px wide the stories are grouped into topic sections with fixed 2- or 3-column grids
+  // (see styles.css; on desktop the first Campus AI tools card spans two columns). Phones keep the single list of cards.
   const SECTIONS = [["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
   const wideMQ = window.matchMedia ? window.matchMedia("(min-width: 740px)") : { matches: false };
   const sectionHTML = (topic, title, list, first) => {
     eagerIds = new Set(first ? list.slice(0, 3).map(i => i.id) : []);
-    return `<section class="topicsec"${title ? ` aria-labelledby="sec-${topic}"` : ` aria-label="Stories"`}>
+    return `<section class="topicsec sec-${topic}"${title ? ` aria-labelledby="sec-${topic}"` : ` aria-label="Stories"`}>
       ${title ? `<header class="sechead">${topicIcon(topic, "secicon")}<h2 id="sec-${topic}">${esc(title)}</h2></header>` : ""}
       <div class="secgrid">${list.map(card).join("")}</div>
     </section>`;
@@ -257,7 +255,7 @@
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
-      <div class="headrow"><h3>${esc(plain(i.title))}</h3>${sideImage(i, im)}</div>
+      <h3>${esc(plain(i.title))}</h3>
       <div class="srcline">${favicon(src)}<span class="srcname">${esc(src.name)}</span><span class="dot" aria-hidden="true">·</span><span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
