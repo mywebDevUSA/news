@@ -27,6 +27,11 @@
   "name": "CASRAI",
   "favicon": "casrai.org.png"
  },
+ "chosun.com": {
+  "name": "조선일보",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-23"
+ },
  "coingabbar.com": {
   "name": "CoinGabbar",
   "favicon": "coingabbar.com.png"
@@ -119,6 +124,10 @@
   "name": "Korea JoongAng Daily",
   "favicon": "koreajoongangdaily.com.png"
  },
+ "koreatimes.co.kr": {
+  "name": "The Korea Times",
+  "favicon": "koreatimes.co.kr.png"
+ },
  "ktar.com": {
   "name": "Associated Press (via KTAR)",
   "favicon": "ktar.com.png",
@@ -132,6 +141,11 @@
   "name": "Mirage News",
   "favicon": "miragenews.com.png",
   "checkedAt": "2026-12-22"
+ },
+ "moneycontrol.com": {
+  "name": "Moneycontrol.com",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-23"
  },
  "moneywise.com": {
   "name": "MoneyWise.com",
