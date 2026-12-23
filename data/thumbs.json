@@ -98,6 +98,12 @@
   "checkedAt": "2026-12-23",
   "reason": "page not reachable"
  },
+ "ibadan-breach-claim": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "page not reachable"
+ },
  "indiana-grants": {
   "file": null,
   "tries": 2,
@@ -105,15 +111,32 @@
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2024-07/asu-resize.jpg?itok=y5WUGo2o"
  },
+ "ireland-funding-ai-priorities": {
+  "file": "ireland-funding-ai-priorities.webp",
+  "src": "https://www.irishtimes.com/resizer/v2/BXXH3VZRLBHSVK3J2FYPVVETCY.jpg?smart=true&auth=9cfd44ecb75e8705bb180ffe084cbefaf97b7305e5e134fae75db27770f53a54&width=1200&height=630",
+  "credit": "The Irish Times"
+ },
  "korea-free-ai": {
   "file": "korea-free-ai.webp",
   "src": "https://image.koreajoongangdaily.com/13007908.jpg?imageId=13007908&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
   "credit": "Korea JoongAng Daily"
  },
+ "lahore-aimpact-summit": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "looks like a logo or default image",
+  "src": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg"
+ },
  "ms-study-learn-higher-ed": {
   "file": "ms-study-learn-higher-ed.webp",
   "src": "https://mc.merill.net/zap/og/MC1579695.png?v=1796410084",
   "credit": "Microsoft 365 Message Center"
+ },
+ "notre-dame-to-redesign-courses-across-its-colleges-eb695e": {
+  "file": "notre-dame-to-redesign-courses-across-its-colleges-eb695e.webp",
+  "src": "http://static1.squarespace.com/static/65a69e0c110a6977ead9741c/t/6b23b28fb2dce440996ae12b/1797501583154/Notre+Dame+to+redesign+courses+across+its+colleges+with+%2412+million+AI+grant.png?format=1500w",
+  "credit": "EdTech Innovation Hub"
  },
  "professor-ai-tools-guide": {
   "file": null,

@@ -120,6 +120,10 @@
   "name": "Instagram",
   "favicon": "instagram.com.png"
  },
+ "irishtimes.com": {
+  "name": "The Irish Times",
+  "favicon": "irishtimes.com.png"
+ },
  "koreajoongangdaily.com": {
   "name": "Korea JoongAng Daily",
   "favicon": "koreajoongangdaily.com.png"
@@ -151,6 +155,10 @@
   "name": "MoneyWise.com",
   "favicon": "moneywise.com.png"
  },
+ "nation.com.pk": {
+  "name": "The Nation (Pakistan)",
+  "favicon": "nation.com.pk.png"
+ },
  "news.sbs.co.kr": {
   "name": "SBS News",
   "favicon": "news.sbs.co.kr.png"
@@ -175,6 +183,11 @@
  "openthemagazine.com": {
   "name": "Open Magazine",
   "favicon": "openthemagazine.com.png"
+ },
+ "pmparrotng.com": {
+  "name": "PM Parrot",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-23"
  },
  "qz.com": {
   "name": "Quartz",
