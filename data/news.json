@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-23T06:55:27.604Z",
+ "updatedAt": "2026-12-23T15:18:17.485Z",
  "items": [
+  {
+   "id": "ai-powered-services-support-university-student-assemblies-0a1b78",
+   "title": "AI-Powered Services Support University Student Assemblies",
+   "sourceTitle": "AI-Powered Services Support University Student Assemblies",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUhMVmtQTEVfYko3dUxscy01Y01LWU5pd1NQTmdUVTc0MVlqdWczdmd4bERPLTljMnY1b0NFd1BxeVloY1lKV19xQ1J6VE40bVlYUW5XQkNFUFF3UmdjRnplYzkxWjVPOVV5bFBZaHFhd1FVOUxYcEs1WmhFY0JVZ3ZOSnZLbEYy?oc=5",
+   "sourceUrl": "https://www.chosun.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "the-state-of-ai-in-higher-education-us-24a37b",
+   "title": "The state of AI in higher education – US professor concerns",
+   "sourceTitle": "The state of AI in higher education – US professor concerns",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "University World News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9waTRudkZ4aE1CYzQxRTlHVTdmWHhFbV9YVmxsdzZmdmlGbEVMakZla1BYVmdyLXN3TlhJQ0x6YkdrM3Q5Um9fZUVzazduWF80R2cydEVVRXJUVjI0RVZjRE0zQzdJNWNVbnNjMTdzQ2paNWl6d1hv?oc=5",
+   "sourceUrl": "https://www.universityworldnews.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "university-of-seoul-researchers-develop-ai-technology-to-7a9a03",
+   "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
+   "sourceTitle": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "research",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "The Korea Times",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYi14WlNhOUppTUdTd0dfNC1GZmdyY0g0ZDlCQzhpaGg4cmVvcVY0RzhpcWFOdTF2T3VkLTJRZTlkNWlsTzlHaHc2NXhqOC1NMmx0c2t1cFNPdUpQQjZVYUhuaUFWV29JcFpDNFRRZTRIVnd5eE5QX2k0eHRsRHkwS1RiRFp6TkhHVlBKNGQ5ZGRsRkRvRm8wbUk5b25mZEVPVXhBcGl4WlBqRFVVQUU1dmVmS2RyVDRILWw5ckUwM0d6bHpWUERPQ0JSQndEVDhxV2tlWmphOVl3VGNrby00STBwVUdscmxxbDZ4Z0R0QzN0eTVseEQwRDV5ZTNEalJN0gHoAUFVX3lxTFBnSkxvaVdIOEN1ZmpEVTBhRmdzcFlFRGFfNlV2RFZRMUNUX0UxMmk3c18xdDhlZWpVRXVORTRCT2E3Ym9aMndmWnFWaE5NaTBKaTdDaGVBVldqUFRtam1ESTZOMDlEdTNrZkRzaGhTWmczWHZ1bEd3dktzVFF0aHBqcVNkLXVWU3c3YlM0ZF9ueEY5VWxjYnZHNHdFUC1OYUI0NkJiazdrODNOR0lXV2FZVk95VHBhcTlrNUlWVlJWR3pyOFlnTFRfWmJ4Ym5Tb0Q5WFpkUTVNUkc2LUtuUXdITjJZcFF1RjQ?oc=5",
+   "sourceUrl": "https://www.koreatimes.co.kr",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "are-university-degrees-losing-value-in-india-how-382850",
+   "title": "Are University Degrees Losing Value in India? How AI & Skill-Based Hiring Are Changing Careers",
+   "sourceTitle": "Are University Degrees Losing Value in India? How AI & Skill-Based Hiring Are Changing Careers",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "careers",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "Newstrack English",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2EzeTduLWcxNk5FSDdNTXE2aFkycmxDVUZQeFBCUmtkTno4YTNrbVpxWTZ4QVJDWTBLLTZTZ1p3TlFFZG1fYTJvMWVnSDVOcFJDUm9naXdWcGtqbWkxTnJpX1dFYnczWkxzbVh5aUc4aS1EWTkyQnRSU1R5eGpiS1ZTMVpwTi0ydEZUZy1fZWtpclVVajFNRmd2eDd4S1lNWVE2M0t4MzFydFJhYUd6U1pLNjNJdm9CVGZfWGpiSdIBxAFBVV95cUxOZFZ4VVB6c3NiRGtXdjB3R2xxR3NjR1NoSTA3ODFfcHA3TGZNSU1Hd3l2VERZOXNNSlNuWHdkenNlSF9JRzNPbm83TjA5MDQ2TmotOTA2NGZjck9pRTdmMmpUOWNVNDJVVjNBRk8zUWlYTDRVdkVINGlYUHNGSUluNEk0MXdiWWx0dmxwRG8xZUV4bzBIUC13NDNaUGJUdkdXalpFRFVTWnlkblNWalhmckxxdWE5cTZzd2xqZndkNE1STFJP?oc=5",
+   "sourceUrl": "https://english.newstrack.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
   {
    "id": "ireland-funding-ai-priorities",
    "title": "Ireland may tie more university funding to national priorities such as AI courses",
@@ -20,50 +92,6 @@
    "source": "The Irish Times",
    "url": "https://irishtimes.com/politics/2026/12/23/universities-to-get-more-funding-if-they-deliver-national-priorities-like-ai-courses",
    "sourceUrl": "https://www.irishtimes.com",
-   "addedAt": 1798008927604,
-   "curated": true
-  },
-  {
-   "id": "ibadan-breach-claim",
-   "title": "University of Ibadan investigates claims that hackers took student data",
-   "sourceTitle": "Alleged Data Breach: UI Investigates, Urges Students To...",
-   "summary": "**Nigeria's University of Ibadan** says its ICT team is investigating social media claims that hackers accessed its **admissions portal** and are holding student data for ransom, but it has **no confirmation** that any data was taken. It urged students to **change their passwords**, ignore payment demands and watch for **phishing** messages.",
-   "whyItMatters": "Claims of a breach can be used for **phishing and extortion** even before anything is confirmed. Students and staff should treat unexpected requests for **logins or payments** with suspicion and rely only on official university channels.",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "tags": [
-    "data-security",
-    "student-privacy"
-   ],
-   "date": "2026-12-20",
-   "source": "PM Parrot",
-   "url": "https://pmparrotng.com/2026/12/20/alleged-data-breach-ui-investigates/",
-   "sourceUrl": "https://pmparrotng.com",
-   "addedAt": 1798008927604,
-   "curated": true
-  },
-  {
-   "id": "lahore-aimpact-summit",
-   "title": "University of Education in Lahore hosts a summit on AI policy for Pakistan's universities",
-   "sourceTitle": "UE hosts summit on AI in higher education, governance",
-   "summary": "The **University of Education** in Lahore, **Pakistan**, held a two-day international summit, **AIMPACT 2026**, on **Dec. 21-22** to draft policy recommendations on AI in teaching, learning and **university governance**. About **60 faculty members** joined the policy dialogue, with speakers from UK universities including UCL and Glasgow.",
-   "whyItMatters": "Pakistan's universities are starting to shape **national AI guidance** through faculty-led dialogue rather than waiting for rules from above. The recommendations could influence how the **Punjab Higher Education Commission** approaches AI in courses and administration.",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "tags": [
-    "institutional-policy",
-    "faculty-development"
-   ],
-   "date": "2026-12-22",
-   "source": "The Nation (Pakistan)",
-   "url": "https://www.nation.com.pk/22-Dec-2026/ue-hosts-summit-ai-higher-education-governance",
-   "sourceUrl": "https://www.nation.com.pk",
    "addedAt": 1798008927604,
    "curated": true
   },
@@ -110,7 +138,90 @@
     "course-design",
     "faculty-development",
     "ai-literacy"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Notre Dame to redesign courses across its colleges with $12 million AI grant",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGUyUWFMbE1UWWktRE5YUzVKZm9Xa3ZSR1R1NzBvTU0yX0NfVHM3SHF5RU1iLWlsang1WmJjZE5OZEdWaVZPU2pydGhrM3hsYWpGVXV0cVoybjFXZXg1X281NXZSb0c3N2NYdUZjMGlPbmJKRk9MYUpQRXNGWHllOHZxTTZ4a3VYbG1aV1VFOVVpVEVGWHl5R2VTVVZ5RHo0WlRnMTlRZjBBelF1cUFmNE9EZHhYU0k?oc=5",
+     "source": "EdTech Innovation Hub"
+    }
    ]
+  },
+  {
+   "id": "gujarat-makes-ai-compulsory-for-college-students-should-cdfcc5",
+   "title": "Gujarat makes AI compulsory for college students. Should the rest of India follow?",
+   "sourceTitle": "Gujarat makes AI compulsory for college students. Should the rest of India follow?",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-22",
+   "source": "Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVJzTzJFWldRc0VULVI3OXV5Nm5GblZWUEM4Z05WTDI3dTlTY2JnQXo2SS1PcmlkMTlCazRxN2RkR1NjMFZibTJpNmhVTmZyb1lQWDFCQTlXNlZwZ3RDX1l1ZHRzXzJaRlJubjBYaER5YWxPOTdtdnMxMjd1WGhqbWllTWsza3Yzb1ZnWTBnajhwUnBhUUdWU1c0dko4aXBudy1ZZnJCamhOY0pMcmZweHozOGU?oc=5",
+   "sourceUrl": "https://openthemagazine.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "gujarat-ai-mission-to-train-five-lakh-college-1a76bb",
+   "title": "Gujarat AI mission to train five lakh college students",
+   "sourceTitle": "Gujarat AI mission to train five lakh college students",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-22",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjdCV2llcWhNV3hsQm9PWUJSQ2IxMGVZY3Ytb2hmeS1IbjFWa1FrZjZtY2Zrb0ZpY3JqanZDRTFiSTNwdEx3dnBfNDZtTkxlaDdNMEozUzNDWW5DOEc2S0VxTFZCOXMzaEdlRmZFeUxfZHdyZUpubFNZUHFXWlZlMGxhNzVEUTRTUWRmZnpONl9Bb0ZITzdPVGtHNDVaaEpPeFUzV2p4VVRSVXBJZlhBNlBBbS1sQlYweURrSDJpZVZkdXkza0RDXy1Jc9IB0AFBVV95cUxNWTdlVGZ1TERSbWJKV2l4dlFpcnNPQWczbnlpUHBqY1Zpa1h6bnVKVkFGOFF6MjVmcFpGMXFDUFlVOWczZ3ZELTF4Ym05bURlR2t3ZktRZWZCVjhxdllvRVNTTTIycEJodUYzX25MUEVwbFZEQy1vWnRzUm1HYkhMZVRlN2FSdFNQcFhlaDFnUHc5UjZ1LVNkVnJjYjY1SEtuX3pOb1hYR0lvVUVtQlJ1SU5ldzJGWVM4WHZxcGpZekVqMWVlQWRmeGtPSHVmZkkz?oc=5",
+   "sourceUrl": "https://timesofindia.indiatimes.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "university-of-phoenix-chair-leads-study-on-ai-df4a9d",
+   "title": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
+   "sourceTitle": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "research",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-22",
+   "source": "Mirage News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlF5U0hpTlFDWThRZ3dGY3FodFMyemZTdmRRVi13UU5rMVVuSnhvNVdIbkxsSnRWZEUyUVN6b2k0aDFrcnpOREdYMlZPaXVuQ2ZyWUxBUThrbEV2U252Zm5Sb3pOU24zb3R5MDJqMmRGVDkwbXNZSFdreElmUFNSb0pjajNDRlFw?oc=5",
+   "sourceUrl": "https://www.miragenews.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "lahore-aimpact-summit",
+   "title": "University of Education in Lahore hosts a summit on AI policy for Pakistan's universities",
+   "sourceTitle": "UE hosts summit on AI in higher education, governance",
+   "summary": "The **University of Education** in Lahore, **Pakistan**, held a two-day international summit, **AIMPACT 2026**, on **Dec. 21-22** to draft policy recommendations on AI in teaching, learning and **university governance**. About **60 faculty members** joined the policy dialogue, with speakers from UK universities including UCL and Glasgow.",
+   "whyItMatters": "Pakistan's universities are starting to shape **national AI guidance** through faculty-led dialogue rather than waiting for rules from above. The recommendations could influence how the **Punjab Higher Education Commission** approaches AI in courses and administration.",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "tags": [
+    "institutional-policy",
+    "faculty-development"
+   ],
+   "date": "2026-12-22",
+   "source": "The Nation (Pakistan)",
+   "url": "https://www.nation.com.pk/22-Dec-2026/ue-hosts-summit-ai-higher-education-governance",
+   "sourceUrl": "https://www.nation.com.pk",
+   "addedAt": 1798008927604,
+   "curated": true
   },
   {
    "id": "the-faculty-of-arts-and-sciences-educational-policy-5685e1",
@@ -133,6 +244,13 @@
     "assessment-redesign",
     "institutional-policy",
     "oral-assessment"
+   ],
+   "alsoSeen": [
+    {
+     "title": "The Faculty of Arts and Sciences’ Educational Policy Committee released draft principles Tuesday that aim to curb students’ unsupervised use of artificial intelligence by pushing instructors to limit the weight of take-home work in course grades — or verify the",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SSEtOWWphSnF0UnhrbzAwNFhabFp2aXB3c215SVBfRERrYnVKYUJMd1BRTEdOdXlDbGJxdTVzNlRKSTl2NWw4MjJTYWFuQTFHakE?oc=5",
+     "source": "Instagram"
+    }
    ]
   },
   {
@@ -177,6 +295,13 @@
    "tags": [
     "faculty-careers",
     "student-perspectives"
+   ],
+   "alsoSeen": [
+    {
+     "title": "‘Destroying our sense of purpose’: College professors say student AI use and death of tenure is killing their careers",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeElaUWZGQkdzbmdnNDVlTUFmUEJHaS02Q0k3Rm9PTERFTVRWbzFfUVVtaktMNXVQVmJKWXFNWTlfZ09DVEpEbTBNT2JiS1lYMEY1WmZlZVpwMVE2NXcwd3U2WlAxdjBhdS0xQjEyNXloaE02cHNUbDNmaUNZdmdMWUg0aUl4T28wSjlBb3pIbGR1clprUk8xcHNTejZXbmZER0gwN2FuZkhzNUk?oc=5",
+     "source": "Yahoo Finance"
+    }
    ]
   },
   {
@@ -199,6 +324,13 @@
    "tags": [
     "academic-integrity",
     "exam-design"
+   ],
+   "alsoSeen": [
+    {
+     "title": "53 Students Confess to AI Cheating: What Happened at Brown University?",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzZsSFhidUlVUEptSE1ZN052VHp6V0d3M1FYY28wd0FkMjM2ZlJfc1hoSS1fcG1xVWpGeGNWczVXSEUyNm5iZzdmM0o0M09pZE9lMmUzV0c0WDU2YlJmUUFWNi11WklSRGFrcjZqQXVpVkVTVWgtcG5CTGkxWmd3cVdyYkIycTVRVTdMLXFNbFNXSUgyNWVKV3BObGU5Q1F5eWVvTHdNNk1JYUdpeXVOelhsV05BeGlMMEEyUWNsRTM?oc=5",
+     "source": "University Herald"
+    }
    ]
   },
   {
@@ -222,6 +354,18 @@
     "ai-literacy",
     "curriculum",
     "faculty-development"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Gujarat makes eight-hour AI foundation course compulsory for all first-year college students",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDVsQVBfbXdycmdUcVFKc3RaU0FaTFpBcktEc18xdHNRbnNBMm5pbU5CSlZOUVdiMlRuR3RhRGh0MnQzUjdsRVFReThEY0FBSjNhWUVmNnJteGxiMURLeTRZQm1hbVZ5UUpVVjdzNVE1aWV1YTc4WmQtMF8ySEQ2SUVpZUFGaUtDZlBVRHhVM0hBU1gtSmt5aVIzYzFza2RZajlzejZuMkV0UkpIanZQRUItSDh0a2lUSjBRdmNZd9IBzAFBVV95cUxORnk0cFV1cjQzdXE2cTJIT0lhV09XeXlJYnQyUVR4SU5oVF9rcU5SeFltWkdJVXZ1WFExMkpBVU9RLUhNeUJQcFVab01iWkhqSGF1SklodUEzX3laSFRYaDVKcllrbVlFeXF2Y1lxcnZoU2RPV3VHNWNoMFZrV2M2blFkNHBPWWZxOGpxZ2ltc0tDM3BTR0l3WjFZN2FsdlByd0Z3dFVfNmM1Uy1xa3VOb1VFSnZ2bl95M3UwclJYVTh2UWc5cWFORjZUdU0?oc=5",
+     "source": "EdexLive"
+    },
+    {
+     "title": "Gujarat Makes AI Foundation Course Mandatory For All First-Year College Students",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzE2cU1OQk05MGNtQnViTUZWNkJfZENaTU9lalpKWDN2V0xadmJocjhGQTFoZTNVLXFfazNFcVNTR0ZONUU5dWhldmI0RlhDZlRUUzZYVF9ldUhrMnlsWlF1WXcyZElIZXRPaGdWQ1psNk9YU3E0X3h2R1paQmQ0NzhyUUlJSGZ0WTBiZnFwdHdOVWhlV2s0a1JoMXN0VFFUYnRaN2V0SHh5b0VUOVNyNVBkU0xQWUZoclpsamZpN1g?oc=5",
+     "source": "BW Education"
+    }
    ]
   },
   {
@@ -288,7 +432,50 @@
    "tags": [
     "academic-integrity",
     "exam-design"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Korea University says 120 students admitted AI use on a final exam after a professor’s trap question",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GN1loWXdUNXZ2QVhYOW43Q3FIVTNhNjhQZEhzYmo2RzFBXzJ1alUtRmNJb0xkRWJUVzgxZXhmLUt6d3ZpVTRnUGk4czJXa0t3XzNEaXpqZHFLbzRpSE1NajNxRjM1S3NWdWRrcmJoTC1tcVZSSWF4ZF9R?oc=5",
+     "source": "CASRAI"
+    }
    ]
+  },
+  {
+   "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
+   "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "sourceTitle": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-21",
+   "source": "ET Education",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXFSVHVHR1NsVVl2VDJscDZtUFVuS3ZaNnpKTjI3ZGlpYlVvNS1zS3NaZFktdUtkYkhZTlNlZWJ1d3p5ZEYxdkk3ZE1Vc3NnaVV0OGQxVnVMclVPSnhMdXZUZlU4a2NDRk1kWmQzVzBNd2hlejJOdGJvYlg1bVBhZ01pczR2MjJrb2ZueGF5bkZFVVVDaXhGT01XQXpCOWpQY0JYVjhtdEctQm83QlRzZi1HNldaZGkwZzdwSENnT3UzQi04WERXQ29NT3FIX01GbFkyRWRONVpfRDExZDZmbHpLV0VLVEpTYjByZWt0YXg4TEx0M0hleFR30gH_AUFVX3lxTE1CVHo3RVVkNnhkdUFCVW1zNTFPaG9mQi1yT1p3ckJlcWJBTG5UcHNtRTRQSlIwX0VKYnVja2VNYW1WYTFzZl9MSjNIa055cFVEMlJ4RTl4dV9YWFBIUGNGNy00Yi1jeDVUZGtraGVkbkRvblBtZ1gtQ0pDN0k3Mkx5TzdyUTAzM0M1MlpiVlJSd0R5bDBZQnl4Z0hKSHdqb2o4aDRJQWZqSHl6MEphMFNjakNBNTM0cDc4eFhUbXVTTEVnbF93T0wySTNXUVo0UElLVFQ3dzc1OGd0ckxDYW5HMmhaN2F4ZldwYWJOYW9HUm1LNWpiZDduV2FGcGxJcw?oc=5",
+   "sourceUrl": "https://education.economictimes.indiatimes.com",
+   "addedAt": 1798039097485,
+   "curated": false
+  },
+  {
+   "id": "ai-college-degree-value-kiyosaki-revives-debate-with-610819",
+   "title": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
+   "sourceTitle": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-21",
+   "source": "CoinGabbar",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzlmR0lrRWV3T1pLbjE4aGRMZGd6VTB1RHJ0bkxqdFVxUVdOWUdMcGFIVUZaZUlsRS1zY042amtVVzBrZ2ZSZ1FtbDRZclU2dlFwZEFmbVNSRHVlYXpGMTBzSGhZdnRaNUROQmFBZi1Fdm9yQ2pXam1MbTZ5S3d1SjV2RzVMcDE1T0U4?oc=5",
+   "sourceUrl": "https://www.coingabbar.com",
+   "addedAt": 1798039097485,
+   "curated": false
   },
   {
    "id": "suny-oneonta-hartwick-college-leaders-navigate-ai-38dd39",
@@ -527,6 +714,13 @@
    "tags": [
     "workforce",
     "ai-literacy"
+   ],
+   "alsoSeen": [
+    {
+     "title": "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026 - PR Newswire APAC",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PRjdVcWlnTHZ0Zm1ZSkpabGpMR3ZYWXBOeHFfdkh6Z05GM3JKbnV6Y1NuT2NVSS04MFp3dmgwSzVoQ2xId3FFM3VvY2xlMW1IU1RTVmJWV09yTjV6ZTBCZ0s0MEw?oc=5",
+     "source": "PR Newswire Asia"
+    }
    ]
   },
   {
@@ -593,6 +787,28 @@
    "source": "Quartz",
    "url": "https://qz.com/economists-ai-slower-entry-level-hiring-studies-122126",
    "addedAt": 1797972299369,
+   "curated": true
+  },
+  {
+   "id": "ibadan-breach-claim",
+   "title": "University of Ibadan investigates claims that hackers took student data",
+   "sourceTitle": "Alleged Data Breach: UI Investigates, Urges Students To...",
+   "summary": "**Nigeria's University of Ibadan** says its ICT team is investigating social media claims that hackers accessed its **admissions portal** and are holding student data for ransom, but it has **no confirmation** that any data was taken. It urged students to **change their passwords**, ignore payment demands and watch for **phishing** messages.",
+   "whyItMatters": "Claims of a breach can be used for **phishing and extortion** even before anything is confirmed. Students and staff should treat unexpected requests for **logins or payments** with suspicion and rely only on official university channels.",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "tags": [
+    "data-security",
+    "student-privacy"
+   ],
+   "date": "2026-12-20",
+   "source": "PM Parrot",
+   "url": "https://pmparrotng.com/2026/12/20/alleged-data-breach-ui-investigates/",
+   "sourceUrl": "https://pmparrotng.com",
+   "addedAt": 1798008927604,
    "curated": true
   },
   {
@@ -683,6 +899,13 @@
    "tags": [
     "ai-literacy",
     "institutional-policy"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Google gives 1 mn students a free year of AI Plus, but are universities ready for what they do with it?",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRTVrUHhITzZEQ0xIRWNCcTExQkdVWjFrQ2NaS2liVk1UZzk2dHRfb1d0ejNGZlNWcWZQbGh2ajR2X1MycnV0TW0tSEM4YVM0Qm1Ca3l5RXVvcjB6djBPRzhaRmZtTjFmSEZyUjltbmcxeDE2aFVIRHluMERCeWRwVWlramR1RGhMNmNMRVEwOFE0bVAzSHAyeFJGNm44OFRGMmpsWExaUzZLcmJBMnNkQVF1ei1ZWi1tMUd2TmtOQXZsZFJGQjdIRnpWRE5NOVZCMlQ0b282Z2MwZEhUQ3c?oc=5",
+     "source": "EnterpriseAM"
+    }
    ]
   },
   {
@@ -726,6 +949,13 @@
    "tags": [
     "careers",
     "workforce"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSEQtdGRqejJQQ0l5ZGJ6T09yblFWRDNZY1VqUDJuUmFfTW5DOFBUYkFGUFIteUp3UTFrWVhvNkZWcDFqc0NhTURSVy1YQTFWVHJOMUtYX25lU1g5U2gxeTVUanY1dF8zYTM1aDNzV25RMXhZLTV3b3VyUVFLRW81Rl9fdUMtRGg2NU03cFBwVnRrY3d4c0s4TXQtZzRjTUV1RVpjSDRMMlVXNXA5U09RT0NTRl9hSTJXUEZvOXllZTN2NS1fS25OY2xTTTdTaE9aOGlsY2lfRmdmNFFjbGNybEI0WGpxZkVBcHhhSFF30gHzAUFVX3lxTE1sSk1zNUVyY0JUeTdmRG1IZEFQbG5MdVpDQlAxRGJCODRFNXc3WXp4YUZRTmN1RGtyQ2ZCUWhfd25uZDVwbjZyODlaMTlLeE1tY2c4LXJ5SUJqSDRzdG11RzlHenJlLXNBZ2NqV0hLdGVtUDBmVHAwZ3Q4Q2IxLUtPbkFQakxxaGs2eEdKREM2S1NCLXlCRkhmUi1ZenJja19FTDhsNE4zcUt0aUxkQjdRX1ItMlhSSFc4TlhJWktob2Y2QzhFRXJWTnNXUEQ4XzAtcnZ0Zk9sSGRDdGRYN0xrUUtDUWQzaTZsaloxQWJOYlJPOA?oc=5",
+     "source": "Livemint"
+    }
    ]
   },
   {
@@ -941,6 +1171,13 @@
     "academic-integrity",
     "oral-assessment",
     "assessment-redesign"
+   ],
+   "alsoSeen": [
+    {
+     "title": "Developer Says an AI Agent Wrote His College Essays and Fed Him Answers in 22 Oral Exams",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NUVJKRHFGeEU4VExGVTNXWC1xVnktSUhCOXcwYm5faFRLTldYQ2FwVmFfRmdWZEVyMlBSVUNBWDhhWF94TUpiYmdNdndFUmlRRnRxNTk3aG9WdzV6bzhBeW5KQnprN05YVkVRUkxQbnZkdGMxQ09zUThn?oc=5",
+     "source": "www.techtimes.co.uk"
+    }
    ]
   },
   {
@@ -1004,6 +1241,13 @@
    "tags": [
     "student-perspectives",
     "research"
+   ],
+   "alsoSeen": [
+    {
+     "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ0JHenNLWDMtODVHMVlNZHRzZkxrYjAyRWo3dnZTLURUM21md3hkaG9uLWJDTWdQZ1ljSncxSHJWSkZEYXd6cWxjOVB0eThlZXlxa2ticVJhR1F0M0kxZ19ITlA2UTh3N3l1OEhVZHZSWm5lZHdCOFhoU3prUTJyUVF6UkZ3UTVLTG9lTVV6X0JBZU0wdTByei1UWFUxMHgySXd4bXRmRUhQblFvYlV2aTJwOXZCU1dDX0JfOWE4blRCRk1lUHEwNUpDSnJPU3lrYi1yby1DNmdQbUJXR2ZOY1RVdXNzcm5QUlFFcWJCM3k4bFItNDJaWU5xYVB5QlhuOVZQSnAxQTZ2UQ?oc=5",
+     "source": "cherokeephoenix.org"
+    }
    ]
   },
   {
@@ -1116,6 +1360,13 @@
    "tags": [
     "institutional-policy",
     "student-privacy"
+   ],
+   "alsoSeen": [
+    {
+     "title": "UVA to offer free ChatGPT access to students, faculty and staff",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5",
+     "source": "WVIR"
+    }
    ]
   },
   {

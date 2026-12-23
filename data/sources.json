@@ -79,6 +79,10 @@
   "favicon": "english.ahram.org.eg.png",
   "checkedAt": "2026-12-22"
  },
+ "english.newstrack.com": {
+  "name": "Newstrack English",
+  "favicon": "english.newstrack.com.png"
+ },
  "finance.biggo.com": {
   "name": "BigGo Finance",
   "favicon": "finance.biggo.com.png"
@@ -248,6 +252,10 @@
  "universitybusiness.com": {
   "name": "University Business",
   "favicon": "universitybusiness.com.png"
+ },
+ "universityworldnews.com": {
+  "name": "University World News",
+  "favicon": "universityworldnews.com.png"
  },
  "unr.edu": {
   "name": "University of Nevada, Reno",
