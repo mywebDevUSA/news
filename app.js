@@ -63,10 +63,10 @@
     }
   }, true);
 
-  // ---------- card images (Careers and Policy) ----------
+  // ---------- card images (Careers, Policy and Research) ----------
   // Article images are saved by scripts/thumbnails.py (data/thumbs.json, assets/thumbs/).
   // Stories without one get an AI illustration for their topic (data/illustrations.json).
-  const IMAGE_TOPICS = new Set(["careers", "policy"]);
+  const IMAGE_TOPICS = new Set(["careers", "policy", "research"]);
   let thumbs = {}, illustrations = {};
   const pickedIllustration = new Map();
   const hashStr = s => [...String(s)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);

@@ -319,5 +319,167 @@
    "file": "policyk.webp",
    "base": "policyk"
   }
+ ],
+ "research": [
+  {
+   "file": "research1-face-flip.webp",
+   "base": "research1"
+  },
+  {
+   "file": "research1-face.webp",
+   "base": "research1"
+  },
+  {
+   "file": "research1-flip.webp",
+   "base": "research1"
+  },
+  {
+   "file": "research1.webp",
+   "base": "research1"
+  },
+  {
+   "file": "research10-face-flip.webp",
+   "base": "research10"
+  },
+  {
+   "file": "research10-face.webp",
+   "base": "research10"
+  },
+  {
+   "file": "research10-flip.webp",
+   "base": "research10"
+  },
+  {
+   "file": "research10.webp",
+   "base": "research10"
+  },
+  {
+   "file": "research2-face-flip.webp",
+   "base": "research2"
+  },
+  {
+   "file": "research2-face.webp",
+   "base": "research2"
+  },
+  {
+   "file": "research2-flip.webp",
+   "base": "research2"
+  },
+  {
+   "file": "research2.webp",
+   "base": "research2"
+  },
+  {
+   "file": "research3-face-flip.webp",
+   "base": "research3"
+  },
+  {
+   "file": "research3-face.webp",
+   "base": "research3"
+  },
+  {
+   "file": "research3-flip.webp",
+   "base": "research3"
+  },
+  {
+   "file": "research3.webp",
+   "base": "research3"
+  },
+  {
+   "file": "research4-face-flip.webp",
+   "base": "research4"
+  },
+  {
+   "file": "research4-face.webp",
+   "base": "research4"
+  },
+  {
+   "file": "research4-flip.webp",
+   "base": "research4"
+  },
+  {
+   "file": "research4.webp",
+   "base": "research4"
+  },
+  {
+   "file": "research5-face-flip.webp",
+   "base": "research5"
+  },
+  {
+   "file": "research5-face.webp",
+   "base": "research5"
+  },
+  {
+   "file": "research5-flip.webp",
+   "base": "research5"
+  },
+  {
+   "file": "research5.webp",
+   "base": "research5"
+  },
+  {
+   "file": "research6-face-flip.webp",
+   "base": "research6"
+  },
+  {
+   "file": "research6-face.webp",
+   "base": "research6"
+  },
+  {
+   "file": "research6-flip.webp",
+   "base": "research6"
+  },
+  {
+   "file": "research6.webp",
+   "base": "research6"
+  },
+  {
+   "file": "research7-face-flip.webp",
+   "base": "research7"
+  },
+  {
+   "file": "research7-face.webp",
+   "base": "research7"
+  },
+  {
+   "file": "research7-flip.webp",
+   "base": "research7"
+  },
+  {
+   "file": "research7.webp",
+   "base": "research7"
+  },
+  {
+   "file": "research8-face-flip.webp",
+   "base": "research8"
+  },
+  {
+   "file": "research8-face.webp",
+   "base": "research8"
+  },
+  {
+   "file": "research8-flip.webp",
+   "base": "research8"
+  },
+  {
+   "file": "research8.webp",
+   "base": "research8"
+  },
+  {
+   "file": "research9-face-flip.webp",
+   "base": "research9"
+  },
+  {
+   "file": "research9-face.webp",
+   "base": "research9"
+  },
+  {
+   "file": "research9-flip.webp",
+   "base": "research9"
+  },
+  {
+   "file": "research9.webp",
+   "base": "research9"
+  }
  ]
 }

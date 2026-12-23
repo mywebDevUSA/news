@@ -13,8 +13,8 @@ It's a static site: plain HTML, CSS and JavaScript with no build step and no ser
 | `index.html`, `styles.css`, `app.js` | The app itself |
 | `assets/favicons/`, `data/sources.json` | Saved favicons for news sources, and the list that matches each source's domain to its name and favicon file |
 | `scripts/favicons.py` | Collects favicons for new sources (see "Source favicons" below) |
-| `scripts/thumbnails.py`, `data/thumbs.json`, `assets/thumbs/` | Article images for Careers and Policy cards (see "Careers and Policy card images" below) |
-| `assets/illustrations/`, `data/illustrations.json` | AI illustrations used on Careers and Policy cards without an article image |
+| `scripts/thumbnails.py`, `data/thumbs.json`, `assets/thumbs/` | Article images for Careers, Policy and Research cards (see "Careers, Policy and Research card images" below) |
+| `assets/illustrations/`, `data/illustrations.json` | AI illustrations used on Careers, Policy and Research cards without an article image |
 | `assets/icons/` | The seven icons (five topic icons plus Saved and Search). The page draws them from an inline copy (a "sprite") near the top of `index.html`; if you replace an icon file, update the sprite too |
 | `seasonal.js` | Date logic for the seasonal notes and the world-events line |
 | `data/seasonal-hooks.json` | The "This week on campus" notes and when each one shows |
@@ -143,12 +143,12 @@ Each card shows the source's favicon in the line under the headline and in "Read
 - **To use your own icon for a source,** drop a file named for the domain into `assets/favicons/` (for example `assets/favicons/insidehighered.com.png`; PNG, SVG, ICO, JPG, GIF or WebP) and push it. GitHub then updates `data/sources.json` by itself. The script never replaces a file that is already there.
 - **Matching stories to sources:** by the publisher's address (`sourceUrl`, saved by the headline pull for Google News stories), otherwise by the story's link, otherwise by the source name.
 
-## Careers and Policy card images
+## Careers, Policy and Research card images
 
-Careers and Policy cards show an image across the top.
+Careers, Policy and Research cards show an image across the top.
 
-- **Article images first.** `python scripts/thumbnails.py` runs on GitHub right after the favicon script. For each Careers or Policy story with a direct article link, it reads the article's `og:image`, keeps it only if it looks like a real photo (big enough, landscape, not a logo or a site-wide default), and saves a 750 × 393 WebP in `assets/thumbs/` with an "Image: <publisher>" credit. Stories linked through Google News have no article address to read. A story with no good image is retried on up to 3 days.
-- **Illustrations otherwise.** Cards without an article image get an AI illustration for their topic (`assets/illustrations/careers/` or `assets/illustrations/policy/`), labeled "Illustration". Each story keeps the same one, and the same scene doesn't appear on neighboring cards. To add a topic, put its images in `assets/illustrations/<topic>/`, list them in `data/illustrations.json`, and add the topic to `IMAGE_TOPICS` in `app.js` and `CATEGORIES` in `scripts/thumbnails.py`.
+- **Article images first.** `python scripts/thumbnails.py` runs on GitHub right after the favicon script. For each Careers, Policy or Research story with a direct article link, it reads the article's `og:image`, keeps it only if it looks like a real photo (big enough, landscape, not a logo or a site-wide default), and saves a 750 × 393 WebP in `assets/thumbs/` with an "Image: <publisher>" credit. Stories linked through Google News have no article address to read. A story with no good image is retried on up to 3 days.
+- **Illustrations otherwise.** Cards without an article image get an AI illustration for their topic (`assets/illustrations/careers/`, `policy/` or `research/`), labeled "Illustration". Each story keeps the same one, and the same scene doesn't appear on neighboring cards. To add a topic, put its images in `assets/illustrations/<topic>/`, list them in `data/illustrations.json`, and add the topic to `IMAGE_TOPICS` in `app.js` and `CATEGORIES` in `scripts/thumbnails.py`.
 - **To replace or block an image:** drop your own `assets/thumbs/<story-id>.webp` (the script never replaces it), or set `"reject": true` on the story's entry in `data/thumbs.json` and delete its file, and the card falls back to an illustration.
 - Images are fetched on GitHub, never by readers' browsers.
 
