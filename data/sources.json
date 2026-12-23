@@ -182,6 +182,10 @@
   "name": "The Stanford Daily",
   "favicon": "stanforddaily.com.png"
  },
+ "tech.cornell.edu": {
+  "name": "Cornell Tech",
+  "favicon": "tech.cornell.edu.png"
+ },
  "technical.ly": {
   "name": "Technical.ly",
   "favicon": "technical.ly.png"

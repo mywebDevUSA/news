@@ -9,16 +9,29 @@
   "src": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ai-regulation-1200x630.jpg",
   "credit": "Quartz"
  },
- "ai-is-shrinking-entry-level-jobs-4-ways-515ea8": {
+ "ai-guidance-matrix": {
   "file": null,
   "tries": 1,
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
+  "reason": "looks like a logo or default image",
+  "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2025-07/GettyImages-1693348762.jpg?itok=BawWElxd"
+ },
+ "ai-is-changing-life-on-college-campuses-adding-79d1ae": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "page not reachable"
+ },
+ "ai-is-shrinking-entry-level-jobs-4-ways-515ea8": {
+  "file": null,
+  "tries": 2,
+  "checkedAt": "2026-12-23",
   "reason": "page not reachable"
  },
  "carnegie-mellon-university-dealing-with-suspected-ai-powered-d4fcbe": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-22",
+  "tries": 2,
+  "checkedAt": "2026-12-23",
   "reason": "looks like a graphic, not a photo",
   "src": "https://cmg-cmg-tv-10080-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F3BLYE4BMFJCSNJELZ6XSMICKFQ.jpeg?auth=eede0e4f683373575b003a5019a2aa01ce06fb17f7ded0372ac09b4498d19a39&width=1200&height=630&smart=true"
  },
@@ -27,17 +40,20 @@
   "src": "https://img.sbs.co.kr/newimg/news/20260413/202174174_1280.jpg",
   "credit": "SBS News"
  },
+ "colleges-outpaced": {
+  "file": "colleges-outpaced.webp",
+  "src": "https://www.ecampusnews.com/files/2026/03/college-AI.png",
+  "credit": "eCampus News"
+ },
  "controversial-decision-by-a-sydney-university-to-allow-df0940": {
   "file": "controversial-decision-by-a-sydney-university-to-allow-df0940.webp",
   "src": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5b7efb48f1c69983ed9beacaf28839ede1d55753",
   "credit": "The Sydney Morning Herald"
  },
  "duke-fuqua-cyberattack": {
-  "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-22",
-  "reason": "too large",
-  "src": "https://images.wral.com/7827067f-3c2b-4057-94a7-31abd004c04a?w=1200&h=630&height=630"
+  "file": "duke-fuqua-cyberattack.webp",
+  "src": "https://images.wral.com/7827067f-3c2b-4057-94a7-31abd004c04a?w=1200&h=630&height=630",
+  "credit": "WRAL"
  },
  "faculty-senate-endorses-university-wide-ai-principles-64dca5": {
   "file": "faculty-senate-endorses-university-wide-ai-principles-64dca5.webp",
@@ -51,8 +67,8 @@
  },
  "indiana-grants": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-22",
+  "tries": 2,
+  "checkedAt": "2026-12-23",
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2024-07/asu-resize.jpg?itok=y5WUGo2o"
  },
@@ -67,11 +83,9 @@
   "credit": "Gizmodo"
  },
  "radboud-university-sets-ai-rules-for-student-assessment-730b12": {
-  "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-22",
-  "reason": "too large",
-  "src": "http://static1.squarespace.com/static/65a69e0c110a6977ead9741c/t/6b1bb4ac3a07493291b2f1be/1796977836069/Radboud+asks+course+teams+to+spell+out+what+students+must+do+without+AI.png?format=1500w"
+  "file": "radboud-university-sets-ai-rules-for-student-assessment-730b12.webp",
+  "src": "http://static1.squarespace.com/static/65a69e0c110a6977ead9741c/t/6b1bb4ac3a07493291b2f1be/1796977836069/Radboud+asks+course+teams+to+spell+out+what+students+must+do+without+AI.png?format=1500w",
+  "credit": "EdTech Innovation Hub"
  },
  "reid-hoffman-says-it-s-fashionable-for-college-a2f21d": {
   "file": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d.webp",
@@ -80,8 +94,8 @@
  },
  "suny-expectations": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-22",
+  "tries": 2,
+  "checkedAt": "2026-12-23",
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-12/GettyImages-2299628090.jpg?itok=93MqrlTI"
  },
@@ -104,6 +118,11 @@
   "file": "uk-computing-grads-ai-jobs.webp",
   "src": "https://s.yimg.com/lo/mysterio/api/a3fe31dd5ea79af7c1b6364664b21c3b9fd8ed7936b33fb44f453329679808ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F4a6d119fd313acb6e2ef30e816c43b61.jpg",
   "credit": "The Telegraph (via Yahoo Finance)"
+ },
+ "unr-ai-grading-motivation": {
+  "file": "unr-ai-grading-motivation.webp",
+  "src": "https://www.unr.edu//main/images/news/2026/December/students-in-classroom.jpg",
+  "credit": "University of Nevada, Reno"
  },
  "yonsei-exam-device-ban": {
   "file": "yonsei-exam-device-ban.webp",

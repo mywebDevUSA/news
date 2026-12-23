@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-22T23:57:15.943Z",
+ "updatedAt": "2026-12-23T01:42:03.876Z",
  "items": [
+  {
+   "id": "notre-dame-to-redesign-courses-across-its-colleges-eb695e",
+   "title": "Notre Dame to redesign courses across its colleges with $12 million AI grant",
+   "sourceTitle": "Notre Dame to redesign courses across its colleges with $12 million AI grant",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "EdTech Innovation Hub",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGUyUWFMbE1UWWktRE5YUzVKZm9Xa3ZSR1R1NzBvTU0yX0NfVHM3SHF5RU1iLWlsang1WmJjZE5OZEdWaVZPU2pydGhrM3hsYWpGVXV0cVoybjFXZXg1X281NXZSb0c3N2NYdUZjMGlPbmJKRk9MYUpQRXNGWHllOHZxTTZ4a3VYbG1aV1VFOVVpVEVGWHl5R2VTVVZ5RHo0WlRnMTlRZjBBelF1cUFmNE9EZHhYU0k?oc=5",
+   "sourceUrl": "https://www.edtechinnovationhub.com",
+   "addedAt": 1797990123876,
+   "curated": false
+  },
   {
    "id": "uva-to-offer-free-chatgpt-access-to-students-23b322",
    "title": "UVA to offer free ChatGPT access to students, faculty and staff",
@@ -270,6 +288,42 @@
     "academic-integrity",
     "exam-design"
    ]
+  },
+  {
+   "id": "new-faculty-ayush-sekhari-wants-ai-to-learn-46d636",
+   "title": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
+   "sourceTitle": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-21",
+   "source": "Cornell Tech",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VZERIR2Jrb3YwREx0clVzNExVVDFBYWNLenM3VTI5OWZpMEt5ODh1SmhjZXZPdGFpbGoybzFGQWpja0tsc3hBYzdLb01leVVRcVlRNUIyYlpBVHB5bW0yRHEtc3J2d0U?oc=5",
+   "sourceUrl": "https://tech.cornell.edu",
+   "addedAt": 1797990123876,
+   "curated": false
+  },
+  {
+   "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
+   "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "sourceTitle": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-21",
+   "source": "ET Education",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXFSVHVHR1NsVVl2VDJscDZtUFVuS3ZaNnpKTjI3ZGlpYlVvNS1zS3NaZFktdUtkYkhZTlNlZWJ1d3p5ZEYxdkk3ZE1Vc3NnaVV0OGQxVnVMclVPSnhMdXZUZlU4a2NDRk1kWmQzVzBNd2hlejJOdGJvYlg1bVBhZ01pczR2MjJrb2ZueGF5bkZFVVVDaXhGT01XQXpCOWpQY0JYVjhtdEctQm83QlRzZi1HNldaZGkwZzdwSENnT3UzQi04WERXQ29NT3FIX01GbFkyRWRONVpfRDExZDZmbHpLV0VLVEpTYjByZWt0YXg4TEx0M0hleFR30gH_AUFVX3lxTE1CVHo3RVVkNnhkdUFCVW1zNTFPaG9mQi1yT1p3ckJlcWJBTG5UcHNtRTRQSlIwX0VKYnVja2VNYW1WYTFzZl9MSjNIa055cFVEMlJ4RTl4dV9YWFBIUGNGNy00Yi1jeDVUZGtraGVkbkRvblBtZ1gtQ0pDN0k3Mkx5TzdyUTAzM0M1MlpiVlJSd0R5bDBZQnl4Z0hKSHdqb2o4aDRJQWZqSHl6MEphMFNjakNBNTM0cDc4eFhUbXVTTEVnbF93T0wySTNXUVo0UElLVFQ3dzc1OGd0ckxDYW5HMmhaN2F4ZldwYWJOYW9HUm1LNWpiZDduV2FGcGxJcw?oc=5",
+   "sourceUrl": "https://education.economictimes.indiatimes.com",
+   "addedAt": 1797990123876,
+   "curated": false
   },
   {
    "id": "elon-musk-s-grok-university-launches-4-free-008397",
