@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-23T20:42:13.288Z",
+ "updatedAt": "2026-12-23T20:45:50.276Z",
  "items": [
   {
    "id": "making-ai-assisted-development-work-in-higher-education-00a6a1",
    "title": "Making AI-Assisted Development Work in Higher Education",
    "sourceTitle": "Making AI-Assisted Development Work in Higher Education",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "Campus IT teams are starting to use **AI coding assistants** to build and maintain the systems students and faculty rely on every day. How they handle **code review, security and data access** affects the reliability of course and student services, so it is worth knowing what guardrails your institution sets.",
+   "category": "tools",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -17,15 +17,19 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHQ1eF9FbmhxTERUYnZmNTE0bnZlNzVkUThGSXBuWC1Ldy1Ta2J4SWl5TEN3MmhvektqREJ1ME8wejhsb3N1cmtZZFVtaTI0Sk5seTNVNEtMeW5rX0trX1NydTM4dFFiTEpqWkJlV00xMTJMdmltYThLQmRHMFNaZkNSeFpCRF9TR1lDd3NWNk9zbU0?oc=5",
    "sourceUrl": "https://www.govtech.com",
    "addedAt": 1798058533288,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "institutional-policy",
+    "data-security"
+   ]
   },
   {
    "id": "ai-powered-services-support-university-student-assemblies-0a1b78",
    "title": "AI-Powered Services Support University Student Assemblies",
    "sourceTitle": "AI-Powered Services Support University Student Assemblies",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "**Student government** is one more place where AI is entering campus life, from drafting documents to answering students' questions. Faculty advisers and student leaders should think about **transparency** and how student data is handled when these services are used for campus decisions.",
+   "category": "tools",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -35,15 +39,19 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUhMVmtQTEVfYko3dUxscy01Y01LWU5pd1NQTmdUVTc0MVlqdWczdmd4bERPLTljMnY1b0NFd1BxeVloY1lKV19xQ1J6VE40bVlYUW5XQkNFUFF3UmdjRnplYzkxWjVPOVV5bFBZaHFhd1FVOUxYcEs1WmhFY0JVZ3ZOSnZLbEYy?oc=5",
    "sourceUrl": "https://www.chosun.com",
    "addedAt": 1798039097485,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "student-perspectives",
+    "institutional-policy"
+   ]
   },
   {
    "id": "the-state-of-ai-in-higher-education-us-24a37b",
    "title": "The state of AI in higher education – US professor concerns",
    "sourceTitle": "The state of AI in higher education – US professor concerns",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "An overview of **U.S. professors' concerns** about AI helps faculty elsewhere compare their own experience with colleagues'. Worries about **student learning, cheating and workload** shape how departments write AI rules, so it is useful context for anyone revising a **syllabus policy** for the new term.",
+   "category": "research",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -53,31 +61,11 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9waTRudkZ4aE1CYzQxRTlHVTdmWHhFbV9YVmxsdzZmdmlGbEVMakZla1BYVmdyLXN3TlhJQ0x6YkdrM3Q5Um9fZUVzazduWF80R2cydEVVRXJUVjI0RVZjRE0zQzdJNWNVbnNjMTdzQ2paNWl6d1hv?oc=5",
    "sourceUrl": "https://www.universityworldnews.com",
    "addedAt": 1798039097485,
-   "curated": false
-  },
-  {
-   "id": "university-of-seoul-researchers-develop-ai-technology-to-7a9a03",
-   "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "sourceTitle": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYi14WlNhOUppTUdTd0dfNC1GZmdyY0g0ZDlCQzhpaGg4cmVvcVY0RzhpcWFOdTF2T3VkLTJRZTlkNWlsTzlHaHc2NXhqOC1NMmx0c2t1cFNPdUpQQjZVYUhuaUFWV29JcFpDNFRRZTRIVnd5eE5QX2k0eHRsRHkwS1RiRFp6TkhHVlBKNGQ5ZGRsRkRvRm8wbUk5b25mZEVPVXhBcGl4WlBqRFVVQUU1dmVmS2RyVDRILWw5ckUwM0d6bHpWUERPQ0JSQndEVDhxV2tlWmphOVl3VGNrby00STBwVUdscmxxbDZ4Z0R0QzN0eTVseEQwRDV5ZTNEalJN0gHoAUFVX3lxTFBnSkxvaVdIOEN1ZmpEVTBhRmdzcFlFRGFfNlV2RFZRMUNUX0UxMmk3c18xdDhlZWpVRXVORTRCT2E3Ym9aMndmWnFWaE5NaTBKaTdDaGVBVldqUFRtam1ESTZOMDlEdTNrZkRzaGhTWmczWHZ1bEd3dktzVFF0aHBqcVNkLXVWU3c3YlM0ZF9ueEY5VWxjYnZHNHdFUC1OYUI0NkJiazdrODNOR0lXV2FZVk95VHBhcTlrNUlWVlJWR3pyOFlnTFRfWmJ4Ym5Tb0Q5WFpkUTVNUkc2LUtuUXdITjJZcFF1RjQ?oc=5",
-   "sourceUrl": "https://www.koreatimes.co.kr",
-   "addedAt": 1798039097485,
    "curated": false,
-   "alsoSeen": [
-    {
-     "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSE8tQjBUdk9nRDVfOXpyX0c0ZnNJdHl1aEk3dXUybFVYa0pBSHY1TXdkb2V4MU9xTFRwNE53eFUtclJsdWhMLUlBNXVQMWJreW5sQzdrMmF2V1VVSXk1WEVZcHFPaVA1UEJyOXJUUU9UZTRTRlVkQnJWZnhEbTkxSFphVWxkTUt0RlB0V0FnRDgzNS1fTUZIanA0MjU3WFNUakY3bng0eTdacUh1bWtqMUJWY0VrOXh0cHFUbkZxbTRHZEJRWE1sYlExdm1HSk9ScWtyVF9JUEw0UkF4dWRfMzZRONIB6AFBVV95cUxQZ0pMb2lXSDhDdWZqRFUwYUZnc3BZRURhXzZVdkRWUTFDVF9FMTJpN3NfMXQ4ZWVqVUV1TkU0Qk9hN2JvWjJ3ZlpxVmhOTWkwSmk3Q2hlQVZXalBUbWptREk2TjA5RHUza2ZEc2hoU1pnM1h2dWxHd3ZLc1RRdGhwanFTZC11VlN3N2JTNGRfbnhGOVVsY2J2RzR3RVAtTmFCNDZCYms3azgzTkdJV1dhWVZPeVRwYXE5azVJVlZSVkd6cjhZZ0xUX1pieGJuU29EOVhaZFE1TVJHNi1LblF3SE4yWXBRdUY0?oc=5",
-     "source": "The Korea Times"
-    }
+   "tags": [
+    "faculty-careers",
+    "academic-integrity",
+    "institutional-policy"
    ]
   },
   {
@@ -85,7 +73,7 @@
    "title": "Are University Degrees Losing Value in India? How AI & Skill-Based Hiring Are Changing Careers",
    "sourceTitle": "Are University Degrees Losing Value in India? How AI & Skill-Based Hiring Are Changing Careers",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "Indian employers are putting more weight on **demonstrated skills** alongside degrees as AI changes entry-level work. For students and **career advisers**, that means projects, internships and **AI literacy** can matter as much as grades when applying for first jobs.",
    "category": "careers",
    "freeEdu": false,
    "forInstructors": false,
@@ -96,7 +84,11 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2EzeTduLWcxNk5FSDdNTXE2aFkycmxDVUZQeFBCUmtkTno4YTNrbVpxWTZ4QVJDWTBLLTZTZ1p3TlFFZG1fYTJvMWVnSDVOcFJDUm9naXdWcGtqbWkxTnJpX1dFYnczWkxzbVh5aUc4aS1EWTkyQnRSU1R5eGpiS1ZTMVpwTi0ydEZUZy1fZWtpclVVajFNRmd2eDd4S1lNWVE2M0t4MzFydFJhYUd6U1pLNjNJdm9CVGZfWGpiSdIBxAFBVV95cUxOZFZ4VVB6c3NiRGtXdjB3R2xxR3NjR1NoSTA3ODFfcHA3TGZNSU1Hd3l2VERZOXNNSlNuWHdkenNlSF9JRzNPbm83TjA5MDQ2TmotOTA2NGZjck9pRTdmMmpUOWNVNDJVVjNBRk8zUWlYTDRVdkVINGlYUHNGSUluNEk0MXdiWWx0dmxwRG8xZUV4bzBIUC13NDNaUGJUdkdXalpFRFVTWnlkblNWalhmckxxdWE5cTZzd2xqZndkNE1STFJP?oc=5",
    "sourceUrl": "https://english.newstrack.com",
    "addedAt": 1798039097485,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "careers",
+    "workforce"
+   ]
   },
   {
    "id": "ireland-funding-ai-priorities",
@@ -171,60 +163,6 @@
      "source": "EdTech Innovation Hub"
     }
    ]
-  },
-  {
-   "id": "gujarat-makes-ai-compulsory-for-college-students-should-cdfcc5",
-   "title": "Gujarat makes AI compulsory for college students. Should the rest of India follow?",
-   "sourceTitle": "Gujarat makes AI compulsory for college students. Should the rest of India follow?",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-22",
-   "source": "Open Magazine",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVJzTzJFWldRc0VULVI3OXV5Nm5GblZWUEM4Z05WTDI3dTlTY2JnQXo2SS1PcmlkMTlCazRxN2RkR1NjMFZibTJpNmhVTmZyb1lQWDFCQTlXNlZwZ3RDX1l1ZHRzXzJaRlJubjBYaER5YWxPOTdtdnMxMjd1WGhqbWllTWsza3Yzb1ZnWTBnajhwUnBhUUdWU1c0dko4aXBudy1ZZnJCamhOY0pMcmZweHozOGU?oc=5",
-   "sourceUrl": "https://openthemagazine.com",
-   "addedAt": 1798039097485,
-   "curated": false
-  },
-  {
-   "id": "gujarat-ai-mission-to-train-five-lakh-college-1a76bb",
-   "title": "Gujarat AI mission to train five lakh college students",
-   "sourceTitle": "Gujarat AI mission to train five lakh college students",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-22",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjdCV2llcWhNV3hsQm9PWUJSQ2IxMGVZY3Ytb2hmeS1IbjFWa1FrZjZtY2Zrb0ZpY3JqanZDRTFiSTNwdEx3dnBfNDZtTkxlaDdNMEozUzNDWW5DOEc2S0VxTFZCOXMzaEdlRmZFeUxfZHdyZUpubFNZUHFXWlZlMGxhNzVEUTRTUWRmZnpONl9Bb0ZITzdPVGtHNDVaaEpPeFUzV2p4VVRSVXBJZlhBNlBBbS1sQlYweURrSDJpZVZkdXkza0RDXy1Jc9IB0AFBVV95cUxNWTdlVGZ1TERSbWJKV2l4dlFpcnNPQWczbnlpUHBqY1Zpa1h6bnVKVkFGOFF6MjVmcFpGMXFDUFlVOWczZ3ZELTF4Ym05bURlR2t3ZktRZWZCVjhxdllvRVNTTTIycEJodUYzX25MUEVwbFZEQy1vWnRzUm1HYkhMZVRlN2FSdFNQcFhlaDFnUHc5UjZ1LVNkVnJjYjY1SEtuX3pOb1hYR0lvVUVtQlJ1SU5ldzJGWVM4WHZxcGpZekVqMWVlQWRmeGtPSHVmZkkz?oc=5",
-   "sourceUrl": "https://timesofindia.indiatimes.com",
-   "addedAt": 1798039097485,
-   "curated": false
-  },
-  {
-   "id": "university-of-phoenix-chair-leads-study-on-ai-df4a9d",
-   "title": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
-   "sourceTitle": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-22",
-   "source": "Mirage News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlF5U0hpTlFDWThRZ3dGY3FodFMyemZTdmRRVi13UU5rMVVuSnhvNVdIbkxsSnRWZEUyUVN6b2k0aDFrcnpOREdYMlZPaXVuQ2ZyWUxBUThrbEV2U252Zm5Sb3pOU24zb3R5MDJqMmRGVDkwbXNZSFdreElmUFNSb0pjajNDRlFw?oc=5",
-   "sourceUrl": "https://www.miragenews.com",
-   "addedAt": 1798039097485,
-   "curated": false
   },
   {
    "id": "lahore-aimpact-summit",
@@ -395,6 +333,16 @@
      "title": "Gujarat Makes AI Foundation Course Mandatory For All First-Year College Students",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzE2cU1OQk05MGNtQnViTUZWNkJfZENaTU9lalpKWDN2V0xadmJocjhGQTFoZTNVLXFfazNFcVNTR0ZONUU5dWhldmI0RlhDZlRUUzZYVF9ldUhrMnlsWlF1WXcyZElIZXRPaGdWQ1psNk9YU3E0X3h2R1paQmQ0NzhyUUlJSGZ0WTBiZnFwdHdOVWhlV2s0a1JoMXN0VFFUYnRaN2V0SHh5b0VUOVNyNVBkU0xQWUZoclpsamZpN1g?oc=5",
      "source": "BW Education"
+    },
+    {
+     "title": "Gujarat makes AI compulsory for college students. Should the rest of India follow?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVJzTzJFWldRc0VULVI3OXV5Nm5GblZWUEM4Z05WTDI3dTlTY2JnQXo2SS1PcmlkMTlCazRxN2RkR1NjMFZibTJpNmhVTmZyb1lQWDFCQTlXNlZwZ3RDX1l1ZHRzXzJaRlJubjBYaER5YWxPOTdtdnMxMjd1WGhqbWllTWsza3Yzb1ZnWTBnajhwUnBhUUdWU1c0dko4aXBudy1ZZnJCamhOY0pMcmZweHozOGU?oc=5",
+     "source": "Open Magazine"
+    },
+    {
+     "title": "Gujarat AI mission to train five lakh college students",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjdCV2llcWhNV3hsQm9PWUJSQ2IxMGVZY3Ytb2hmeS1IbjFWa1FrZjZtY2Zrb0ZpY3JqanZDRTFiSTNwdEx3dnBfNDZtTkxlaDdNMEozUzNDWW5DOEc2S0VxTFZCOXMzaEdlRmZFeUxfZHdyZUpubFNZUHFXWlZlMGxhNzVEUTRTUWRmZnpONl9Bb0ZITzdPVGtHNDVaaEpPeFUzV2p4VVRSVXBJZlhBNlBBbS1sQlYweURrSDJpZVZkdXkza0RDXy1Jc9IB0AFBVV95cUxNWTdlVGZ1TERSbWJKV2l4dlFpcnNPQWczbnlpUHBqY1Zpa1h6bnVKVkFGOFF6MjVmcFpGMXFDUFlVOWczZ3ZELTF4Ym05bURlR2t3ZktRZWZCVjhxdllvRVNTTTIycEJodUYzX25MUEVwbFZEQy1vWnRzUm1HYkhMZVRlN2FSdFNQcFhlaDFnUHc5UjZ1LVNkVnJjYjY1SEtuX3pOb1hYR0lvVUVtQlJ1SU5ldzJGWVM4WHZxcGpZekVqMWVlQWRmeGtPSHVmZkkz?oc=5",
+     "source": "The Times of India"
     }
    ]
   },
@@ -472,29 +420,11 @@
    ]
   },
   {
-   "id": "new-faculty-ayush-sekhari-wants-ai-to-learn-46d636",
-   "title": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
-   "sourceTitle": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "Cornell Tech",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VZERIR2Jrb3YwREx0clVzNExVVDFBYWNLenM3VTI5OWZpMEt5ODh1SmhjZXZPdGFpbGoybzFGQWpja0tsc3hBYzdLb01leVVRcVlRNUIyYlpBVHB5bW0yRHEtc3J2d0U?oc=5",
-   "sourceUrl": "https://tech.cornell.edu",
-   "addedAt": 1798058533288,
-   "curated": false
-  },
-  {
    "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
    "title": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
    "sourceTitle": "AI in schools and colleges: Centre highlights restrictions on tracking children's data",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "India's **data protection rules** limit tracking and behavioral monitoring of children, which affects AI tools used with students under 18, including some **first-year college students**. Colleges that use **AI proctoring or learning analytics** should check what consent and safeguards those rules require.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -505,25 +435,11 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXFSVHVHR1NsVVl2VDJscDZtUFVuS3ZaNnpKTjI3ZGlpYlVvNS1zS3NaZFktdUtkYkhZTlNlZWJ1d3p5ZEYxdkk3ZE1Vc3NnaVV0OGQxVnVMclVPSnhMdXZUZlU4a2NDRk1kWmQzVzBNd2hlejJOdGJvYlg1bVBhZ01pczR2MjJrb2ZueGF5bkZFVVVDaXhGT01XQXpCOWpQY0JYVjhtdEctQm83QlRzZi1HNldaZGkwZzdwSENnT3UzQi04WERXQ29NT3FIX01GbFkyRWRONVpfRDExZDZmbHpLV0VLVEpTYjByZWt0YXg4TEx0M0hleFR30gH_AUFVX3lxTE1CVHo3RVVkNnhkdUFCVW1zNTFPaG9mQi1yT1p3ckJlcWJBTG5UcHNtRTRQSlIwX0VKYnVja2VNYW1WYTFzZl9MSjNIa055cFVEMlJ4RTl4dV9YWFBIUGNGNy00Yi1jeDVUZGtraGVkbkRvblBtZ1gtQ0pDN0k3Mkx5TzdyUTAzM0M1MlpiVlJSd0R5bDBZQnl4Z0hKSHdqb2o4aDRJQWZqSHl6MEphMFNjakNBNTM0cDc4eFhUbXVTTEVnbF93T0wySTNXUVo0UElLVFQ3dzc1OGd0ckxDYW5HMmhaN2F4ZldwYWJOYW9HUm1LNWpiZDduV2FGcGxJcw?oc=5",
    "sourceUrl": "https://education.economictimes.indiatimes.com",
    "addedAt": 1798039097485,
-   "curated": false
-  },
-  {
-   "id": "ai-college-degree-value-kiyosaki-revives-debate-with-610819",
-   "title": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
-   "sourceTitle": "AI College Degree Value: Kiyosaki Revives Debate With CNBC Video",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "CoinGabbar",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzlmR0lrRWV3T1pLbjE4aGRMZGd6VTB1RHJ0bkxqdFVxUVdOWUdMcGFIVUZaZUlsRS1zY042amtVVzBrZ2ZSZ1FtbDRZclU2dlFwZEFmbVNSRHVlYXpGMTBzSGhZdnRaNUROQmFBZi1Fdm9yQ2pXam1MbTZ5S3d1SjV2RzVMcDE1T0U4?oc=5",
-   "sourceUrl": "https://www.coingabbar.com",
-   "addedAt": 1798039097485,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "student-privacy",
+    "institutional-policy"
+   ]
   },
   {
    "id": "suny-oneonta-hartwick-college-leaders-navigate-ai-38dd39",
@@ -1701,45 +1617,45 @@
  ],
  "intro": {
   "date": "2026-12-23",
-  "publishedAt": "2026-12-23T06:55:27Z",
-  "title": "UVA readies free ChatGPT Edu as Notre Dame funds AI course redesign",
+  "publishedAt": "2026-12-23T20:45:50Z",
+  "title": "Gujarat makes AI a first-year requirement as Korean and US campuses rethink exams",
   "paragraphs": [
    {
-    "text": "The **University of Virginia** will give students, faculty and staff in its Academic Division **free ChatGPT Edu accounts** from **Jan. 5, 2027**, comparable to a paid ChatGPT Plus plan, with **privacy protections** that keep university prompts out of OpenAI's model training. Professors still set the AI rules for each course, and campus training runs **Jan. 11-15**. In the U.S. Midwest, **Notre Dame** is using a **$12 million Lilly Endowment grant** to bring field-specific AI training into every college, including an **AI course development grant program** and a hybrid AI Academy for faculty.",
+    "text": "India's **Gujarat** state has made a roughly **eight-hour AI foundation course** compulsory for first-year college and university students in every discipline from the **2027-28 session**, under a government resolution notified on **Dec. 21**. The non-credit course aims to reach about **500,000 students** and will be taught by **2,500-3,000 faculty** trained by IIT, NIT and industry instructors. In **Singapore**, college and university students 18 and over have until **Dec. 31** to claim **12 months of Google AI Plus at no cost**; sign-up needs a payment method, and the plan renews at S$6.98 a month unless canceled.",
     "sources": [
      {
-      "name": "WVIR (29News)",
-      "url": "https://www.29news.com/2026/12/22/uva-offer-free-chatgpt-access-students-faculty-staff/"
+      "name": "The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmpsMW1ndFNVMW9oc3VHQkNBejEzaVdDa1Vydk1YVXNFQk44bXVMc0MteHVuaWlKN1REMjZEbmNNQUR3OHh5ekdjSHM4WGZBZVVweGtDLXMzSTdTUG5mNjVWRllFSjVmVWNySEFSREtWRjdjaGd3clJ0UE0tLXFDeEYxT1BrTklCVzRJbU9aVkVyMmJ0NnFSU1ZXU1Vvc1I2MXYtTENBUG1YendHbDBFTVJiYXY0RnhkVnVQaDF4MzFJbHpJV2xLcUVuaklLRTJkNEpZazlhcGhBNlI2VGJXSm9kdWpFd210QlHSAfABQVVfeXFMTnM3TVhabnV2ZXFMb0piOEEzaHZ4ekdNQ2xESXFlQTZ0Yk5IRWx3Qy1Zd0p1M3lWVnpqSnZGaGxoQ3pYZkVoV2FXZnQ4emlveDkzMFVVT3lyaDFHem5BMngwSU9iTlRYanV2S1oweVZSTWFWekllbDFGbUtmUzd2LXB0OWNIMkFZOW5HamI4T1BYNGx5V1EwbUlrdHVMYkttVE4yX3lmdzF2M1V0dE1kU0prZ2psSlpZTGxzX1VlQnItbFB3alZkQ2d6czFnZGNEMnJHdkw1cHkxMjlhYXZoMi1uTTNxS2xfQ2xkZlEtRGtZ?oc=5"
      },
      {
-      "name": "EdTech Innovation Hub",
-      "url": "https://www.edtechinnovationhub.com/news/notre-dame-to-redesign-courses-across-its-colleges-with-12-million-ai-grant"
-     },
-     {
-      "name": "University of Notre Dame",
-      "url": "https://provost.nd.edu/news/notre-dame-receives-12m-grant-from-lilly-endowment-inc-to-prepare-students-to-flourish-in-ai-driven-world/"
+      "name": "HardwareZone Singapore",
+      "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026"
      }
     ]
    },
    {
-    "text": "For institutions, **Ireland's** higher education minister **James Lawless** is proposing to fold targeted course funding into a larger **core allocation** tied to **national priorities** such as AI, healthcare and construction skills, with safeguards for the humanities; a paper is expected to go to the government in spring. In **Nigeria**, the **University of Ibadan** is investigating claims that hackers took student data from its admissions portal, saying it has **no confirmation** of a breach and urging students to **change their passwords** and ignore ransom demands.",
+    "text": "Closer to the classroom, a **Korea University** professor added a question on material never taught to an online final taken by **956 students**; **164** were flagged and **120 admitted using AI** in interviews, and the course now puts interviews first, with **oral exams** where answers are unconvincing. At **Harvard**, a faculty committee's draft principles say **take-home work** should not count heavily toward grades unless paired with a supervised task such as an oral exam, and that **AI detectors** should never be the only check; the draft goes to faculty in **February**.",
     "sources": [
      {
-      "name": "The Irish Times",
-      "url": "https://irishtimes.com/politics/2026/12/23/universities-to-get-more-funding-if-they-deliver-national-priorities-like-ai-courses"
+      "name": "CASRAI",
+      "url": "https://casrai.org/news/korea-university-ai-trap-question-120-students"
      },
      {
-      "name": "PM Parrot",
-      "url": "https://pmparrotng.com/2026/12/20/alleged-data-breach-ui-investigates/"
+      "name": "The Harvard Crimson",
+      "url": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/"
      }
     ]
    },
    {
-    "text": "For students heading into the workforce, a **Reuters** review of studies from several countries points to weaker hiring of young people in AI-exposed jobs. **France's central bank** found hiring of 21- to 29-year-olds in those professions about **28% below** its November 2022 level, and placement staff at Indian universities reported IT campus hiring down **10-20%** in Chennai, Pune and Jaipur and **up to 50%** in Bhopal. Researchers caution that the data **doesn't prove AI is the cause**.",
+    "text": "For students heading into the workforce, the picture differs by market. In the UK, **graduate software-development openings** on Indeed were **down 20% from a year earlier** in the week to Dec. 4, compared with a 12% drop across all graduate jobs, and IT employers averaged **139 applications per entry-level role**. Early placement rounds at India's IITs looked stronger: **IIT Kanpur** reported **817 offers** on its first day, over **22% more** than a year earlier, as recruitment across IIT campuses grew in **AI, robotics and semiconductors**.",
     "sources": [
      {
-      "name": "Reuters (via The Kathmandu Post)",
-      "url": "https://kathmandupost.com/science-technology/2026/12/19/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-they-re-right"
+      "name": "The Telegraph (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/computer-science-degrees-become-useless-060000688.html"
+     },
+     {
+      "name": "Deccan Herald",
+      "url": "https://www.deccanherald.com/education/ai-to-aerospace-what-early-placement-trends-at-iit-campuses-suggest-in-2026-4247852"
      }
     ]
    }
