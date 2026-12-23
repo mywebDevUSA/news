@@ -28,6 +28,18 @@
   "checkedAt": "2026-12-23",
   "reason": "page not reachable"
  },
+ "canvas-release-2026-12-19": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "not landscape",
+  "src": "https://us.v-cdn.net/6038536/uploads/G9CIQ7414S4O/image-3512bab83b325-02ae.png"
+ },
+ "canvas-wrapped-2026": {
+  "file": "canvas-wrapped-2026.webp",
+  "src": "https://bsu-wpe-blogs.s3.amazonaws.com/wp-content/uploads/sites/34/2026/12/16131320/Canvas-Wrapped_-2026-1024x576.png",
+  "credit": "Ball State Teaching Innovation Blog"
+ },
  "carnegie-mellon-university-dealing-with-suspected-ai-powered-d4fcbe": {
   "file": null,
   "tries": 2,
@@ -65,6 +77,27 @@
   "src": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/19/thumbs/1200x675/475610.jpg",
   "credit": "Reuters (via Daily Sabah)"
  },
+ "gemini-notebook-december": {
+  "file": "gemini-notebook-december.webp",
+  "src": "https://www.notebooktools.com/assets/blog/og/notebooklm-updates.jpg",
+  "credit": "NotebookTools"
+ },
+ "google-ai-plus-singapore-students": {
+  "file": "google-ai-plus-singapore-students.webp",
+  "src": "https://cassette.sphdigital.com.sg/image/hardwarezone/9305a77dc3b78c470572dd5db8c661a072c32594380a28e9d92e731741d5ea9b",
+  "credit": "HardwareZone Singapore"
+ },
+ "google-ai-pro-students": {
+  "file": "google-ai-pro-students.webp",
+  "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BTS_gemini_hero_withcopy.width-1300.png",
+  "credit": "Google"
+ },
+ "google-gives-1-mn-students-a-free-year-c9731e": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "page not reachable"
+ },
  "indiana-grants": {
   "file": null,
   "tries": 2,
@@ -76,6 +109,17 @@
   "file": "korea-free-ai.webp",
   "src": "https://image.koreajoongangdaily.com/13007908.jpg?imageId=13007908&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
   "credit": "Korea JoongAng Daily"
+ },
+ "ms-study-learn-higher-ed": {
+  "file": "ms-study-learn-higher-ed.webp",
+  "src": "https://mc.merill.net/zap/og/MC1579695.png?v=1796410084",
+  "credit": "Microsoft 365 Message Center"
+ },
+ "professor-ai-tools-guide": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "no og:image"
  },
  "professor-duped-by-ai-agent-criticizes-college-degree-44d270": {
   "file": "professor-duped-by-ai-agent-criticizes-college-degree-44d270.webp",
@@ -91,6 +135,17 @@
   "file": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d.webp",
   "src": "https://s.yimg.com/lo/mysterio/api/051cd84bc8a0ec229fed4ae676116ad92c76473bdbca311746198814b0250a68/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2Fd20534ceb080256bddef014c7415384d.jpg",
   "credit": "Business Insider (via Yahoo)"
+ },
+ "stanford-dec-updates": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "no og:image"
+ },
+ "stanford-three-tools": {
+  "file": "stanford-three-tools.webp",
+  "src": "https://stanforddaily.com/wp-content/uploads/2026/12/20260123-CoDA-1.jpg",
+  "credit": "The Stanford Daily"
  },
  "suny-expectations": {
   "file": null,
@@ -114,6 +169,12 @@
   "src": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-06/Depositphotos_648846938_XL.jpg?h=0d27ee61",
   "credit": "NL Times"
  },
+ "uc-chatgpt-edu": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-23",
+  "reason": "page not reachable"
+ },
  "uk-computing-grads-ai-jobs": {
   "file": "uk-computing-grads-ai-jobs.webp",
   "src": "https://s.yimg.com/lo/mysterio/api/a3fe31dd5ea79af7c1b6364664b21c3b9fd8ed7936b33fb44f453329679808ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F4a6d119fd313acb6e2ef30e816c43b61.jpg",
@@ -123,6 +184,11 @@
   "file": "unr-ai-grading-motivation.webp",
   "src": "https://www.unr.edu//main/images/news/2026/December/students-in-classroom.jpg",
   "credit": "University of Nevada, Reno"
+ },
+ "uva-chatgpt-edu": {
+  "file": "uva-chatgpt-edu.webp",
+  "src": "https://c-ville.com/wp-content/uploads/2026/12/Artboard-1.png",
+  "credit": "C-VILLE Weekly"
  },
  "yonsei-exam-device-ban": {
   "file": "yonsei-exam-device-ban.webp",
