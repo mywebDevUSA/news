@@ -17,6 +17,8 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/update-news.mjs
+      - name: Merge repeat stories
+        run: node scripts/check-duplicates.mjs --fix || true
       # Source favicons for any new publishers (never fails the run; see scripts/favicons.py).
       - uses: actions/setup-python@v6
         with:

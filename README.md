@@ -96,6 +96,26 @@ node scripts/check-style.mjs --fix
 
 It fixes the clear-cut cases and lists anything left to fix or review. Add words to the list in `style.mjs` if you spot others.
 
+## One card per story
+
+Several outlets often cover the same news with different headlines ("UVA to offer free ChatGPT access…" and "UVA opens ChatGPT Edu… on Jan. 5"). `scripts/dupes.mjs` holds the shared "same story?" test: it weights words by how rare they are in the feed, so sharing "UVA" counts for far more than sharing "students".
+
+- The headline updater skips a new headline that matches a story already in the feed, and records it on that story (`alsoSeen`).
+- After each headline pull, and in every Claude briefing, this runs:
+
+```
+node scripts/check-duplicates.mjs --fix
+```
+
+It merges clear-cut repeats where one copy is an automatic headline pull, keeping the written-up story. It lists anything left: `SAME?` (very alike) and `CHECK` (somewhat alike). Settle each pair by hand:
+
+```
+node scripts/check-duplicates.mjs --merge KEEP_ID DROP_ID      # same news: keep one card
+node scripts/check-duplicates.mjs --distinct ID_A ID_B         # different news: stop flagging the pair
+```
+
+A merged copy's headline and link stay on the surviving story, so it can't come back on the next pull.
+
 ## Adding a story by hand
 
 Add an entry to `items` in `data/news.json`:

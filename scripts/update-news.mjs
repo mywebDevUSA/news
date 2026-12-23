@@ -7,6 +7,7 @@
 //   node scripts/update-news.mjs --fixtures DIR  read saved .xml files from DIR instead (for testing)
 //   node scripts/update-news.mjs --dry-run       print what would be added, write nothing
 
+import { weights, compare, titlesOf, urlsOf } from "./dupes.mjs";
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -114,6 +115,7 @@ const existing = db.items || [];
 const feeds = await getFeeds();
 if (!feeds.length) { console.error("No feeds could be read; leaving news.json unchanged."); process.exit(FIX ? 1 : 0); }
 
+const wt = weights(existing);
 const now = Date.now();
 const cutoff = now - (C.SEARCH_DAYS + 1) * 864e5;
 const fresh = [];
@@ -126,11 +128,20 @@ for (const raw of feeds.flatMap(parseRss)) {
   if (!c) continue;
   // Catch repeats even after an editor rewrote a story's headline or swapped its link:
   // compare against the original headline (sourceTitle) and the id, which is built from it.
+  // Also compare with copies merged away earlier (alsoSeen) and use the shared same-story test (dupes.mjs).
   const rawSlug = slug(raw.title);
-  const dup = x => x.url === raw.url || similar(x.title, raw.title) ||
-    (x.sourceTitle && similar(x.sourceTitle, raw.title)) ||
-    (rawSlug.length > 20 && String(x.id || "").startsWith(rawSlug.slice(0, 40)));
-  if (existing.some(dup) || fresh.some(dup)) continue;
+  const probe = { title: raw.title, url: raw.url, date: isoDay(raw.pub || new Date()) };
+  const dup = x => x.url === raw.url || urlsOf(x).includes(raw.url) || similar(x.title, raw.title) ||
+    titlesOf(x).some(t => similar(t, raw.title)) ||
+    (rawSlug.length > 20 && String(x.id || "").startsWith(rawSlug.slice(0, 40))) ||
+    compare(x, probe, wt).level === "likely";
+  const same = existing.find(dup);
+  if (same) {
+    // Remember this headline on the story we already have, so it stays recognized.
+    if (!urlsOf(same).includes(raw.url)) (same.alsoSeen || (same.alsoSeen = [])).push({ title: raw.title, url: raw.url, source: raw.source || "" });
+    continue;
+  }
+  if (fresh.some(dup)) continue;
   fresh.push({
     id: `${slug(raw.title)}-${createHash("sha1").update(raw.url).digest("hex").slice(0, 6)}`,
     title: americanize(raw.title), sourceTitle: raw.title, summary: americanize(raw.summary), whyItMatters: "", category: c.category, freeEdu: c.freeEdu,
