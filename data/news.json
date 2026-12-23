@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-23T15:18:17.485Z",
+ "updatedAt": "2026-12-23T20:42:13.288Z",
  "items": [
+  {
+   "id": "making-ai-assisted-development-work-in-higher-education-00a6a1",
+   "title": "Making AI-Assisted Development Work in Higher Education",
+   "sourceTitle": "Making AI-Assisted Development Work in Higher Education",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-23",
+   "source": "GovTech",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHQ1eF9FbmhxTERUYnZmNTE0bnZlNzVkUThGSXBuWC1Ldy1Ta2J4SWl5TEN3MmhvektqREJ1ME8wejhsb3N1cmtZZFVtaTI0Sk5seTNVNEtMeW5rX0trX1NydTM4dFFiTEpqWkJlV00xMTJMdmltYThLQmRHMFNaZkNSeFpCRF9TR1lDd3NWNk9zbU0?oc=5",
+   "sourceUrl": "https://www.govtech.com",
+   "addedAt": 1798058533288,
+   "curated": false
+  },
   {
    "id": "ai-powered-services-support-university-student-assemblies-0a1b78",
    "title": "AI-Powered Services Support University Student Assemblies",
@@ -53,7 +71,14 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYi14WlNhOUppTUdTd0dfNC1GZmdyY0g0ZDlCQzhpaGg4cmVvcVY0RzhpcWFOdTF2T3VkLTJRZTlkNWlsTzlHaHc2NXhqOC1NMmx0c2t1cFNPdUpQQjZVYUhuaUFWV29JcFpDNFRRZTRIVnd5eE5QX2k0eHRsRHkwS1RiRFp6TkhHVlBKNGQ5ZGRsRkRvRm8wbUk5b25mZEVPVXhBcGl4WlBqRFVVQUU1dmVmS2RyVDRILWw5ckUwM0d6bHpWUERPQ0JSQndEVDhxV2tlWmphOVl3VGNrby00STBwVUdscmxxbDZ4Z0R0QzN0eTVseEQwRDV5ZTNEalJN0gHoAUFVX3lxTFBnSkxvaVdIOEN1ZmpEVTBhRmdzcFlFRGFfNlV2RFZRMUNUX0UxMmk3c18xdDhlZWpVRXVORTRCT2E3Ym9aMndmWnFWaE5NaTBKaTdDaGVBVldqUFRtam1ESTZOMDlEdTNrZkRzaGhTWmczWHZ1bEd3dktzVFF0aHBqcVNkLXVWU3c3YlM0ZF9ueEY5VWxjYnZHNHdFUC1OYUI0NkJiazdrODNOR0lXV2FZVk95VHBhcTlrNUlWVlJWR3pyOFlnTFRfWmJ4Ym5Tb0Q5WFpkUTVNUkc2LUtuUXdITjJZcFF1RjQ?oc=5",
    "sourceUrl": "https://www.koreatimes.co.kr",
    "addedAt": 1798039097485,
-   "curated": false
+   "curated": false,
+   "alsoSeen": [
+    {
+     "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSE8tQjBUdk9nRDVfOXpyX0c0ZnNJdHl1aEk3dXUybFVYa0pBSHY1TXdkb2V4MU9xTFRwNE53eFUtclJsdWhMLUlBNXVQMWJreW5sQzdrMmF2V1VVSXk1WEVZcHFPaVA1UEJyOXJUUU9UZTRTRlVkQnJWZnhEbTkxSFphVWxkTUt0RlB0V0FnRDgzNS1fTUZIanA0MjU3WFNUakY3bng0eTdacUh1bWtqMUJWY0VrOXh0cHFUbkZxbTRHZEJRWE1sYlExdm1HSk9ScWtyVF9JUEw0UkF4dWRfMzZRONIB6AFBVV95cUxQZ0pMb2lXSDhDdWZqRFUwYUZnc3BZRURhXzZVdkRWUTFDVF9FMTJpN3NfMXQ4ZWVqVUV1TkU0Qk9hN2JvWjJ3ZlpxVmhOTWkwSmk3Q2hlQVZXalBUbWptREk2TjA5RHUza2ZEc2hoU1pnM1h2dWxHd3ZLc1RRdGhwanFTZC11VlN3N2JTNGRfbnhGOVVsY2J2RzR3RVAtTmFCNDZCYms3azgzTkdJV1dhWVZPeVRwYXE5azVJVlZSVkd6cjhZZ0xUX1pieGJuU29EOVhaZFE1TVJHNi1LblF3SE4yWXBRdUY0?oc=5",
+     "source": "The Korea Times"
+    }
+   ]
   },
   {
    "id": "are-university-degrees-losing-value-in-india-how-382850",
@@ -330,6 +355,11 @@
      "title": "53 Students Confess to AI Cheating: What Happened at Brown University?",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzZsSFhidUlVUEptSE1ZN052VHp6V0d3M1FYY28wd0FkMjM2ZlJfc1hoSS1fcG1xVWpGeGNWczVXSEUyNm5iZzdmM0o0M09pZE9lMmUzV0c0WDU2YlJmUUFWNi11WklSRGFrcjZqQXVpVkVTVWgtcG5CTGkxWmd3cVdyYkIycTVRVTdMLXFNbFNXSUgyNWVKV3BObGU5Q1F5eWVvTHdNNk1JYUdpeXVOelhsV05BeGlMMEEyUWNsRTM?oc=5",
      "source": "University Herald"
+    },
+    {
+     "title": "What happened after 53 Brown University students admitted to using AI to cheat",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhX0NuNWo3dzdtX2xaUEptN1NfbTE0TFRtd3pob3h0UnZRTnZpZTl5LWxkblZRS29BRzh3?oc=5",
+     "source": "Howl.link"
     }
    ]
   },
@@ -440,6 +470,24 @@
      "source": "CASRAI"
     }
    ]
+  },
+  {
+   "id": "new-faculty-ayush-sekhari-wants-ai-to-learn-46d636",
+   "title": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
+   "sourceTitle": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
+   "summary": "",
+   "whyItMatters": "",
+   "category": "policy",
+   "freeEdu": false,
+   "forInstructors": false,
+   "offer": "",
+   "tools": [],
+   "date": "2026-12-21",
+   "source": "Cornell Tech",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VZERIR2Jrb3YwREx0clVzNExVVDFBYWNLenM3VTI5OWZpMEt5ODh1SmhjZXZPdGFpbGoybzFGQWpja0tsc3hBYzdLb01leVVRcVlRNUIyYlpBVHB5bW0yRHEtc3J2d0U?oc=5",
+   "sourceUrl": "https://tech.cornell.edu",
+   "addedAt": 1798058533288,
+   "curated": false
   },
   {
    "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
@@ -1247,6 +1295,11 @@
      "title": "AI is changing life on college campuses, adding to concerns about student mental health",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ0JHenNLWDMtODVHMVlNZHRzZkxrYjAyRWo3dnZTLURUM21md3hkaG9uLWJDTWdQZ1ljSncxSHJWSkZEYXd6cWxjOVB0eThlZXlxa2ticVJhR1F0M0kxZ19ITlA2UTh3N3l1OEhVZHZSWm5lZHdCOFhoU3prUTJyUVF6UkZ3UTVLTG9lTVV6X0JBZU0wdTByei1UWFUxMHgySXd4bXRmRUhQblFvYlV2aTJwOXZCU1dDX0JfOWE4blRCRk1lUHEwNUpDSnJPU3lrYi1yby1DNmdQbUJXR2ZOY1RVdXNzcm5QUlFFcWJCM3k4bFItNDJaWU5xYVB5QlhuOVZQSnAxQTZ2UQ?oc=5",
      "source": "cherokeephoenix.org"
+    },
+    {
+     "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdlF6WTg4cjdrdVozY0pFbnJhaWRaSTc1aTJnYnZFMWllSHZUdkY1XzZ3cTV4MU5odmFDOFBQX0VaNksxVmF0dnZVVTFFNDlGQlg1YWVNTjJLcDRrRzB6dXhoS3UycXpzdGNPZnNHTFZXUGZIa0pCb0hUaFJNTzhHWXYza2dTdXFMRFZTT3RoaFI2NUVEZHNMSGRsWHNkRUNaYTkxVWM4QVZCSkhGVDVqRUNpVXNlS2N2b0d4bnlVUER0TmpIRzZ4OXJnYzN2TFFoUUVoWFdnMHlLdWF1aEFPcUZrcmg0OGhrVERoNFBCYVRfY2VXRjZqWk5naw?oc=5",
+     "source": "Toledo Blade"
     }
    ]
   },
