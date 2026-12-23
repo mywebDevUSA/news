@@ -62,6 +62,12 @@
       img.parentElement.replaceWith(own);
     }
   }, true);
+  document.addEventListener("error", e => {
+    const img = e.target, fig = img && img.tagName === "IMG" && img.parentElement;
+    if (!fig || !fig.matches || !fig.matches(".thumb, .side")) return;
+    const c = fig.closest(".card");
+    if (c) { c.querySelectorAll(".thumb, .side").forEach(f => f.remove()); c.classList.remove("has-thumb"); }
+  }, true);
 
   // ---------- card images (all topics) ----------
   // Article images are saved by scripts/thumbnails.py (data/thumbs.json, assets/thumbs/).
@@ -94,16 +100,56 @@
       if (st.recent.length > 2) st.recent.shift();
     }
   }
-  function cardImage(i, src) {
-    if (!IMAGE_TOPICS.has(i.category)) return "";
+  // The card's image, if any: { src, credit }. Article image first, else the story's illustration.
+  function imageOf(i, src) {
+    if (!IMAGE_TOPICS.has(i.category)) return null;
     const t = thumbs[i.id];
-    if (t && t.file) {
-      return `<figure class="thumb"><img src="assets/thumbs/${encodeURIComponent(t.file)}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Image: ${esc(t.credit || src.name)}</figcaption></figure>`;
-    }
+    if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${t.credit || src.name}` };
     const il = pickedIllustration.get(i.id);
-    return il ? `<figure class="thumb"><img src="assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}" width="750" height="393" alt="" loading="lazy" decoding="async"><figcaption>Illustration</figcaption></figure>` : "";
+    return il ? { src: `assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}`, credit: "Illustration" } : null;
   }
+  // Images in the first row on screen load right away; the rest wait until they're near the screen.
+  let eagerIds = new Set();
+  const loadAttr = i => (eagerIds.has(i.id) ? `loading="eager" fetchpriority="high"` : `loading="lazy"`);
+  // Layout A: full-width image above the card body.
+  const cardImage = (i, im) => im ? `<figure class="thumb"><img src="${esc(im.src)}" width="750" height="393" alt="" ${loadAttr(i)} decoding="async"><figcaption>${esc(im.credit)}</figcaption></figure>` : "";
+  // Layout B: portrait crop beside the headline (shown only in Layout B rows, by CSS).
+  const sideImage = (i, im) => im ? `<figure class="side"><img src="${esc(im.src)}" width="104" height="130" alt="" loading="lazy" decoding="async"><figcaption>${esc(im.credit)}</figcaption></figure>` : "";
   const cards = list => { assignIllustrations(list); return list.map(card).join(""); };
+
+  // ---------- topic sections (desktop and tablet) ----------
+  // From about 740px wide the stories are grouped into topic sections with fixed 2- or 3-column grids,
+  // so each row can use one layout (see styles.css). Phones keep the single list of cards.
+  const SECTIONS = [["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
+  const wideMQ = window.matchMedia ? window.matchMedia("(min-width: 740px)") : { matches: false };
+  const sectionHTML = (topic, title, list, first) => {
+    eagerIds = new Set(first ? list.slice(0, 3).map(i => i.id) : []);
+    return `<section class="topicsec"${title ? ` aria-labelledby="sec-${topic}"` : ` aria-label="Stories"`}>
+      ${title ? `<header class="sechead">${topicIcon(topic, "secicon")}<h2 id="sec-${topic}">${esc(title)}</h2></header>` : ""}
+      <div class="secgrid">${list.map(card).join("")}</div>
+    </section>`;
+  };
+  // All stories: one section per topic, in tab order. A topic tab: one section. Seasonal lists: no header.
+  function sectioned(list, k) {
+    assignIllustrations(list);
+    let out;
+    if (k === "all") {
+      const groups = SECTIONS.map(([t, title]) => [t, title, list.filter(i => (primaryTopic(i) || "policy") === t)]).filter(g => g[2].length);
+      const other = list.filter(i => !SECTIONS.some(([t]) => t === primaryTopic(i)));
+      if (other.length) groups.push(["other", "More stories", other]);
+      out = groups.map((g, n) => sectionHTML(g[0], g[1], g[2], n === 0)).join("");
+    } else {
+      const sec = SECTIONS.find(([t]) => t === k);
+      out = sectionHTML(k, sec ? sec[1] : "", list, true);
+    }
+    eagerIds = new Set();
+    return out;
+  }
+  const storyGrid = (list, k) => {
+    const wide = !!wideMQ.matches;
+    $("grid").classList.toggle("sectioned", wide);
+    return wide ? sectioned(list, k) : cards(list);
+  };
 
   // A story's primary topic: free-for-.edu offers first, otherwise its category.
   const primaryTopic = i => (i.freeEdu ? "free" : i.category);
@@ -205,13 +251,13 @@
     const isNew = lastSeen && +(i.addedAt || 0) > lastSeen;
     const u = safeUrl(i.url);
     const src = sourceOf(i);
-    const img = cardImage(i, src);
-    return `<article class="card${img ? " has-thumb" : ""}" id="story-${esc(i.id)}">
-      ${img}
+    const im = imageOf(i, src);
+    return `<article class="card${im ? " has-thumb" : ""}" id="story-${esc(i.id)}">
+      ${cardImage(i, im)}
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
-      <h3>${esc(plain(i.title))}</h3>
+      <div class="headrow"><h3>${esc(plain(i.title))}</h3>${sideImage(i, im)}</div>
       <div class="srcline">${favicon(src)}<span class="srcname">${esc(src.name)}</span><span class="dot" aria-hidden="true">·</span><span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
@@ -258,6 +304,7 @@
     const entries = saved.map(x => x.type === "story" ? { ...x, data: items.find(i => i.id === x.key) || x.data } : x)
       .filter(x => !q || JSON.stringify(x.data).toLowerCase().includes(q));
     assignIllustrations(entries.filter(x => x.type !== "briefing").map(x => x.data));
+    $("grid").classList.remove("sectioned");
     $("grid").innerHTML = entries.length
       ? entries.map(x => x.type === "briefing" ? `<article class="intro savedbrief">${briefingHTML(x.data, true)}</article>` : card(x.data)).join("")
       : `<div class="empty">${saved.length ? "No saved items match your search." : "Nothing saved yet. Tap <strong>Save</strong> on a story or on the day's briefing to keep it here on this device."}</div>`;
@@ -305,7 +352,7 @@
     $("hookview").hidden = false;
     $("hookview").innerHTML = `<div><p class="hookkick">This week on campus</p><h2>${esc(h.cta ? h.cta.label : h.title)}</h2></div>
       <button type="button" class="share" data-hookback>← All stories</button>`;
-    $("grid").innerHTML = l.length ? cards(l)
+    $("grid").innerHTML = l.length ? storyGrid(l, "hook")
       : `<div class="empty">No stories on this yet. New ones arrive with each briefing. <button type="button" class="linkbtn" data-hookback>See all stories</button></div>`;
     $("restore").innerHTML = "";
   }
@@ -337,10 +384,13 @@
     if (hookView) { $("intro").hidden = true; renderHookView(); return; }
     if (filter === "saved") { renderSaved(); return; }
     const l = list();
-    $("grid").innerHTML = l.length ? cards(l) : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
+    $("grid").innerHTML = l.length ? storyGrid(l, filter) : `<div class="empty">${items.length ? "No stories here. Try another tab, or bring back stories you dismissed." : "No stories yet."}</div>`;
     const hidden = items.filter(i => dismissed.has(i.id)).length;
     $("restore").innerHTML = hidden ? `<button type="button" id="restoreBtn">Show ${hidden} dismissed ${hidden === 1 ? "story" : "stories"}</button>` : "";
   }
+
+  // Re-draw when the window crosses the phone/tablet width (sections on, sections off).
+  if (wideMQ.addEventListener) wideMQ.addEventListener("change", () => { if (items.length) render(); });
 
   function setMeta() {
     const ago = updatedAt ? timeAgo(updatedAt) : "";
