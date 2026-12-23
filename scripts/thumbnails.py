@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Collect article images (og:image) for Careers, Policy and Research stories.
+"""Collect article images (og:image) for stories in every topic (Campus AI tools, Research, Policy, Careers).
 
     python scripts/thumbnails.py
 
-Safe to run every day, and never fails the run. For each Careers, Policy or Research story in data/news.json
+Safe to run every day, and never fails the run. For each story in data/news.json
 with a direct article link (not a Google News link) it:
   - keeps any file already in assets/thumbs/ for the story (hand-added files win);
   - reads the article's og:image (or twitter:image) and checks it is a real photo:
@@ -41,7 +41,7 @@ DIR = os.path.join(ROOT, "assets", "thumbs")
 W, H = 750, 393
 MAX_KB = 52
 MAX_TRIES = 3
-CATEGORIES = {"careers", "policy", "research"}
+CATEGORIES = {"careers", "policy", "research", "tools"}
 BAD_URL = re.compile(r"(logo|placeholder|default|fallback|blank|no[-_]?image|share[-_]?image|social[-_]?card)", re.I)
 # For tests only: a JSON map of article URL -> URL to fetch instead.
 TEST_PAGES = json.loads(os.environ.get("THUMB_TEST_PAGES") or "{}")
