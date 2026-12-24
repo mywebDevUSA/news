@@ -44,7 +44,10 @@
       const k = Object.keys(sources).find(k => (sources[k].name || "").toLowerCase() === n);
       if (k) { d = k; e = sources[k]; }
     }
-    return { domain: d, name: i.source || (e && e.name) || d || "source", file: e && e.favicon && e.favicon !== "fallback" ? e.favicon : "" };
+    // "The Telegraph (via Yahoo Finance)" shows as "The Telegraph"; the site the link opens is kept in `via`.
+    const full = i.source || (e && e.name) || d || "source";
+    const m = /^(.*?)\s*\(via ([^)]*)\)\s*$/i.exec(full);
+    return { domain: d, name: m ? m[1] : full, via: m ? m[2] : "", file: e && e.favicon && e.favicon !== "fallback" ? e.favicon : "" };
   }
   // Real favicons sit on a small white square; our own fallback already has its yellow tile.
   const FALLBACK_ICON = "favicon.svg";
@@ -104,7 +107,7 @@
   function imageOf(i, src) {
     if (!IMAGE_TOPICS.has(i.category)) return null;
     const t = thumbs[i.id];
-    if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${String(t.credit || src.name).replace(/\s*\(via [^)]*\)\s*$/i, "")}` }; // "The Telegraph (via Yahoo Finance)" -> "The Telegraph"
+    if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${String(t.credit || src.name).replace(/\s*\(via [^)]*\)\s*$/i, "")}` }; // no "(via …)" on the image
     const il = pickedIllustration.get(i.id);
     return il ? { src: `assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}`, credit: "Illustration" } : null;
   }
@@ -280,7 +283,7 @@
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
       <div class="actions">
-        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
+        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"${src.via ? ` title="Opens on ${esc(src.via)}"` : ""}><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
         <span class="btns">
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
