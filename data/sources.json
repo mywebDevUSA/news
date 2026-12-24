@@ -124,6 +124,10 @@
   "name": "HardwareZone Singapore",
   "favicon": "hardwarezone.com.sg.png"
  },
+ "hawaii.edu": {
+  "name": "University of Hawaiʻi News",
+  "favicon": "hawaii.edu.png"
+ },
  "indianexpress.com": {
   "name": "The Indian Express",
   "favicon": "indianexpress.com.png",
@@ -166,6 +170,10 @@
   "name": "Mirage News",
   "favicon": "miragenews.com.png",
   "checkedAt": "2026-12-22"
+ },
+ "mobilesyrup.com": {
+  "name": "MobileSyrup",
+  "favicon": "mobilesyrup.com.png"
  },
  "moneycontrol.com": {
   "name": "Moneycontrol.com",
