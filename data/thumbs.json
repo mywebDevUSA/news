@@ -11,27 +11,27 @@
  },
  "ai-guidance-matrix": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2025-07/GettyImages-1693348762.jpg?itok=BawWElxd"
  },
  "ai-is-changing-life-on-college-campuses-adding-79d1ae": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "page not reachable"
  },
  "ai-is-shrinking-entry-level-jobs-4-ways-515ea8": {
   "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-23",
+  "tries": 3,
+  "checkedAt": "2026-12-24",
   "reason": "page not reachable"
  },
  "canvas-release-2026-12-19": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "not landscape",
   "src": "https://us.v-cdn.net/6038536/uploads/G9CIQ7414S4O/image-3512bab83b325-02ae.png"
  },
@@ -42,8 +42,8 @@
  },
  "carnegie-mellon-university-dealing-with-suspected-ai-powered-d4fcbe": {
   "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-23",
+  "tries": 3,
+  "checkedAt": "2026-12-24",
   "reason": "looks like a graphic, not a photo",
   "src": "https://cmg-cmg-tv-10080-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2F3BLYE4BMFJCSNJELZ6XSMICKFQ.jpeg?auth=eede0e4f683373575b003a5019a2aa01ce06fb17f7ded0372ac09b4498d19a39&width=1200&height=630&smart=true"
  },
@@ -87,27 +87,21 @@
   "src": "https://cassette.sphdigital.com.sg/image/hardwarezone/9305a77dc3b78c470572dd5db8c661a072c32594380a28e9d92e731741d5ea9b",
   "credit": "HardwareZone Singapore"
  },
- "google-ai-pro-students": {
-  "file": "google-ai-pro-students.webp",
-  "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BTS_gemini_hero_withcopy.width-1300.png",
-  "credit": "Google"
- },
  "google-gives-1-mn-students-a-free-year-c9731e": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "page not reachable"
  },
  "ibadan-breach-claim": {
-  "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
-  "reason": "page not reachable"
+  "file": "ibadan-breach-claim.webp",
+  "src": "https://pmparrotng.com/wp-content/uploads/2026/03/University-of-Ibadan-1.jpg",
+  "credit": "PM Parrot"
  },
  "indiana-grants": {
   "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-23",
+  "tries": 3,
+  "checkedAt": "2026-12-24",
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2024-07/asu-resize.jpg?itok=y5WUGo2o"
  },
@@ -123,8 +117,8 @@
  },
  "lahore-aimpact-summit": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "looks like a logo or default image",
   "src": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg"
  },
@@ -140,9 +134,10 @@
  },
  "professor-ai-tools-guide": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
-  "reason": "no og:image"
+  "tries": 2,
+  "checkedAt": "2026-12-24",
+  "reason": "looks like a graphic, not a photo",
+  "src": "https://whataboutai.com/ai-tools/college-professor/opengraph-image?6e8fa38d3ed6870f"
  },
  "professor-duped-by-ai-agent-criticizes-college-degree-44d270": {
   "file": "professor-duped-by-ai-agent-criticizes-college-degree-44d270.webp",
@@ -161,8 +156,8 @@
  },
  "stanford-dec-updates": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "no og:image"
  },
  "stanford-three-tools": {
@@ -172,8 +167,8 @@
  },
  "suny-expectations": {
   "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-23",
+  "tries": 3,
+  "checkedAt": "2026-12-24",
   "reason": "looks like a logo or default image",
   "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-12/GettyImages-2299628090.jpg?itok=93MqrlTI"
  },
@@ -194,8 +189,8 @@
  },
  "uc-chatgpt-edu": {
   "file": null,
-  "tries": 1,
-  "checkedAt": "2026-12-23",
+  "tries": 2,
+  "checkedAt": "2026-12-24",
   "reason": "page not reachable"
  },
  "uk-computing-grads-ai-jobs": {
