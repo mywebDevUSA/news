@@ -1,0 +1,31 @@
+/* Review page (admin) */
+.adstatus{min-height:1.5em;font-weight:700;margin:0 0 8px}
+.adstatus.bad{color:#b3261e}
+@media (prefers-color-scheme:dark){.adstatus.bad{color:#ff8a80}}
+.linkbtn{background:none;border:0;padding:10px 0;font:inherit;font-weight:700;font-size:15px;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.sublist{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:900px}
+.sublist li a{display:grid;gap:4px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none;background:var(--card)}
+.sublist li a:hover,.sublist li a:focus-visible{border-color:var(--ink)}
+.sublist .t{font-family:var(--font-headline);font-weight:600;font-size:21px;line-height:1.25}
+.sublist .m{color:var(--slate);font-size:14px}
+.badge{display:inline-block;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:800;margin-right:6px;background:var(--soft)}
+.badge.new{background:var(--accent);color:#111}
+.badge.published{background:var(--ink);color:var(--bg)}
+.reviewgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.reviewgrid{grid-template-columns:1fr}}
+.contrib{background:var(--soft);border-radius:12px;padding:16px 18px;display:grid;gap:10px;font-size:15px}
+.contrib h2{font-family:inherit;font-size:18px;margin:0}
+.contrib dl{margin:0;display:grid;gap:8px}
+.contrib dt{font-weight:800}
+.contrib dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.contrib a{color:var(--ink)}
+.imgedit{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:start;border-top:1px solid var(--line);padding-top:12px}
+.imgedit img{width:140px;height:auto;border-radius:8px;background:var(--soft)}
+.actionsrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn2{background:var(--card);color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:11px 20px;min-height:46px;font:inherit;font-weight:800;cursor:pointer}
+.btn2.danger{border-color:#b3261e;color:#b3261e}
+@media (prefers-color-scheme:dark){.btn2.danger{border-color:#ff8a80;color:#ff8a80}}
+.preview{border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:20px}
+.preview .story{max-width:none}
+.back{display:inline-block;margin:0 0 10px;color:var(--ink);font-weight:700}
+.fixed{color:var(--slate);font-size:14px}

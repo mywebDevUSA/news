@@ -4,9 +4,14 @@
   "private": true,
   "description": "News about AI in higher education, with tools that are free for .edu accounts first.",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "update": "node scripts/update-news.mjs",
     "preview": "npx --yes serve ."
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
   }
 }

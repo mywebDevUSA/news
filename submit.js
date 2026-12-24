@@ -5,7 +5,7 @@
   if (!form) return;
   const $ = id => document.getElementById(id);
   const status = $("formstatus"), errsum = $("errsum"), btn = $("sendbtn");
-  const MAX_IMG = 5 * 1024 * 1024, TYPES = ["image/jpeg", "image/png", "image/webp"], MIN_BODY = 400;
+  const MAX_IMG = 25 * 1024 * 1024, TYPES = ["image/jpeg", "image/png", "image/webp"], MIN_BODY = 400;
   const DRAFT = "submitDraft";
 
   // ----- show the follow-up box for "Yes" answers -----
@@ -81,7 +81,7 @@
       const file = f[`image${k}`].files[0];
       if (!file) continue;
       if (!TYPES.includes(file.type)) flag(f[`image${k}`], `Image ${k} must be a JPEG, PNG or WebP file.`, errs);
-      else if (file.size > MAX_IMG) flag(f[`image${k}`], `Image ${k} is larger than 5 MB.`, errs);
+      else if (file.size > MAX_IMG) flag(f[`image${k}`], `Image ${k} is larger than 25 MB.`, errs);
       if (!val(`alt${k}`)) flag(f[`alt${k}`], `Describe image ${k} for readers who can't see it.`, errs);
       if (!val(`credit${k}`)) flag(f[`credit${k}`], `Say who took or owns image ${k}.`, errs);
     }
@@ -102,6 +102,35 @@
     if (el) { const focusable = el.matches("input,textarea,select") ? el : el.querySelector("input,textarea,select"); (focusable || el).focus(); }
   });
 
+  // ----- shrink large photos before sending (the server accepts about 6 MB per submission) -----
+  async function shrink(file) {
+    if (!file || !file.size || (file.size <= 1.2 * 1024 * 1024 && file.type !== "image/heic")) return file;
+    try {
+      const bmp = await createImageBitmap(file);
+      const scale = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(bmp.width * scale); c.height = Math.round(bmp.height * scale);
+      const g = c.getContext("2d");
+      g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+      g.drawImage(bmp, 0, 0, c.width, c.height);
+      const blob = await new Promise(res => c.toBlob(res, "image/jpeg", 0.85));
+      return blob ? new File([blob], file.name.replace(/\.[^.]+$/, "") + ".jpg", { type: "image/jpeg" }) : file;
+    } catch (e) { return file; }
+  }
+  async function formWithSmallImages() {
+    const fd = new FormData(form);
+    let total = 0;
+    for (const k of [1, 2, 3]) {
+      const file = fd.get(`image${k}`);
+      if (!file || !file.size) { fd.delete(`image${k}`); continue; }
+      const small = await shrink(file);
+      fd.set(`image${k}`, small, small.name);
+      total += small.size;
+    }
+    if (total > 5.5 * 1024 * 1024) throw Object.assign(new Error("too big"), { tooBig: true });
+    return fd;
+  }
+
   // ----- sending -----
   form.addEventListener("submit", async e => {
     e.preventDefault();
@@ -110,10 +139,11 @@
     btn.disabled = true;
     status.textContent = "Sending your article…";
     try {
-      const r = await fetch("/api/submit", { method: "POST", body: new FormData(form) });
+      const body = await formWithSmallImages();
+      const r = await fetch("/api/submit", { method: "POST", body });
       if ([404, 405, 501].includes(r.status)) throw Object.assign(new Error("not ready"), { notReady: true });
       const data = await r.json().catch(() => ({}));
-      if (!r.ok || !data.ok) throw new Error(data.error || "send failed");
+      if (!r.ok || !data.ok) throw Object.assign(new Error(data.error || "send failed"), { server: data.error || "" });
       try { localStorage.removeItem(DRAFT); } catch (err) {}
       form.outerHTML = `<section class="standards-box" tabindex="-1" id="thanks"><h2>Thank you. Your article was sent.</h2>
         <p>Our editor will fact-check it and may email you with questions at the address you gave. We'll let you know before it's published.</p>
@@ -123,6 +153,8 @@
       btn.disabled = false;
       status.textContent = err.notReady
         ? "Online submissions aren't switched on yet, so nothing was sent. Your draft is saved on this device; please try again soon."
+        : err.tooBig ? "Your images are too large to send together (5 MB in total). Remove one or use smaller files."
+        : err.server ? `Your article wasn't sent. ${err.server} Your draft is saved on this device.`
         : "Something went wrong and your article wasn't sent. Your draft is saved on this device; please try again in a few minutes.";
     }
   });

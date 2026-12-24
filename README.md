@@ -130,7 +130,19 @@ Article text. Link sources like [the survey](https://example.edu/survey). Use ##
 
 Each article page has link-preview tags (title, description, image), structured data for search engines, the byline, publication and "Updated" dates, and a Corrections section at the bottom when there are corrections. New articles from the last two weeks lead their section on the home page with an "Original reporting" label. Site name, address and owner are in `data/site.json`; replace the bracketed placeholders there, in `index.html`'s footer and in `content/pages/`.
 
-The submission form checks every field, keeps a draft on the contributor's device, and posts to `/api/submit`. Until that server part is switched on, it tells contributors that nothing was sent.
+### Submissions and the review page
+
+- **`/submit/`** checks every field, keeps a draft on the contributor's device, shrinks large photos, and posts to **`/api/submit`** (`netlify/functions/submit.mjs`). The function checks everything again, stores the submission and images **privately in Netlify Blobs** (never in this public repo), limits each connection to 5 submissions an hour, ignores bots that fill in a hidden field, and opens a GitHub issue that tags the owner. The issue has a link to the review page but no draft details or email.
+- **`/admin/`** (not indexed by search engines) is the review page, backed by **`/api/admin/*`** (`netlify/functions/admin.mjs`). Sign in with the admin password to see submissions, the contributor's private details (email, sources, conflicts, AI use), edit the article, preview it, and **Publish**, **Don't publish** or **Delete**. Publishing makes one commit to the `dev` branch with the article file and its images; GitHub then builds the pages, and the article is live in about 3 minutes. **Published articles** can be edited there too, with an optional correction note (shown at the bottom of the article) that also sets the Updated date.
+- Submissions that aren't published are deleted automatically after 90 days, as the privacy policy says. Ten wrong passwords in an hour lock the review page for that connection for the rest of the hour.
+
+Settings (Netlify: Project configuration → Environment variables):
+
+| Name | Value |
+|---|---|
+| `ADMIN_PASSWORD` | the review page password |
+| `GITHUB_TOKEN` | a fine-grained GitHub token for this repo with **Contents** and **Issues** set to read and write |
+| `GITHUB_BRANCH` | optional; where articles are published (default `dev`; set `main` when the live site is in use) |
 
 ## Like button and "Trending"
 

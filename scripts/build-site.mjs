@@ -30,7 +30,8 @@ const safeHref = u => (/^(https?:\/\/|mailto:|\/(?!\/)|#)/i.test(u) ? u : "");
 // ---------- front matter (a small YAML subset) ----------
 function parseValue(v) {
   v = v.trim();
-  if (/^".*"$/.test(v) || /^'.*'$/.test(v)) return v.slice(1, -1).replace(/\\"/g, '"');
+  if (/^".*"$/.test(v)) { try { return JSON.parse(v); } catch { return v.slice(1, -1).replace(/\\"/g, '"'); } }
+  if (/^'.*'$/.test(v)) return v.slice(1, -1);
   if (/^\[.*\]$/.test(v)) return v.slice(1, -1).split(",").map(x => parseValue(x)).filter(x => x !== "");
   if (v === "true") return true;
   if (v === "false") return false;
@@ -204,6 +205,7 @@ ${a.updated ? `<meta property="article:modified_time" content="${a.updated}">\n`
   <h1>${esc(a.title)}</h1>
   ${a.summary ? `<p class="dek">${esc(a.summary)}</p>` : ""}
   <p class="byline">${a.byline ? `By <strong>${esc(a.byline)}</strong> · ` : ""}${pub}${upd}</p>
+  ${a.disclosure ? `<p class="disclosure"><strong>Disclosure:</strong> ${esc(a.disclosure)}</p>` : ""}
   ${img}
   <div class="prose">
 ${markdown(a.body)}

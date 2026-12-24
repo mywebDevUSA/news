@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Review submissions | AI in higher education</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/pages.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="sitepage">
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitehead"><div class="wrap">
+  <a class="brand" href="/">AI in higher education</a>
+  <nav aria-label="Review"><a href="#submissions">Submissions</a><a href="#articles">Published articles</a><button type="button" class="linkbtn" id="logout" hidden>Sign out</button></nav>
+</div></header>
+<main id="main" class="wrap">
+  <p id="status" class="adstatus" role="status" aria-live="polite"></p>
+
+  <section id="login" hidden>
+    <h1>Review submissions</h1>
+    <form id="loginForm" class="subform">
+      <div class="field">
+        <label for="pw">Password</label>
+        <input type="password" id="pw" autocomplete="current-password" required>
+      </div>
+      <div class="submitrow"><button type="submit" class="submitbtn">Sign in</button></div>
+    </form>
+  </section>
+
+  <section id="listView" hidden>
+    <h1>Submissions</h1>
+    <p class="lede">New articles waiting for fact-checking. Open one to check it, edit it, and publish or reject it.</p>
+    <div id="subList"></div>
+  </section>
+
+  <section id="subView" hidden></section>
+
+  <section id="artList" hidden>
+    <h1>Published articles</h1>
+    <p class="lede">Edit a published article or add a correction. The article's address never changes.</p>
+    <div id="artItems"></div>
+  </section>
+
+  <section id="artView" hidden></section>
+</main>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

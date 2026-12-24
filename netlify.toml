@@ -1,0 +1,16 @@
+# Netlify settings for collegeainews.
+# The site itself is static files; netlify/functions holds the small server parts:
+#   /api/submit   receives article submissions (submit.mjs)
+#   /api/admin/*  the review page's server side (admin.mjs)
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Keep the review page out of search engines and off other sites.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+    Cache-Control = "no-store"
