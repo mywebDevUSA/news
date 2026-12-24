@@ -1,30 +1,12 @@
 {
- "updatedAt": "2026-12-24T20:42:18.778Z",
+ "updatedAt": "2026-12-24T20:52:35Z",
  "items": [
-  {
-   "id": "from-college-campuses-to-school-classrooms-how-insights-764e2d",
-   "title": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "sourceTitle": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdl8zR1Y4OUpJc1VSbWlxamF3WGRvZVFYSk1OQU5oR0N5T0VxY19ZSDNfeDNyRzNjQ2RPSmVQUVExOWlWQ2VQS0FBckwxNWJLZzkzWXRjaV8xTDQ4RHd4czZzRW4yS1RiMHJOX0VfVjE0VDBpdW53NlVKX0tDSUMxT3BWVjBmQnpPWDJTYWM0M2o2czA0d3RHUjMwS1YwS1BpOURYZW1Vem9OazJJMjQ0MDloQkV0WVV5c1RxdmRoQWJQb1hKYUZDY1Flanc1eUhBYlRVSUJSU3ZUallCa2dYZF9n?oc=5",
-   "sourceUrl": "https://www.bignewsnetwork.com",
-   "addedAt": 1798144938778,
-   "curated": false
-  },
   {
    "id": "ai-in-higher-education-benefits-and-challenges-for-62eae3",
    "title": "AI in Higher Education: Benefits and Challenges for Students",
    "sourceTitle": "AI in Higher Education: Benefits and Challenges for Students",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "Explainers like this shape how **students** think about AI before they reach a classroom. Instructors can use the **benefits-and-risks framing** as a starting point for a class discussion on when AI use helps learning and when it gets in the way.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -35,14 +17,18 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQm41Y2YtcXhPdl9pSGNmTmNyUmd5QjVjeVBDNUlpcjdPTFJrS1lwOVd0VVh6MURWdEYweHQ5c2VuVXlNSV9YTVJPc1J1NjdvdThtVy1nTkljUGVtMkJYMjI2cmFLanFCNXctR1FUSUszYmpCeGYwX3E5MVpsRzJyS3FWRGE2TjlPbkJ2ZS01WkdPR01kMDFHVHhwa1NFUjJHLVdya3h1WHU5a21hM2c?oc=5",
    "sourceUrl": "https://www.universityherald.com",
    "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "student-perspectives",
+    "ai-literacy"
+   ]
   },
   {
    "id": "istanbul-based-think-tank-addresses-role-of-ai-60473c",
-   "title": "Istanbul-based think tank addresses role of AI in higher education | Daily Sabah",
+   "title": "Istanbul-based think tank addresses role of AI in higher education",
    "sourceTitle": "Istanbul-based think tank addresses role of AI in higher education | Daily Sabah",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "**Türkiye** lets each university set its own AI rules under national guidance, so policy debates there matter for faculty and students across a large system. The discussion adds to a growing set of **non-Western perspectives** on how campuses should govern AI.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -53,17 +39,21 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUlfT0JJclJFa05zcEpRdGRiVUY5SHBsbGhrYUsyclR1UDBoNFFveGFOWlVlaWRUVkQyS01mTnQ0Y1hOQU80R191M2hGOFl5LTI4XzlLOFB4NGptbWtyS0JrRlp4bmc3dzRRbHc3N1BJSHZWcEdsN1d6Q0wzQVVFRVE4dWNTaEZ0Yy13emw5RE1hU0J0TVFjWURsNENGTTQzOF9FX2JGVzJubzFQb2VDWdIBtgFBVV95cUxQREllYjFhN0tUUjQ0ZU5GOXlWZjU3eXpEQTF3VUlZekQ5VUlXNzdOOVZsTWJKMGdzNXcycldKb2VxckZGRlhDS3o4Y282YXg0cmJwN3JHam0wS0tFWl94d0NvdjFMelJJX3MtUmlFQXI0TWRVdkxHUkRQajZxcDcydUhncHF4NDVPZGhmcWVGRUVuSGxza21heDNBbmNxVmFPeml2c1E2TEEtNWtEWTYxSzJJRnVSdw?oc=5",
    "sourceUrl": "https://www.dailysabah.com",
    "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "institutional-policy",
+    "ai-ethics"
+   ]
   },
   {
    "id": "empowering-higher-education-faculty-through-generative-ai-a-c48877",
-   "title": "Empowering Higher Education Faculty Through Generative AI: A CDLTR Initiative |",
+   "title": "University of Hyderabad center runs a generative AI initiative for higher-education faculty",
    "sourceTitle": "Empowering Higher Education Faculty Through Generative AI: A CDLTR Initiative |",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "Training for **faculty** is the step many campuses skip while rolling out AI tools to students. The **University of Hyderabad's CDLTR** program is an example of a teaching center building instructors' **generative AI skills** directly.",
    "category": "policy",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-24",
@@ -71,33 +61,19 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUw3dm9QZ2dfal9DVVJlMDVXX1phZllRb3ZEOUdrQmJ1Z1dTaHBrVnltQWFxOF9oaVNodUhNS0RfTmk1WGx4RnlHdXpGa29qejhjeW4tZmhGaTNFQ2h0b2U0WERqVFB3UmNTX3VxQXVXeEs2VVlTOHByb0tfNGxEUzhaT2E5WXlPOG5fbEtrd0tNUEZmWVp3N291ck4zR3lqWndHY253bw?oc=5",
    "sourceUrl": "https://herald.uohyd.ac.in",
    "addedAt": 1798144938778,
-   "curated": false
-  },
-  {
-   "id": "academician-mahul-brahma-explores-impact-of-gen-ai-d67780",
-   "title": "Academician Mahul Brahma Explores Impact Of Gen AI On Higher Education In India And UK",
-   "sourceTitle": "Academician Mahul Brahma Explores Impact Of Gen AI On Higher Education In India And UK",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "Indiablooms",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNem44MkJUR2h1dVZRTU5DOTdJU056MThVcVF4WVpaeVVKdXVoX21DcmtUQ3hvNjdCT3RwbzhzejJuTlNWYmZvYlQ2dlpMRnJiM2JBemhhcW9oZ0hiWENYTlBHb1B6QWN0YmFObWdVNWpDMFFYQi12dldsb28yb05tbTBhcW85R2lWT2hGYVdMVDlzT1MxY1VENkNFcF9vWUJXRXBqUVhNRENOWm96NzVhVE5oa09INWhpalMzOHNURlVqRFpKZlE?oc=5",
-   "sourceUrl": "https://www.indiablooms.com",
-   "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "faculty-development",
+    "ai-literacy"
+   ]
   },
   {
    "id": "hanyang-cyber-university-combines-real-estate-education-with-8a487c",
    "title": "Hanyang Cyber University combines real estate education with AI training",
    "sourceTitle": "Hanyang Cyber University combines real estate education with AI training",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "**Hanyang Cyber University** is folding **AI training** into a professional field, real estate, rather than teaching it as a separate subject. That model of **discipline-specific AI skills** is one many programs are weighing as employers ask graduates to use AI on the job.",
+   "category": "careers",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -107,14 +83,18 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2ZnSGZ2NlpiZmNueFRBaENNUWY1VzRzVzBwcXM2ME1lV2pjclJGX0tfMUM4SHE3N1J0cTVEd1JsODhJNGJpeGpvZkZ1eHRDQmpoVDhWMkloMWtTNXI3dkIxVFkwUEUtMXZJbThsQWxTenptME9DbUpuU0pCa1JmQtIBlAFBVV95cUxNekdZaWc2YkRTQlBPLWQzdTN0c0xEWGgyd3FvRWpPQXVGd2dqWE9HcXI2LUtrc1U4LUl6dTJIbDdsSkY5NUJPRkFMd0J1UlRXRzdlVTNsaEpKOFFjU1I3T2tzVy1tMmNoRTJuZ1E4QjZCcHc5YUtDalJnSXpjbFV0Rlp4MTJVSFZZN2pjWFJDQ29RekVz?oc=5",
    "sourceUrl": "https://biz.chosun.com",
    "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "curriculum",
+    "workforce"
+   ]
   },
   {
    "id": "the-catholic-church-is-moving-on-ai-regulation-cb7a72",
    "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
    "sourceTitle": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
    "summary": "",
-   "whyItMatters": "",
+   "whyItMatters": "**Catholic universities** form one of the largest networks of colleges worldwide, and church teaching on AI can shape their **campus AI policies**, research priorities and ethics courses. Faculty at faith-based institutions may see these principles reflected in new **institutional guidelines**.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -125,43 +105,11 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
    "sourceUrl": "https://www.politico.com",
    "addedAt": 1798144938778,
-   "curated": false
-  },
-  {
-   "id": "gujarat-to-teach-ai-to-5-lakh-students-f9ce05",
-   "title": "Gujarat to Teach AI to 5 Lakh Students, Arts and Commerce Included; First State University Games in January",
-   "sourceTitle": "Gujarat to Teach AI to 5 Lakh Students, Arts and Commerce Included; First State University Games in January",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "Gujarat Samachar",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmFGS1Y3T1RtUl83Q01XMUluU0lHVEpHVnZRWUJZNVh0d0hpQkw0TEJqTTg4UHBLYVdORHpkWC05REc5b01KdmQwRWZ2WWgtaDFlYVh5SWtZSTc1QVhRZnUydlZhMWZsV2dTd29nTWhBeFVKUmlRVTRXUGxSdlplSmlPc1pYLXlOQ0hwVlExdWNwMHR3RjREZU9jRWhwZndkUnkzeFFUYy1HSU1YRTJicmF3SDl3MEhfbE93bWtnVmRFcFhZeTZBQVU3M3R1T3o0SkpCdThvYVRFeFhIU25oZjlsSFpLVEtrN3M5RUY1T05UaWhuWng2MXh3?oc=5",
-   "sourceUrl": "https://english.gujaratsamachar.com",
-   "addedAt": 1798144938778,
-   "curated": false
-  },
-  {
-   "id": "sahmyook-university-develops-ai-based-technology-for-producing-2bcc08",
-   "title": "Sahmyook University Develops AI-Based Technology for Producing Short- and Mid-Form Videos",
-   "sourceTitle": "Sahmyook University Develops AI-Based Technology for Producing Short- and Mid-Form Videos",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BbE1OVjhqb04tT250YlhBenE5cEZFTUN5OWFWMHl5dU9FRVU1RFVaSFpGWExwV1hmY0dTcm1RdGtlWmsyYlY3WHZ3TUphVnk0SWlRbDk3Ukl0dWVibzlad0xOOVU?oc=5",
-   "sourceUrl": "https://www.asiae.co.kr",
-   "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "ai-ethics",
+    "institutional-policy"
+   ]
   },
   {
    "id": "enhancing-undergraduate-nursing-students-digital-feedback-literacy-and-4d400a",
@@ -209,11 +157,11 @@
   },
   {
    "id": "functional-and-cognitive-dependence-on-generative-ai-and-5bab50",
-   "title": "Functional and cognitive dependence on generative AI and academic procrastination among university students: a moderated mediation model of self-regulated learning and academic stress",
+   "title": "Study links dependence on generative AI to academic procrastination among university students",
    "sourceTitle": "Functional and cognitive dependence on generative AI and academic procrastination among university students: a moderated mediation model of self-regulated learning and academic stress",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "The study separates using AI to finish tasks from **relying on it to think**, and ties that dependence to **procrastination**, with **self-regulated learning** and stress as moderators. Instructors can use findings like these to design assignments that build **student self-management** rather than shortcutting it.",
+   "category": "research",
    "freeEdu": false,
    "forInstructors": false,
    "offer": "",
@@ -223,43 +171,11 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ndEh0YzczblI1azEzWlVJQ3p5Mi1VZXF1Y2dMTWpGMC1EV2VpN181aTRDYlNyRXRwR2ZNM3o5RkM5aWw1MDZhQ01pakliM3ppR2dPWXdRTHdXYy1JRWM1amJ1UTd2OEtMeU9Od2FabXE?oc=5",
    "sourceUrl": "https://www.frontiersin.org",
    "addedAt": 1798144938778,
-   "curated": false
-  },
-  {
-   "id": "students-outraged-after-stanford-university-uses-ai-to-7f53a0",
-   "title": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "sourceTitle": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1hoemxIUTYzckY1Yy1zYzRoZ19ia19Pem14dmVpanpxbVJpSk5ZQkpzUGxXN0VCV3JVelZNc0tuTXg4aW1WSGtnbHVSTWtFdDdxOURnOTE2cXc0SFFNTzB0M1gyQzV5RmtlMEtvVFlPcHVpVmZad3pmN29UdGIxZlRKclNmTEhIemUwai1rMXM0U0J6eW5xR0p3elJ0YWQx0gGmAUFVX3lxTE8yQzgySngxdG81TURBNXptcUxiQm8wa0Qzcl9tWEQtc0wyVWRXcWdodWZlemlJOGFNUkI3M3dOVG5HNTNQbWNEamNuem1VbktxMk1iYTdXRmktclJUU0Q3U3lDWmhkUkVEdWVuRVJULUxtYXlhSEFZXzdQN1BZRVVaV01TQXJuRk9Fcms5RmlOc0txLUdSU0U3LW5tQmVBLVZJc0c5WGc?oc=5",
-   "sourceUrl": "https://abcnews.com",
-   "addedAt": 1798144938778,
-   "curated": false
-  },
-  {
-   "id": "university-of-seoul-researchers-develop-ai-technology-to-7a9a03",
-   "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "sourceTitle": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYi14WlNhOUppTUdTd0dfNC1GZmdyY0g0ZDlCQzhpaGg4cmVvcVY0RzhpcWFOdTF2T3VkLTJRZTlkNWlsTzlHaHc2NXhqOC1NMmx0c2t1cFNPdUpQQjZVYUhuaUFWV29JcFpDNFRRZTRIVnd5eE5QX2k0eHRsRHkwS1RiRFp6TkhHVlBKNGQ5ZGRsRkRvRm8wbUk5b25mZEVPVXhBcGl4WlBqRFVVQUU1dmVmS2RyVDRILWw5ckUwM0d6bHpWUERPQ0JSQndEVDhxV2tlWmphOVl3VGNrby00STBwVUdscmxxbDZ4Z0R0QzN0eTVseEQwRDV5ZTNEalJN0gHoAUFVX3lxTFBnSkxvaVdIOEN1ZmpEVTBhRmdzcFlFRGFfNlV2RFZRMUNUX0UxMmk3c18xdDhlZWpVRXVORTRCT2E3Ym9aMndmWnFWaE5NaTBKaTdDaGVBVldqUFRtam1ESTZOMDlEdTNrZkRzaGhTWmczWHZ1bEd3dktzVFF0aHBqcVNkLXVWU3c3YlM0ZF9ueEY5VWxjYnZHNHdFUC1OYUI0NkJiazdrODNOR0lXV2FZVk95VHBhcTlrNUlWVlJWR3pyOFlnTFRfWmJ4Ym5Tb0Q5WFpkUTVNUkc2LUtuUXdITjJZcFF1RjQ?oc=5",
-   "sourceUrl": "https://www.koreatimes.co.kr",
-   "addedAt": 1798144938778,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "research",
+    "student-perspectives"
+   ]
   },
   {
    "id": "uh-mit-ai-courses",
@@ -715,7 +631,15 @@
      "title": "Gujarat AI mission to train five lakh college students",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZjdCV2llcWhNV3hsQm9PWUJSQ2IxMGVZY3Ytb2hmeS1IbjFWa1FrZjZtY2Zrb0ZpY3JqanZDRTFiSTNwdEx3dnBfNDZtTkxlaDdNMEozUzNDWW5DOEc2S0VxTFZCOXMzaEdlRmZFeUxfZHdyZUpubFNZUHFXWlZlMGxhNzVEUTRTUWRmZnpONl9Bb0ZITzdPVGtHNDVaaEpPeFUzV2p4VVRSVXBJZlhBNlBBbS1sQlYweURrSDJpZVZkdXkza0RDXy1Jc9IB0AFBVV95cUxNWTdlVGZ1TERSbWJKV2l4dlFpcnNPQWczbnlpUHBqY1Zpa1h6bnVKVkFGOFF6MjVmcFpGMXFDUFlVOWczZ3ZELTF4Ym05bURlR2t3ZktRZWZCVjhxdllvRVNTTTIycEJodUYzX25MUEVwbFZEQy1vWnRzUm1HYkhMZVRlN2FSdFNQcFhlaDFnUHc5UjZ1LVNkVnJjYjY1SEtuX3pOb1hYR0lvVUVtQlJ1SU5ldzJGWVM4WHZxcGpZekVqMWVlQWRmeGtPSHVmZkkz?oc=5",
      "source": "The Times of India"
+    },
+    {
+     "title": "Gujarat to Teach AI to 5 Lakh Students, Arts and Commerce Included; First State University Games in January",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmFGS1Y3T1RtUl83Q01XMUluU0lHVEpHVnZRWUJZNVh0d0hpQkw0TEJqTTg4UHBLYVdORHpkWC05REc5b01KdmQwRWZ2WWgtaDFlYVh5SWtZSTc1QVhRZnUydlZhMWZsV2dTd29nTWhBeFVKUmlRVTRXUGxSdlplSmlPc1pYLXlOQ0hwVlExdWNwMHR3RjREZU9jRWhwZndkUnkzeFFUYy1HSU1YRTJicmF3SDl3MEhfbE93bWtnVmRFcFhZeTZBQVU3M3R1T3o0SkpCdThvYVRFeFhIU25oZjlsSFpLVEtrN3M5RUY1T05UaWhuWng2MXh3?oc=5",
+     "source": "Gujarat Samachar"
     }
+   ],
+   "mergedIds": [
+    "gujarat-to-teach-ai-to-5-lakh-students-f9ce05"
    ]
   },
   {
@@ -1279,7 +1203,7 @@
   {
    "id": "controversial-decision-by-a-sydney-university-to-allow-df0940",
    "title": "Western Sydney University allows AI in grading for all assignment types",
-   "summary": "**Western Sydney University** in Australia now permits AI to help **grade every kind of assignment**, while saying academic staff remain responsible for **final grades and feedback**. The **National Tertiary Education Union** warned against work that is both produced and graded by AI.",
+   "summary": "**Western Sydney University** in Australia now permits AI to help **grade every kind of assignment**, while saying academic staff remain responsible for **final grades and feedback**. The **National Tertiary Education Union** warned against work that is both produced and graded by AI. Other Australian universities are split: **Monash** and the **University of Melbourne** let staff use AI in grading, while the **University of Sydney** and **Charles Sturt** have banned it, and the **University of Newcastle** requires students to be told and lets them **opt out**.",
    "category": "policy",
    "freeEdu": false,
    "offer": "",
@@ -1839,12 +1763,16 @@
  ],
  "intro": {
   "date": "2026-12-24",
-  "publishedAt": "2026-12-24T06:45:56Z",
-  "title": "Free Google AI offers near their Dec. 31 deadline as two campus breaches expose student IDs",
+  "publishedAt": "2026-12-24T20:52:35Z",
+  "title": "Gujarat makes AI a first-year requirement as Australian universities split over AI grading",
   "paragraphs": [
    {
-    "text": "University students in **Egypt** and **Singapore** have until **Dec. 31** to claim **12 months of Google AI Plus at no cost**; Egypt's program with Google aims to reach **one million students**, while Singapore's offer needs a payment method and renews at S$6.98 a month unless canceled. In the U.S., the **University of Virginia** opens **ChatGPT Edu** to all students, faculty and staff on **Jan. 5**. The **University of Hawaiʻi** and **MIT** will also start four AI courses in January, each built around a project for a local employer, including a **tuition-free** certificate at Kapiʻolani Community College.",
+    "text": "In **India**, the state of **Gujarat** has made an **eight-hour AI foundation course** compulsory for first-year college students in every discipline starting in the **2027-28** academic year, aiming to reach **500,000 students** through a pool of **2,500 to 3,000 trained faculty**. Students in **Egypt** and **Singapore** have one week left, until **Dec. 31**, to claim a **free year of Google AI Plus**; Singapore's offer requires a payment method and renews at S$6.98 a month unless canceled.",
     "sources": [
+     {
+      "name": "Open Magazine",
+      "url": "https://openthemagazine.com/india/gujarat-makes-ai-compulsory-for-college-students-should-the-rest-of-india-follow"
+     },
      {
       "name": "Ahram Online",
       "url": "https://english.ahram.org.eg/News/578797.aspx"
@@ -1852,44 +1780,32 @@
      {
       "name": "HardwareZone Singapore",
       "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026"
-     },
-     {
-      "name": "C-VILLE Weekly",
-      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
-     },
-     {
-      "name": "University of Hawaiʻi News",
-      "url": "https://www.hawaii.edu/news/2026/12/23/uh-mit-ai-courses/"
      }
     ]
    },
    {
-    "text": "For institutions, campus security is the worry heading into the break. In **South Korea**, an intruder spent about seven hours inside **Kyung Hee University's** portal on **Dec. 11**, exposing **resident and alien registration numbers** of students, graduates and international students; News1 reports the university suspects AI-assisted hacking. In **Canada**, **McMaster University** says grades, addresses and **Social Insurance Numbers** of more than 1,000 current and former students were stolen, and it is offering **24 months of credit monitoring**.",
+    "text": "For institutions, **Australia** is divided over whether AI should help grade student work. **Western Sydney University** now allows AI-assisted grading for **every type of assignment**, with staff responsible for final grades, and **Monash** and the **University of Melbourne** also let staff use it. The **University of Sydney** and **Charles Sturt University** have banned AI in grading, while the **University of Newcastle** tells students when AI will grade their work and lets them **opt out**.",
     "sources": [
      {
-      "name": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900273"
+      "name": "The Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
      },
      {
-      "name": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/society/2026/12/18/kyung-hee-university-portal-breach-exposes-resident"
-     },
-     {
-      "name": "MobileSyrup",
-      "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more"
+      "name": "NewsBeep Australia",
+      "url": "https://www.newsbeep.com/au/1005438/"
      }
     ]
    },
    {
-    "text": "For students heading into the workforce, the evidence is mixed. A study by MIT and Microsoft economists of more than **5,000 multinational companies** found that adopting **AI coding tools** cut hiring for technical roles by **29%**, mostly entry-level coding jobs, without raising layoffs. A fall survey of **3,510 U.S. employers** by the **Strada Education Foundation** found more of them saying AI is increasing entry-level hiring than reducing it, though **44%** reported more applications per opening than in 2025, much of it driven by candidates using AI.",
+    "text": "For students heading into the workforce, campus placement offices in **India** are feeling the shift. College representatives told **Reuters** that IT firms cut campus hiring by **10% to 20%** in Chennai, Pune and Jaipur and by **up to 50%** in Bhopal, while some employers now ask graduates to sign **employment bonds of three to five years**. In the U.S., a **Census Bureau** study found that graduates in the most AI-exposed majors, such as finance and computer science, have had more trouble finding work and **earned less** since ChatGPT's release.",
     "sources": [
      {
-      "name": "Techstrong.ai",
-      "url": "https://techstrong.ai/articles/ai-begins-to-slow-entry-level-hiring-convincing-once-skeptical-economists/"
+      "name": "Reuters (via Daily Sabah)",
+      "url": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
      },
      {
-      "name": "Strada Education Foundation",
-      "url": "https://www.strada.org/stories/entry-level-hiring-in-the-ai-era-from-ai-agents-to-a-shifting-career-ladder"
+      "name": "Quartz",
+      "url": "https://qz.com/economists-ai-slower-entry-level-hiring-studies-122126"
      }
     ]
    }
