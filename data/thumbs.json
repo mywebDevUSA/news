@@ -13,13 +13,6 @@
   "wide": true,
   "wideChecked": "ai-entry-level-hiring-studies.webp:2"
  },
- "ai-guidance-matrix": {
-  "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-24",
-  "reason": "looks like a logo or default image",
-  "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2025-07/GettyImages-1693348762.jpg?itok=BawWElxd"
- },
  "ai-is-changing-life-on-college-campuses-adding-79d1ae": {
   "file": null,
   "tries": 2,
@@ -140,13 +133,6 @@
   "wide": true,
   "wideChecked": "ibadan-breach-claim.webp:2"
  },
- "indiana-grants": {
-  "file": null,
-  "tries": 3,
-  "checkedAt": "2026-12-24",
-  "reason": "looks like a logo or default image",
-  "src": "https://www.insidehighered.com/sites/default/files/styles/large/public/2024-07/asu-resize.jpg?itok=y5WUGo2o"
- },
  "ireland-funding-ai-priorities": {
   "file": "ireland-funding-ai-priorities.webp",
   "src": "https://www.irishtimes.com/resizer/v2/BXXH3VZRLBHSVK3J2FYPVVETCY.jpg?smart=true&auth=9cfd44ecb75e8705bb180ffe084cbefaf97b7305e5e134fae75db27770f53a54&width=1200&height=630",
@@ -159,9 +145,9 @@
   "file": "korea-free-ai.webp",
   "src": "https://image.koreajoongangdaily.com/13007908.jpg?imageId=13007908&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
   "credit": "Korea JoongAng Daily",
-  "wideTrusted": true,
   "wide": true,
-  "wideChecked": "korea-free-ai.webp:2"
+  "wideChecked": "korea-free-ai.webp:2",
+  "goneSince": "2026-12-24"
  },
  "lahore-aimpact-summit": {
   "file": null,
@@ -185,7 +171,8 @@
   "wideWhy": [
    "too much text (19 words)"
   ],
-  "wideChecked": "ms-study-learn-higher-ed.webp:2"
+  "wideChecked": "ms-study-learn-higher-ed.webp:2",
+  "goneSince": "2026-12-24"
  },
  "notre-dame-to-redesign-courses-across-its-colleges-eb695e": {
   "file": "notre-dame-to-redesign-courses-across-its-colleges-eb695e.webp",
@@ -193,13 +180,6 @@
   "credit": "EdTech Innovation Hub",
   "wide": true,
   "wideChecked": "notre-dame-to-redesign-courses-across-its-colleges-eb695e.webp:2"
- },
- "professor-ai-tools-guide": {
-  "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-24",
-  "reason": "looks like a graphic, not a photo",
-  "src": "https://whataboutai.com/ai-tools/college-professor/opengraph-image?6e8fa38d3ed6870f"
  },
  "professor-duped-by-ai-agent-criticizes-college-degree-44d270": {
   "file": "professor-duped-by-ai-agent-criticizes-college-degree-44d270.webp",
@@ -233,7 +213,8 @@
   "src": "https://stanforddaily.com/wp-content/uploads/2026/12/20260123-CoDA-1.jpg",
   "credit": "The Stanford Daily",
   "wide": true,
-  "wideChecked": "stanford-three-tools.webp:2"
+  "wideChecked": "stanford-three-tools.webp:2",
+  "goneSince": "2026-12-24"
  },
  "suny-expectations": {
   "file": null,
@@ -262,12 +243,6 @@
   "credit": "NL Times",
   "wide": true,
   "wideChecked": "tu-delft-hack.webp:2"
- },
- "uc-chatgpt-edu": {
-  "file": null,
-  "tries": 2,
-  "checkedAt": "2026-12-24",
-  "reason": "page not reachable"
  },
  "uh-mit-ai-courses": {
   "file": "uh-mit-ai-courses.webp",

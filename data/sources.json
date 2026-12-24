@@ -20,6 +20,14 @@
   "name": "Associated Press (via KTAR)",
   "favicon": "apnews.com.png"
  },
+ "asiae.co.kr": {
+  "name": "아시아경제",
+  "favicon": "asiae.co.kr.png"
+ },
+ "bignewsnetwork.com": {
+  "name": "Big News Network.com",
+  "favicon": "bignewsnetwork.com.png"
+ },
  "biz.chosun.com": {
   "name": "Chosunbiz",
   "favicon": "biz.chosun.com.png"
@@ -96,6 +104,10 @@
   "favicon": "english.ahram.org.eg.png",
   "checkedAt": "2026-12-22"
  },
+ "english.gujaratsamachar.com": {
+  "name": "Gujarat Samachar",
+  "favicon": "english.gujaratsamachar.com.png"
+ },
  "english.newstrack.com": {
   "name": "Newstrack English",
   "favicon": "english.newstrack.com.png"
@@ -116,6 +128,10 @@
   "name": "ForkLog",
   "favicon": "forklog.com.png"
  },
+ "frontiersin.org": {
+  "name": "Frontiers",
+  "favicon": "frontiersin.org.png"
+ },
  "gizmodo.com": {
   "name": "Gizmodo",
   "favicon": "gizmodo.com.png"
@@ -135,6 +151,15 @@
  "hawaii.edu": {
   "name": "University of Hawaiʻi News",
   "favicon": "hawaii.edu.png"
+ },
+ "herald.uohyd.ac.in": {
+  "name": "UoH Herald",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-24"
+ },
+ "indiablooms.com": {
+  "name": "Indiablooms",
+  "favicon": "indiablooms.com.png"
  },
  "indianexpress.com": {
   "name": "The Indian Express",
@@ -229,6 +254,11 @@
   "name": "PM Parrot",
   "favicon": "fallback",
   "checkedAt": "2026-12-23"
+ },
+ "politico.com": {
+  "name": "Politico",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-24"
  },
  "qz.com": {
   "name": "Quartz",
