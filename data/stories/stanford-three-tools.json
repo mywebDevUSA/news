@@ -1,0 +1,23 @@
+{
+ "id": "stanford-three-tools",
+ "title": "Stanford gives everyone on campus free ChatGPT Edu, Gemini and Claude",
+ "summary": "**Stanford** faculty, students and staff can use **ChatGPT Edu, Gemini and Claude** at no cost **through summer 2027**. About **15,000 students** have tried them so far, though some on campus question the deals.",
+ "whyItMatters": "Offering **three major AI tools** at once lets faculty pick the one that fits their discipline instead of worrying about personal accounts. It also means students in the same course may use different tools, so **assignments and AI policies** need to work regardless of which one they choose.",
+ "category": "tools",
+ "freeEdu": true,
+ "forInstructors": false,
+ "offer": "Free for **Stanford** accounts through **summer 2027**",
+ "tools": [
+  "ChatGPT Edu",
+  "Gemini Enterprise",
+  "Claude"
+ ],
+ "tags": [
+  "institutional-policy",
+  "ai-literacy"
+ ],
+ "date": "2026-12-03",
+ "source": "The Stanford Daily",
+ "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships/",
+ "curated": true
+}

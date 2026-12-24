@@ -1,0 +1,21 @@
+{
+ "id": "canvas-release-2026-12-19",
+ "title": "Canvas adds practice quizzes and makes Enhanced Rubrics the only rubric option",
+ "summary": "Instructure's Canvas release of **Dec. 19** adds a **Practice Quiz** type in New Quizzes that gives scores and feedback without counting toward grades, plus bulk download of file-upload answers; both must be switched on by the institution. **Enhanced Rubrics** replaces classic rubrics, and Canvas's native **Portfolio tool shuts down on Dec. 30**.",
+ "whyItMatters": "**Low-stakes practice quizzes** are an easy way to give students feedback before exams, if your campus turns the feature on. Instructors who still use **Canvas Portfolio** should save that content **before Dec. 30**, and anyone used to classic rubrics will see a new interface next term.",
+ "category": "tools",
+ "freeEdu": false,
+ "forInstructors": true,
+ "tools": [
+  "Canvas"
+ ],
+ "tags": [
+  "grading",
+  "course-design",
+  "exam-design"
+ ],
+ "date": "2026-12-19",
+ "source": "Instructure Community",
+ "url": "https://community.instructure.com/en/instructure/discussion/667859/canvas-release-notes-2026-12-19",
+ "curated": true
+}

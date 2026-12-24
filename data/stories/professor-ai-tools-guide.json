@@ -1,0 +1,23 @@
+{
+ "id": "professor-ai-tools-guide",
+ "title": "Guide: AI tools for professors, checked against vendor pages",
+ "summary": "An updated guide covers AI options for college faculty, including **IgniteAI in Canvas**, **D2L Lumi**, **Gradescope** and **Packback**, listing what each vendor says its tool does and its published price as of Dec. 7.",
+ "whyItMatters": "Comparing tools by **what they do and cost** helps faculty choose without relying on marketing. **Check with your campus first**, since many institutions already license some of these.",
+ "category": "tools",
+ "freeEdu": false,
+ "forInstructors": true,
+ "tools": [
+  "IgniteAI",
+  "Canvas",
+  "Gradescope"
+ ],
+ "tags": [
+  "course-design",
+  "grading",
+  "faculty-development"
+ ],
+ "date": "2026-12-07",
+ "source": "What About AI",
+ "url": "https://whataboutai.com/ai-tools/college-professor",
+ "curated": true
+}

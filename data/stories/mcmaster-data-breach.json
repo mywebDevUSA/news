@@ -1,0 +1,20 @@
+{
+ "id": "mcmaster-data-breach",
+ "title": "McMaster University data breach exposes grades, addresses and Social Insurance Numbers",
+ "sourceTitle": "McMaster University data breach exposes addresses, SINs, more",
+ "summary": "**McMaster University** in **Canada** says personal data of **more than 1,000** current and former students, including grades, home addresses and **Social Insurance Numbers**, was stolen in an incident it learned of on **Nov. 27**. The university has involved police and a cybersecurity firm and will offer affected people **24 months of credit monitoring**.",
+ "whyItMatters": "Student records combine **grades, contact details and national ID numbers**, which makes them valuable to criminals. Affected students and alumni should watch for **phishing** and turn on **multi-factor authentication**, and other institutions can use the case to review how they store old student records.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [],
+ "tags": [
+  "data-security",
+  "student-privacy"
+ ],
+ "date": "2026-12-23",
+ "source": "MobileSyrup",
+ "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more",
+ "sourceUrl": "https://mobilesyrup.com",
+ "curated": true
+}

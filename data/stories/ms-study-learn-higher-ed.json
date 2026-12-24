@@ -1,0 +1,20 @@
+{
+ "id": "ms-study-learn-higher-ed",
+ "title": "Copilot now opens in its Study and Learn tutor for college students",
+ "summary": "**Microsoft** is making the **Study and Learn** tutoring agent the default in **Copilot Chat** for higher-education tenants. Students can dismiss it, and **campus admins can turn it off or lock it on**.",
+ "whyItMatters": "Making a **tutoring mode the default** nudges students toward **guided help instead of instant answers**, which many instructors prefer. Faculty should know that **campus IT decides** whether it's on, off or locked.",
+ "category": "tools",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [
+  "Microsoft Copilot",
+  "Study and Learn"
+ ],
+ "tags": [
+  "ai-tutoring"
+ ],
+ "date": "2026-12-04",
+ "source": "Microsoft 365 Message Center",
+ "url": "https://mc.merill.net/message/MC1579695",
+ "curated": true
+}

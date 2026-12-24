@@ -1,0 +1,22 @@
+{
+ "id": "stanford-dec-updates",
+ "title": "Stanford's campus AI tools get December model updates",
+ "summary": "**Stanford** University IT lists what's new across **ChatGPT Edu, Gemini Enterprise and Claude for Education**, including newer models now in the pickers.",
+ "whyItMatters": "**Model updates** can change how campus AI tools behave in the middle of a course. Instructors who built assignments around a particular tool should **recheck their prompts and examples** when the models change.",
+ "category": "tools",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [
+  "ChatGPT Edu",
+  "Gemini Enterprise",
+  "Claude for Education"
+ ],
+ "tags": [
+  "institutional-policy",
+  "faculty-development"
+ ],
+ "date": "2026-12-15",
+ "source": "Stanford University IT",
+ "url": "https://uit.stanford.edu/news/stanford-ai-tools-december-2026-platform-updates",
+ "curated": true
+}

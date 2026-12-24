@@ -1,0 +1,17 @@
+{
+ "id": "trinity-cyberattack",
+ "title": "Cyberattack disrupts Trinity College Dublin systems during exams",
+ "summary": "**Trinity College Dublin** took some systems offline after an external **cybersecurity incident** over the weekend of **Dec. 12–13**. The university says the incident was contained, though a small number of **computer-based exams** were affected.",
+ "whyItMatters": "**Exam season** is when campuses can least afford downtime. Incidents like this test whether instructors have **backup plans for online exams** and course materials, and they show why **student and staff accounts** are prime targets.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [],
+ "tags": [
+  "data-security"
+ ],
+ "date": "2026-12-14",
+ "source": "Silicon Republic",
+ "url": "https://www.siliconrepublic.com/enterprise/trinity-college-dublin-impacted-cyber-incident-system-disruption",
+ "curated": true
+}

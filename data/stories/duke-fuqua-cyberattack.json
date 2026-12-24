@@ -1,0 +1,19 @@
+{
+ "id": "duke-fuqua-cyberattack",
+ "title": "Duke limits access to business school sites after a weekend cyberattack",
+ "sourceTitle": "Duke University online services down amid cyber attack",
+ "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**.",
+ "whyItMatters": "Two major U.S. research universities were hit within days of each other during the **holiday period**, when campus IT staffing is thin. Faculty and students should expect **VPN-only access** and tighter logins, and should keep copies of course materials outside a single campus system before the **new term**.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [],
+ "tags": [
+  "data-security",
+  "institutional-policy"
+ ],
+ "date": "2026-12-21",
+ "source": "WRAL",
+ "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/",
+ "curated": true
+}

@@ -1,0 +1,22 @@
+{
+ "id": "uva-chatgpt-edu",
+ "title": "UVA opens ChatGPT Edu to all students, faculty and staff on Jan. 5",
+ "sourceTitle": "UVA to offer free ChatGPT access to students, faculty and staff",
+ "summary": "The **University of Virginia** is adding chatbots, **agents and coding tools** for everyone and says vendors **can't train on its users' prompts or files**. Some on campus worry it's arriving with little training.",
+ "whyItMatters": "**Campus-wide access** arriving at the start of a semester means instructors need to decide how **ChatGPT Edu** fits their courses before students start using it. The **data protections** matter too: faculty can work with an approved tool instead of consumer apps when student work is involved.",
+ "category": "tools",
+ "freeEdu": true,
+ "forInstructors": true,
+ "offer": "Free for **UVA** accounts starting **Jan. 5**",
+ "tools": [
+  "ChatGPT Edu"
+ ],
+ "tags": [
+  "institutional-policy",
+  "student-privacy"
+ ],
+ "date": "2026-12-16",
+ "source": "C-VILLE Weekly",
+ "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access",
+ "curated": true
+}

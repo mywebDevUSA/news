@@ -86,6 +86,9 @@ export function merge(keep, drop) {
   const seen = keep.alsoSeen || (keep.alsoSeen = []);
   for (const c of [{ title: drop.sourceTitle || drop.title, url: drop.url, source: drop.source }, ...(drop.alsoSeen || [])])
     if (!seen.some(s => s.url === c.url)) seen.push(c);
+  // Remember the dropped story's id, so links to it (shares, embeds) can lead to the kept one.
+  const ids = keep.mergedIds || (keep.mergedIds = []);
+  for (const x of [drop.id, ...(drop.mergedIds || [])]) if (x && x !== keep.id && !ids.includes(x)) ids.push(x);
   if (drop.freeEdu && !keep.freeEdu) keep.freeEdu = true;
   if (drop.forInstructors && !keep.forInstructors) keep.forInstructors = true;
   for (const t of drop.tools || []) if (!(keep.tools || (keep.tools = [])).includes(t)) keep.tools.push(t);
