@@ -109,7 +109,7 @@
     const t = thumbs[i.id];
     if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${String(t.credit || src.name).replace(/\s*\(via [^)]*\)\s*$/i, "")}` }; // no "(via …)" on the image
     const il = pickedIllustration.get(i.id);
-    return il ? { src: `assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}`, credit: "Illustration" } : null;
+    return il ? { src: `assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}`, credit: "Image: Campus AI News" } : null;
   }
   // Images in the first row on screen load right away; the rest wait until they're near the screen.
   let eagerIds = new Set();
