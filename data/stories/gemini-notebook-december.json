@@ -1,0 +1,21 @@
+{
+ "id": "gemini-notebook-december",
+ "title": "Gemini Notebook (formerly NotebookLM) adds new features for December",
+ "summary": "Recent updates include **Immersive Audio Overviews** in beta, newer Gemini models in chat with a **switch to turn off web search**, and a comic-style output in the Studio panel, according to an independent changelog.",
+ "whyItMatters": "Instructors like **Gemini Notebook** because it answers from the materials they upload. The new option to **turn off web search** matters for teaching: it keeps answers grounded in **course readings** rather than the open web.",
+ "category": "tools",
+ "freeEdu": false,
+ "forInstructors": true,
+ "tools": [
+  "Gemini Notebook",
+  "NotebookLM"
+ ],
+ "tags": [
+  "ai-tutoring",
+  "course-design"
+ ],
+ "date": "2026-12-17",
+ "source": "NotebookTools",
+ "url": "https://www.notebooktools.com/blog/notebooklm-updates",
+ "curated": true
+}

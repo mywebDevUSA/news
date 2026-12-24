@@ -1,0 +1,22 @@
+{
+ "id": "google-ai-pro-students",
+ "title": "Last call: a free year of Google AI Pro for US college students",
+ "summary": "Eligible **US college students 18 and older** get **12 months of Google AI Pro**, normally **$19.99 a month**, including higher Gemini limits and extra storage. Students verify enrollment with SheerID and **must add a payment method**. The plan renews at full price unless canceled.",
+ "whyItMatters": "With the **Dec. 31 deadline** days away, this is the most time-sensitive free offer on the list. Instructors can expect more students to arrive in spring with **Gemini and Gemini Notebook** at hand, which is worth reflecting in course AI policies. Students should know it **renews at $19.99 a month** unless they cancel.",
+ "category": "tools",
+ "freeEdu": true,
+ "forInstructors": false,
+ "offer": "Free for **12 months** · redeem by **Dec. 31, 2026**",
+ "tools": [
+  "Google AI Pro",
+  "Gemini"
+ ],
+ "tags": [
+  "ai-literacy",
+  "ai-tutoring"
+ ],
+ "date": "2026-08-19",
+ "source": "Google",
+ "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+ "curated": true
+}

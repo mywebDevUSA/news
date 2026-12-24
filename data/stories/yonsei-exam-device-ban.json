@@ -1,0 +1,19 @@
+{
+ "id": "yonsei-exam-device-ban",
+ "title": "Yonsei bans smart glasses and other devices in exams after a suspicious score drop",
+ "sourceTitle": "Yonsei Students Who Topped Midterms Finish Last Under Tighter Exam Watch",
+ "summary": "Two students who topped a **Yonsei University** engineering midterm tied for last on the final under **tighter proctoring**; the article says no AI cheating has been confirmed. Yonsei has banned **smart glasses, smartwatches, wireless earphones** and other unapproved devices in exams, and allows generative AI only where instructors approve it.",
+ "whyItMatters": "Wearable devices make **AI cheating** harder to spot, and **South Korean** universities are responding with **device bans** and in-person exams. Instructors anywhere can review whether their exam rules cover **smart glasses and earbuds**.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": true,
+ "tools": [],
+ "tags": [
+  "academic-integrity",
+  "exam-design"
+ ],
+ "date": "2026-12-21",
+ "source": "Seoul Economic Daily",
+ "url": "https://en.sedaily.com/society/2026/12/21/yonsei-students-who-topped-midterms-finish-last-under",
+ "curated": true
+}

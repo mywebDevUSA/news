@@ -1,0 +1,20 @@
+{
+ "id": "ibadan-breach-claim",
+ "title": "University of Ibadan investigates claims that hackers took student data",
+ "sourceTitle": "Alleged Data Breach: UI Investigates, Urges Students To...",
+ "summary": "**Nigeria's University of Ibadan** says its ICT team is investigating social media claims that hackers accessed its **admissions portal** and are holding student data for ransom, but it has **no confirmation** that any data was taken. It urged students to **change their passwords**, ignore payment demands and watch for **phishing** messages.",
+ "whyItMatters": "Claims of a breach can be used for **phishing and extortion** even before anything is confirmed. Students and staff should treat unexpected requests for **logins or payments** with suspicion and rely only on official university channels.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [],
+ "tags": [
+  "data-security",
+  "student-privacy"
+ ],
+ "date": "2026-12-20",
+ "source": "PM Parrot",
+ "url": "https://pmparrotng.com/2026/12/20/alleged-data-breach-ui-investigates/",
+ "sourceUrl": "https://pmparrotng.com",
+ "curated": true
+}

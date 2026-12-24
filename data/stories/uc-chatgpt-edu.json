@@ -1,0 +1,22 @@
+{
+ "id": "uc-chatgpt-edu",
+ "title": "All 10 UC campuses get free ChatGPT Edu and Codex",
+ "summary": "A one-year, **$1.2 million** agreement covers **University of California** students, faculty and staff from **December 2026 to December 2027**, with AI literacy workshops included. **Faculty leaders say they weren't consulted** enough.",
+ "whyItMatters": "One of the largest public university systems is **standardizing on a single AI provider**. For students it **removes a cost barrier**. For faculty, the pushback over consultation shows why **a voice in governance** and course-level choices still matters.",
+ "category": "tools",
+ "freeEdu": true,
+ "forInstructors": false,
+ "offer": "Free for **UC** accounts through **Dec. 2027**",
+ "tools": [
+  "ChatGPT Edu",
+  "Codex"
+ ],
+ "tags": [
+  "institutional-policy",
+  "ai-literacy"
+ ],
+ "date": "2026-11-23",
+ "source": "The Daily Californian",
+ "url": "https://www.dailycal.org/news/uc/uc-expands-1-2m-partnership-with-openai-offers-free-chatgpt-edu-to-students-and-staff/article_7d319690-0e8d-41b1-ba72-ec3669fb3a1d.html",
+ "curated": true
+}

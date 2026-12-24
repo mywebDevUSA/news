@@ -1,0 +1,18 @@
+{
+ "id": "tu-delft-hack",
+ "title": "TU Delft says hackers stole research data and suspects a state actor",
+ "summary": "**TU Delft** in the Netherlands says hackers it believes worked for a **foreign state** stole **research data** from one of its labs in October; it told staff on **Dec. 17**, having held the news back for security reasons. Servers, accounts and labs were shut down and the incident was reported to the authorities.",
+ "whyItMatters": "**Research data** is valuable, which makes universities attractive targets. Faculty on sensitive or **grant-funded projects** should know their institution's **data-security rules**, especially before uploading research material into AI tools.",
+ "category": "policy",
+ "freeEdu": false,
+ "forInstructors": false,
+ "tools": [],
+ "tags": [
+  "data-security",
+  "research"
+ ],
+ "date": "2026-12-18",
+ "source": "NL Times",
+ "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor",
+ "curated": true
+}
