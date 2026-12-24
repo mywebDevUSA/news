@@ -3,9 +3,18 @@
   "name": "WVIR",
   "favicon": "29news.com.png"
  },
+ "abcnews.com": {
+  "name": "ABC News - Breaking News, Latest News and Videos",
+  "favicon": "abcnews.com.png"
+ },
  "analyticsinsight.net": {
   "name": "Analytics Insight",
   "favicon": "analyticsinsight.net.png"
+ },
+ "aninews.in": {
+  "name": "ANI News",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-24"
  },
  "biz.chosun.com": {
   "name": "Chosunbiz",
@@ -95,6 +104,10 @@
   "name": "Forbes",
   "favicon": "forbes.com.png"
  },
+ "forklog.com": {
+  "name": "ForkLog",
+  "favicon": "forklog.com.png"
+ },
  "gizmodo.com": {
   "name": "Gizmodo",
   "favicon": "gizmodo.com.png"
@@ -110,6 +123,10 @@
  "hardwarezone.com.sg": {
   "name": "HardwareZone Singapore",
   "favicon": "hardwarezone.com.sg.png"
+ },
+ "hawaii.edu": {
+  "name": "University of Hawaiʻi News",
+  "favicon": "hawaii.edu.png"
  },
  "indianexpress.com": {
   "name": "The Indian Express",
@@ -154,6 +171,10 @@
   "favicon": "miragenews.com.png",
   "checkedAt": "2026-12-22"
  },
+ "mobilesyrup.com": {
+  "name": "MobileSyrup",
+  "favicon": "mobilesyrup.com.png"
+ },
  "moneycontrol.com": {
   "name": "Moneycontrol.com",
   "favicon": "fallback",
@@ -166,6 +187,10 @@
  "nation.com.pk": {
   "name": "The Nation (Pakistan)",
   "favicon": "nation.com.pk.png"
+ },
+ "nature.com": {
+  "name": "Nature",
+  "favicon": "nature.com.png"
  },
  "news.sbs.co.kr": {
   "name": "SBS News",
@@ -221,6 +246,10 @@
   "name": "Cornell Tech",
   "favicon": "tech.cornell.edu.png"
  },
+ "tech.yahoo.com": {
+  "name": "Yahoo Tech",
+  "favicon": "tech.yahoo.com.png"
+ },
  "technical.ly": {
   "name": "Technical.ly",
   "favicon": "technical.ly.png"
@@ -253,9 +282,17 @@
   "name": "Business Insider (via Yahoo)",
   "favicon": "uk.news.yahoo.com.png"
  },
+ "unite.ai": {
+  "name": "Unite.AI",
+  "favicon": "unite.ai.png"
+ },
  "universitybusiness.com": {
   "name": "University Business",
   "favicon": "universitybusiness.com.png"
+ },
+ "universityherald.com": {
+  "name": "University Herald",
+  "favicon": "universityherald.com.png"
  },
  "universityworldnews.com": {
   "name": "University World News",
@@ -273,6 +310,11 @@
   "name": "The Washington Post",
   "favicon": "washingtonpost.com.png",
   "checkedAt": "2026-12-22"
+ },
+ "wfae.org": {
+  "name": "WFAE",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-24"
  },
  "whataboutai.com": {
   "name": "What About AI",
