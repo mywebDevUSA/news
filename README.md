@@ -100,6 +100,14 @@ It fixes the clear-cut cases and lists anything left to fix or review. Add words
 
 Each card has **Like**, **Save** and **Share**. Likes and "Read at" clicks are kept **only in the reader's own browser** (`localStorage` keys `likes` and `reads`); nothing is sent anywhere. In each topic, the reader's top story over the past 7 days gets a yellow **Trending** label in its top-left corner: a like counts 2, each read click 1, and the score must be at least 1, so a single like or click is enough (`TRENDING_MIN` in `app.js`).
 
+## Embed
+
+The **Embed** button on each card opens a dialog that builds a copy of the story for instructors to paste into **Canvas**, **Blackboard**, **email**, **another website or LMS** (Moodle, D2L Brightspace…) or **plain text**. Each version has its own paste instructions and a live preview. The copy holds the image (optional), the summary (optional), "Why it matters", a link to the article and a link back to this site.
+
+- HTML versions use inline styles only (course sites and email strip style sheets); the email version is a single table so it survives Gmail and Outlook. **Copy formatted** puts rich text on the clipboard for editors with no HTML view and for email; **Copy code** copies the HTML.
+- Accessibility: a real heading at the level the instructor picks (Heading 2–4, "Why it matters" one level below), the image marked decorative (`alt=""`) with a visible credit, descriptive underlined links ("Read the full story at …"), text contrast of 7:1 or more, and `lang="en"`.
+- Images and links point to whichever copy of the site the instructor is on, so copy embeds from the live site. Article images stay on the site for a year after their story leaves the feed (`KEEP_DAYS` in `scripts/thumbnails.py`), so older embeds keep their picture.
+
 ## Wide cards (desktop)
 
 On desktop each topic section can open with a wide, two-column card. It goes to the highest-ranked of the section's **top 6 stories** whose **own article image** is strong; illustrations never get it. If none of those 6 qualifies, the section has no wide card.

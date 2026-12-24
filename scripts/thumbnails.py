@@ -47,6 +47,9 @@ BAD_URL = re.compile(r"(logo|placeholder|default|fallback|blank|no[-_]?image|sha
 TEST_PAGES = json.loads(os.environ.get("THUMB_TEST_PAGES") or "{}")
 
 
+KEEP_DAYS = 365  # how long an image stays after its story leaves the feed
+
+
 def file_id(story_id):
     return re.sub(r"[^a-z0-9-]+", "-", story_id.lower()).strip("-")[:90] or "story"
 
@@ -142,11 +145,25 @@ def main():
         thumbs = {}
 
     live = {i["id"]: i for i in items if i.get("id")}
-    # Clean up stories that have left the feed.
+    # Stories that have left the feed: keep their image for KEEP_DAYS (embedded copies of the story in
+    # course sites and emails still show it), then delete it.
+    today_d = date.today()
     for sid in list(thumbs):
-        if sid not in live:
-            fn = (thumbs[sid] or {}).get("file")
-            if fn and os.path.exists(os.path.join(DIR, fn)):
+        if sid in live:
+            (thumbs[sid] or {}).pop("goneSince", None)
+            continue
+        e = thumbs[sid] or {}
+        fn = e.get("file")
+        if not fn:
+            del thumbs[sid]
+            continue
+        since = e.setdefault("goneSince", today_d.isoformat())
+        try:
+            old = (today_d - date.fromisoformat(since)).days > KEEP_DAYS
+        except ValueError:
+            old = False
+        if old:
+            if os.path.exists(os.path.join(DIR, fn)):
                 os.remove(os.path.join(DIR, fn))
             del thumbs[sid]
 

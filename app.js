@@ -325,6 +325,7 @@
           <button type="button" class="like" data-like="${esc(i.id)}" aria-pressed="${isLiked(i.id)}">${HEART}<span>${isLiked(i.id) ? "Liked" : "Like"}</span></button>
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
+          <button type="button" class="share" data-embed="${esc(i.id)}" aria-haspopup="dialog">Embed</button>
         </span>
       </div>
     </article>`;
@@ -535,6 +536,8 @@
     }
     const sh = e.target.closest("[data-share]");
     if (sh) openShare(sh);
+    const em = e.target.closest("[data-embed]");
+    if (em) openEmbed(em.dataset.embed, em);
   });
   $("toast").addEventListener("click", e => {
     const u = e.target.closest("[data-undo]");
@@ -607,6 +610,122 @@
     toast("Hidden notes are back.");
   });
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+  // ---------- embed ----------
+  // Builds a self-contained copy of a story (image, summary, "Why it matters", link to the article and back
+  // to this site) for pasting into Canvas, Blackboard, email, other sites or plain text. Inline styles only,
+  // since course sites and email strip style sheets. Accessible: a real heading at the level the instructor
+  // picks, a decorative image (alt=""), descriptive underlined links, high-contrast text, lang="en".
+  const SITE_NAME = "AI in higher education";
+  const embDlg = $("embedDlg"), embForm = $("embForm");
+  let embItem = null, embOpener = null;
+  const absUrl = u => new URL(u, location.href).href;
+  function embedParts(i) {
+    const src = sourceOf(i), im = imageOf(i, src);
+    return {
+      title: plain(i.title), url: safeUrl(i.url), publisher: src.name, date: fmt(i.date),
+      img: im ? { src: absUrl(im.src), credit: im.credit } : null,
+      summary: i.summary || "", why: i.whyItMatters || "", back: storyUrl(i.id),
+    };
+  }
+  const HOW = {
+    canvas: "In Canvas, edit the page, announcement or discussion, open the <strong>HTML Editor</strong> (the &lt;/&gt; button under the editor), and paste the code where you want the story. Or use <strong>Copy formatted</strong> and paste straight into the editor.",
+    blackboard: "In Blackboard, open the editor's <strong>HTML / source code</strong> view (the &lt;&gt; button) and paste the code. If your editor has no HTML view, use <strong>Copy formatted</strong> and paste normally.",
+    email: "Choose <strong>Copy formatted</strong>, then paste into a new message in Gmail, Outlook or Apple Mail. The image and links come with it.",
+    web: "Paste the code into your site's HTML or code view, for example the HTML view of the Moodle or D2L Brightspace editor, or a custom HTML block.",
+    text: "For places that don't accept formatting, such as some discussion boards or chat. The links are written out in full.",
+  };
+  function embedHTML(p, o) {
+    const h = Math.min(6, Math.max(2, +o.level || 3)), h2 = Math.min(6, h + 1);
+    const font = "font-family:Arial,Helvetica,sans-serif;";
+    const link = "color:#0b57d0;text-decoration:underline;";
+    const body = [
+      p.img && o.image ? `<img src="${esc(p.img.src)}" width="${o.email ? 564 : 606}" alt="" style="display:block;width:100%;max-width:${o.email ? 564 : 606}px;height:auto;border:0;border-radius:8px;">
+<p style="margin:6px 0 14px;${font}font-size:12px;line-height:1.4;color:#555b63;">${esc(p.img.credit)}</p>` : "",
+      `<h${h} style="margin:0 0 6px;${font}font-size:20px;line-height:1.3;color:#111111;">${esc(p.title)}</h${h}>`,
+      `<p style="margin:0 0 12px;${font}font-size:14px;line-height:1.4;color:#4a5059;">${esc(p.publisher)} · ${esc(p.date)}</p>`,
+      p.summary && o.summary ? `<p style="margin:0 0 12px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.summary)}</p>` : "",
+      p.why ? `<h${h2} style="margin:0 0 4px;${font}font-size:16px;line-height:1.4;color:#111111;">Why it matters</h${h2}>
+<p style="margin:0 0 14px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.why)}</p>` : "",
+      `<p style="margin:0;${font}font-size:16px;line-height:1.6;">${p.url ? `<a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full story at ${esc(p.publisher)}</a><br>` : ""}<a href="${esc(p.back)}" style="${link}">More news on ${esc(SITE_NAME)}</a></p>`,
+    ].filter(Boolean).join("\n");
+    if (o.email) {
+      return `<table role="presentation" lang="en" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;border:1px solid #d9d9d6;border-radius:12px;border-collapse:separate;background:#ffffff;">
+<tr><td style="padding:16px 18px;">
+${body}
+</td></tr>
+</table>`;
+    }
+    return `<div lang="en" style="max-width:640px;box-sizing:border-box;border:1px solid #d9d9d6;border-radius:12px;padding:16px 18px;background:#ffffff;color:#111111;">
+${body}
+</div>`;
+  }
+  function embedText(p, o) {
+    return [
+      p.title, `${p.publisher} · ${p.date}`, "",
+      p.summary && o.summary ? plain(p.summary) + "\n" : "",
+      p.why ? `Why it matters: ${plain(p.why)}\n` : "",
+      p.url ? `Read the full story at ${p.publisher}: ${p.url}` : "",
+      `More news on ${SITE_NAME}: ${p.back}`,
+    ].filter(x => x !== "").join("\n");
+  }
+  function embedOptions() {
+    const f = embForm.elements;
+    return { target: f.target.value, image: f.image.checked, summary: f.summary.checked, level: f.level.value };
+  }
+  function updateEmbed() {
+    if (!embItem) return;
+    const o = embedOptions(), p = embedParts(embItem), isText = o.target === "text";
+    o.email = o.target === "email";
+    const code = isText ? embedText(p, o) : embedHTML(p, o);
+    $("embCode").value = code;
+    $("embCodeLabel").textContent = isText ? "Text to copy" : "Embed code";
+    $("embHow").innerHTML = HOW[o.target];
+    embForm.elements.image.disabled = isText || !p.img;
+    embForm.querySelectorAll(".embhead").forEach(el => { el.hidden = isText; });
+    const prev = isText ? `<pre style="white-space:pre-wrap;font:15px/1.5 Arial,sans-serif;margin:0">${esc(code)}</pre>` : code;
+    $("embPreview").srcdoc = `<!doctype html><html lang="en"><body style="margin:12px;background:#f4f4f2">${prev}</body></html>`;
+    const rich = $("embCopyRich"), plainBtn = $("embCopyCode");
+    rich.hidden = isText;
+    plainBtn.textContent = isText ? "Copy text" : "Copy code";
+    // The button that matches the instructions comes first and gets the yellow style.
+    rich.className = o.email ? "save" : "share"; plainBtn.className = o.email ? "share" : "save";
+    rich.parentNode.insertBefore(o.email ? rich : plainBtn, rich.parentNode.firstChild);
+    $("embStatus").textContent = "";
+  }
+  function openEmbed(id, opener) {
+    embItem = items.find(x => x.id === id) || (saved.find(x => x.key === id) || {}).data;
+    if (!embItem) return;
+    embOpener = opener;
+    $("embStory").textContent = plain(embItem.title);
+    updateEmbed();
+    if (embDlg.showModal) embDlg.showModal(); else embDlg.setAttribute("open", "");
+  }
+  embForm.addEventListener("change", updateEmbed);
+  embDlg.addEventListener("close", () => { if (embOpener && document.contains(embOpener)) embOpener.focus(); });
+  embDlg.addEventListener("click", e => { if (e.target === embDlg) embDlg.close(); });
+  async function copyEmbed(richCopy) {
+    const st = $("embStatus"), code = $("embCode").value;
+    try {
+      if (richCopy && window.ClipboardItem) {
+        const p = embedParts(embItem), text = embedText(p, embedOptions());
+        await navigator.clipboard.write([new ClipboardItem({
+          "text/html": new Blob([code], { type: "text/html" }),
+          "text/plain": new Blob([text], { type: "text/plain" }),
+        })]);
+      } else if (richCopy) {
+        throw new Error("no rich clipboard");
+      } else {
+        await navigator.clipboard.writeText(code);
+      }
+      st.textContent = richCopy ? "Copied with formatting. Paste it where you want the story." : "Copied. Paste it where you want the story.";
+    } catch (err) {
+      $("embCode").focus(); $("embCode").select();
+      st.textContent = richCopy ? "Your browser can't copy formatting here. Use Copy code instead." : "Press Ctrl+C (or ⌘C) to copy the selected code.";
+    }
+  }
+  $("embCopyCode").addEventListener("click", () => copyEmbed(false));
+  $("embCopyRich").addEventListener("click", () => copyEmbed(true));
 
   // ---------- share ----------
   // Links point back to this site (whatever domain it's on) and open the shared story.

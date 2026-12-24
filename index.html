@@ -52,6 +52,46 @@
   <p class="restore" id="restore"></p>
 </main>
 <div class="sharemenu" id="sharemenu" role="menu" aria-label="Share this story" hidden></div>
+<dialog class="settings embed" id="embedDlg" aria-labelledby="embTitle">
+  <form method="dialog" id="embForm">
+    <div class="sethead"><h2 id="embTitle">Embed this story</h2><button type="submit" class="x" aria-label="Close embed">×</button></div>
+    <p class="sethelp" id="embStory"></p>
+    <fieldset>
+      <legend>Where will you post it?</legend>
+      <label><input type="radio" name="target" value="canvas" checked> Canvas</label>
+      <label><input type="radio" name="target" value="blackboard"> Blackboard</label>
+      <label><input type="radio" name="target" value="email"> Email</label>
+      <label><input type="radio" name="target" value="web"> Another website or LMS (Moodle, D2L Brightspace…)</label>
+      <label><input type="radio" name="target" value="text"> Plain text (discussion posts, chat)</label>
+    </fieldset>
+    <fieldset>
+      <legend>Include</legend>
+      <label><input type="checkbox" name="image" checked> Image</label>
+      <label><input type="checkbox" name="summary" checked> Summary</label>
+      <p class="hint">"Why it matters" and the links back are always included.</p>
+      <label class="embhead">Heading level
+        <select name="level">
+          <option value="2">Heading 2</option>
+          <option value="3" selected>Heading 3</option>
+          <option value="4">Heading 4</option>
+        </select>
+      </label>
+      <p class="hint embhead">Pick the level that fits your page: if the story sits under a Heading 2 section, use Heading 3.</p>
+    </fieldset>
+    <p class="embhow" id="embHow" aria-live="polite"></p>
+    <div class="embprev">
+      <p class="emblabel" id="embPrevLabel">Preview</p>
+      <iframe id="embPreview" title="Preview of the embedded story" sandbox=""></iframe>
+    </div>
+    <label class="emblabel" for="embCode" id="embCodeLabel">Embed code</label>
+    <textarea id="embCode" readonly rows="6" spellcheck="false"></textarea>
+    <div class="embbtns">
+      <button type="button" class="save" id="embCopyCode">Copy code</button>
+      <button type="button" class="share" id="embCopyRich">Copy formatted</button>
+      <span id="embStatus" role="status" class="hint"></span>
+    </div>
+  </form>
+</dialog>
 <dialog class="settings" id="settings" aria-labelledby="setTitle">
   <form method="dialog" id="setForm">
     <div class="sethead"><h2 id="setTitle">Settings</h2><button type="submit" class="x" aria-label="Close settings">×</button></div>
