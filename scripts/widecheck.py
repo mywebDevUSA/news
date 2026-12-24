@@ -4,7 +4,9 @@ Runs on GitHub after thumbnails.py. For each saved article image in assets/thumb
 data/thumbs.json:  "wide": true/false, and "wideWhy" (the reasons when false).
 An image is turned down for the wide card if ANY of these is true:
   1. Too much text: more than 5 readable words, not counting a publisher logo, watermark or
-     credit in the bottom-left corner.
+     credit in the bottom-left corner. In a photo, only large words count (headline-size text laid
+     over the photo); signs, posters and banners that are part of the scene don't. In a graphic
+     (an ad, screenshot or banner), every word counts.
   2. Solid background: about half or more of the image is one flat color with no photo detail.
 Turned-down images still show on regular cards. Stories with no article image (illustrations)
 never get the wide card. To overrule the checks for one story, add "wideHand": true or false to
@@ -20,9 +22,11 @@ import sys
 ROOT = os.environ.get("FAVICON_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "assets", "thumbs")
 THUMBS = os.path.join(ROOT, "data", "thumbs.json")
-VERSION = 1            # bump to re-check every image after changing the rules
+VERSION = 2            # bump to re-check every image after changing the rules
 MAX_WORDS = 5
 FLAT_SHARE = 0.45      # "about half"
+PHOTO_SHARE = 0.22     # at or above: a photo (our graphics measure 0.09-0.19, photos 0.26-0.70)
+BIG_WORD = 0.05        # in a photo, a word counts only if its letters are at least 5% of the image height
 CORNER = (0.45, 0.72)
 # Two-letter words that count; other two-letter "words" are usually misreads of photo detail.
 SHORT = {"an", "to", "of", "in", "on", "at", "by", "is", "it", "we", "ai", "or", "us", "my", "be", "do", "no", "up", "so", "if", "as", "he", "me", "go", "ok"}  # bottom-left corner ignored for text: left 45% of the width, below 72% of the height
@@ -57,8 +61,25 @@ def words_in(img):
                 if cx < CORNER[0] and cy > CORNER[1]:
                     continue  # logo, watermark or credit in the bottom-left corner
                 key = (round(cx * 20), round(cy * 20))  # the same word found twice counts once
-                found.setdefault(key, letters.lower())
-    return list(found.values())
+                size = d["height"][i] / (h * 2)
+                if key not in found or size > found[key][1]:
+                    found[key] = (letters.lower(), size)
+    return list(found.values())  # [(word, height as a share of the image height)]
+
+
+def photo_share(img):
+    """How photo-like the image is: share of small areas with natural, soft texture.
+    Graphics are mostly flat color, smooth gradients or sharp-edged text and shapes."""
+    from PIL import ImageStat
+    small = img.convert("L").resize((240, 126))
+    n = t = 0
+    for y in range(0, 126 - 5, 6):
+        for x in range(0, 240, 6):
+            sd = ImageStat.Stat(small.crop((x, y, x + 6, y + 6))).stddev[0]
+            n += 1
+            if 4 <= sd <= 28:
+                t += 1
+    return t / n
 
 
 def flat_share(img):
@@ -95,9 +116,10 @@ def judge(path):
     share = flat_share(img)
     if share >= FLAT_SHARE:
         why.append(f"solid background ({round(share * 100)}% one flat color)")
-    words = words_in(img)
+    photo = photo_share(img) >= PHOTO_SHARE
+    words = [w for w, size in words_in(img) if not photo or size >= BIG_WORD]
     if len(words) > MAX_WORDS:
-        why.append(f"too much text ({len(words)} words)")
+        why.append(f"too much text ({len(words)} words{' over the photo' if photo else ''})")
     return not why, why, words, share
 
 
