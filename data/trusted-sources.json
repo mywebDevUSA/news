@@ -1,0 +1,232 @@
+{
+ "_about": "Publishers whose article images can always get the wide card on desktop, whatever scripts/widecheck.py finds. A story matches by its source name (the part before ' (via ...)'), by its link's domain, or, for universities and colleges (community colleges included), by an academic web address ending in one of academicSuffixes. Edit freely. New publishers whose images pass the image checks are sent for review in batches (scripts/publisher_review.py).",
+ "sources": [
+  {
+   "name": "Associated Press",
+   "domains": [
+    "apnews.com"
+   ]
+  },
+  {
+   "name": "Reuters",
+   "domains": [
+    "reuters.com"
+   ]
+  },
+  {
+   "name": "AFP",
+   "domains": [
+    "afp.com"
+   ]
+  },
+  {
+   "name": "BBC",
+   "domains": [
+    "bbc.com",
+    "bbc.co.uk"
+   ]
+  },
+  {
+   "name": "NPR",
+   "domains": [
+    "npr.org"
+   ]
+  },
+  {
+   "name": "The New York Times",
+   "domains": [
+    "nytimes.com"
+   ]
+  },
+  {
+   "name": "The Washington Post",
+   "domains": [
+    "washingtonpost.com"
+   ]
+  },
+  {
+   "name": "The Wall Street Journal",
+   "domains": [
+    "wsj.com"
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "domains": [
+    "theguardian.com"
+   ]
+  },
+  {
+   "name": "The Telegraph",
+   "domains": [
+    "telegraph.co.uk"
+   ]
+  },
+  {
+   "name": "Financial Times",
+   "domains": [
+    "ft.com"
+   ]
+  },
+  {
+   "name": "The Economist",
+   "domains": [
+    "economist.com"
+   ]
+  },
+  {
+   "name": "Bloomberg",
+   "domains": [
+    "bloomberg.com"
+   ]
+  },
+  {
+   "name": "The Atlantic",
+   "domains": [
+    "theatlantic.com"
+   ]
+  },
+  {
+   "name": "Nature",
+   "domains": [
+    "nature.com"
+   ]
+  },
+  {
+   "name": "Science",
+   "domains": [
+    "science.org"
+   ]
+  },
+  {
+   "name": "Inside Higher Ed",
+   "domains": [
+    "insidehighered.com"
+   ]
+  },
+  {
+   "name": "The Chronicle of Higher Education",
+   "domains": [
+    "chronicle.com"
+   ]
+  },
+  {
+   "name": "Times Higher Education",
+   "domains": [
+    "timeshighereducation.com"
+   ]
+  },
+  {
+   "name": "University World News",
+   "domains": [
+    "universityworldnews.com"
+   ]
+  },
+  {
+   "name": "The Hechinger Report",
+   "domains": [
+    "hechingerreport.org"
+   ]
+  },
+  {
+   "name": "EdSurge",
+   "domains": [
+    "edsurge.com"
+   ]
+  },
+  {
+   "name": "The Irish Times",
+   "domains": [
+    "irishtimes.com"
+   ]
+  },
+  {
+   "name": "The Sydney Morning Herald",
+   "domains": [
+    "smh.com.au"
+   ]
+  },
+  {
+   "name": "SBS News",
+   "domains": [
+    "sbs.com.au"
+   ]
+  },
+  {
+   "name": "The Indian Express",
+   "domains": [
+    "indianexpress.com"
+   ]
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "domains": [
+    "koreajoongangdaily.joins.com",
+    "koreajoongangdaily.com"
+   ]
+  },
+  {
+   "name": "The Straits Times",
+   "domains": [
+    "straitstimes.com"
+   ]
+  },
+  {
+   "name": "South China Morning Post",
+   "domains": [
+    "scmp.com"
+   ]
+  },
+  {
+   "name": "CBC",
+   "domains": [
+    "cbc.ca"
+   ]
+  },
+  {
+   "name": "ABC News (Australia)",
+   "domains": [
+    "abc.net.au"
+   ]
+  },
+  {
+   "name": "SBU News",
+   "domains": [
+    "stonybrook.edu"
+   ]
+  }
+ ],
+ "academicSuffixes": [
+  ".edu",
+  ".ac.uk",
+  ".edu.au",
+  ".ac.nz",
+  ".ac.jp",
+  ".ac.kr",
+  ".edu.sg",
+  ".ac.in",
+  ".edu.in",
+  ".edu.cn",
+  ".edu.hk",
+  ".edu.tw",
+  ".ac.za",
+  ".ac.il",
+  ".edu.my",
+  ".ac.th",
+  ".edu.ph",
+  ".edu.pk",
+  ".ac.id",
+  ".edu.mx",
+  ".edu.br",
+  ".edu.co",
+  ".ac.ae",
+  ".edu.sa",
+  ".ac.ke",
+  ".edu.ng",
+  ".ac.ir",
+  ".edu.vn",
+  ".edu.tr",
+  ".ac.at",
+  ".ac.be"
+ ]
+}
