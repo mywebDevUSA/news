@@ -193,7 +193,7 @@
   // likes: story id -> when it was liked. reads: story id -> times "Read at" was clicked.
   // Trending: in each topic, the story with the highest score over the past 7 days
   // (a like counts 2, each read click 1), if that score is at least TRENDING_MIN.
-  const WEEK = 7 * 864e5, TRENDING_MIN = 5;
+  const WEEK = 7 * 864e5, TRENDING_MIN = 1;
   let likes = {}, reads = {};
   try {
     likes = JSON.parse(localStorage.getItem("likes") || "{}") || {};

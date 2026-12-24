@@ -98,7 +98,7 @@ It fixes the clear-cut cases and lists anything left to fix or review. Add words
 
 ## Like button and "Trending"
 
-Each card has **Like**, **Save** and **Share**. Likes and "Read at" clicks are kept **only in the reader's own browser** (`localStorage` keys `likes` and `reads`); nothing is sent anywhere. In each topic, the reader's top story over the past 7 days gets a yellow **Trending** label in its top-left corner: a like counts 2, each read click 1, and the score must be at least 5 (`TRENDING_MIN` in `app.js`).
+Each card has **Like**, **Save** and **Share**. Likes and "Read at" clicks are kept **only in the reader's own browser** (`localStorage` keys `likes` and `reads`); nothing is sent anywhere. In each topic, the reader's top story over the past 7 days gets a yellow **Trending** label in its top-left corner: a like counts 2, each read click 1, and the score must be at least 1, so a single like or click is enough (`TRENDING_MIN` in `app.js`). The label is tilted 10 degrees.
 
 ## Wide cards (desktop)
 
