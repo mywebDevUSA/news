@@ -98,7 +98,7 @@ It fixes the clear-cut cases and lists anything left to fix or review. Add words
 
 ## Wide cards (desktop)
 
-On desktop each topic section can open with a wide, two-column card. It goes to the highest-ranked story in that section whose **own article image** is strong; illustrations never get it. If no story qualifies, the section has no wide card.
+On desktop each topic section can open with a wide, two-column card. It goes to the highest-ranked of the section's **top 6 stories** whose **own article image** is strong; illustrations never get it. If none of those 6 qualifies, the section has no wide card.
 
 `scripts/widecheck.py` (run on GitHub after `thumbnails.py`; needs Tesseract) marks each article image in `data/thumbs.json` with `"wide": true/false`. An image is turned down (`wideWhy` says why) if either:
 

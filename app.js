@@ -124,14 +124,15 @@
   // own article image passed the strong-image checks (scripts/widecheck.py) gets it, never an illustration.
   const desktopMQ = window.matchMedia ? window.matchMedia("(min-width: 1160px)") : { matches: false };
   let wideIds = new Set();
+  const WIDE_SEARCH = 6; // look for a strong image among this many top stories; none found = no wide card
   const strongImage = i => {
     const t = thumbs[i.id];
     return !!(t && t.file && ("wideHand" in t ? t.wideHand : t.wide === true));
   };
-  // Put the highest-ranked story with a strong image first in its section and mark it wide.
+  // Put the highest-ranked of the top 6 stories with a strong image first in its section and mark it wide.
   const withWide = list => {
     if (!desktopMQ.matches) return list;
-    const w = list.find(strongImage);
+    const w = list.slice(0, WIDE_SEARCH).find(strongImage); // only the section's top stories
     if (!w) return list;
     wideIds.add(w.id);
     return [w, ...list.filter(i => i !== w)];
