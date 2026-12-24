@@ -188,6 +188,41 @@
     localStorage.setItem("visits", String(visits));
   } catch (e) {}
   const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+
+  // ---------- likes, reads and "Trending" (kept in this reader's browser only) ----------
+  // likes: story id -> when it was liked. reads: story id -> times "Read at" was clicked.
+  // Trending: in each topic, the story with the highest score over the past 7 days
+  // (a like counts 2, each read click 1), if that score is at least TRENDING_MIN.
+  const WEEK = 7 * 864e5, TRENDING_MIN = 5;
+  let likes = {}, reads = {};
+  try {
+    likes = JSON.parse(localStorage.getItem("likes") || "{}") || {};
+    reads = JSON.parse(localStorage.getItem("reads") || "{}") || {};
+  } catch (e) {}
+  const isLiked = id => !!likes[id];
+  function trendScore(id) {
+    const cut = Date.now() - WEEK;
+    return (likes[id] > cut ? 2 : 0) + (reads[id] || []).filter(t => t > cut).length;
+  }
+  function noteRead(id) {
+    const cut = Date.now() - WEEK;
+    for (const k of Object.keys(reads)) { reads[k] = reads[k].filter(t => t > cut); if (!reads[k].length) delete reads[k]; }
+    (reads[id] || (reads[id] = [])).push(Date.now());
+    store("reads", reads);
+  }
+  let trendingIds = new Set();
+  function computeTrending() {
+    const best = {};
+    for (const i of items) {
+      if (dismissed.has(i.id)) continue;
+      const sc = trendScore(i.id);
+      if (sc < TRENDING_MIN) continue;
+      const t = primaryTopic(i) || "other";
+      if (!best[t] || sc > best[t].sc) best[t] = { id: i.id, sc };
+    }
+    trendingIds = new Set(Object.values(best).map(b => b.id));
+  }
+  const HEART = `<svg class="uicon heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.6-4.7-7.6-10.2A4.3 4.3 0 0 1 8.7 5.7c1.4 0 2.6.7 3.3 1.8.7-1.1 1.9-1.8 3.3-1.8a4.3 4.3 0 0 1 4.3 4.4c0 5.5-7.6 10.2-7.6 10.2z"/></svg>`;
   // ?asof=2027-03-15 previews the page as of another day (for checking the seasonal notes).
   const today = () => {
     const m = /[?&]asof=(\d{4}-\d{2}-\d{2})/.exec(location.search);
@@ -273,7 +308,9 @@
     const u = safeUrl(i.url);
     const src = sourceOf(i);
     const im = imageOf(i, src);
-    return `<article class="card${im ? " has-thumb" : ""}${wideIds.has(i.id) ? " wide" : ""}" id="story-${esc(i.id)}">
+    const trend = trendingIds.has(i.id);
+    return `<article class="card${im ? " has-thumb" : ""}${wideIds.has(i.id) ? " wide" : ""}${trend ? " trending" : ""}" id="story-${esc(i.id)}">
+      ${trend ? `<span class="trend">Trending</span>` : ""}
       ${cardImage(i, im)}
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
@@ -285,6 +322,7 @@
       <div class="actions">
         ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"${src.via ? ` title="Opens on ${esc(src.via)}"` : ""}><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
         <span class="btns">
+          <button type="button" class="like" data-like="${esc(i.id)}" aria-pressed="${isLiked(i.id)}">${HEART}<span>${isLiked(i.id) ? "Liked" : "Like"}</span></button>
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
           <button type="button" class="share" data-share="${esc(i.id)}" aria-haspopup="menu">Share</button>
         </span>
@@ -396,6 +434,7 @@
 
   function render() {
     if (filter !== "all" || query) hookView = null;
+    computeTrending();
     renderWorld();
     renderHooks();
     $("hookview").hidden = !hookView;
@@ -467,7 +506,25 @@
     return false;
   }
   $("intro").addEventListener("click", onSaveClick);
+  // "Read at" clicks (including middle-click / open in new tab) count toward Trending.
+  const onRead = e => {
+    const a = e.target.closest("a.src");
+    const c = a && a.closest(".card[id^='story-']");
+    if (c) noteRead(c.id.slice(6));
+  };
+  $("grid").addEventListener("click", onRead);
+  $("grid").addEventListener("auxclick", e => { if (e.button === 1) onRead(e); });
   $("grid").addEventListener("click", e => {
+    const lk = e.target.closest("[data-like]");
+    if (lk) {
+      const id = lk.dataset.like;
+      if (likes[id]) delete likes[id]; else likes[id] = Date.now();
+      store("likes", likes);
+      render();
+      const again = document.querySelector(`[data-like="${CSS.escape(id)}"]`);
+      if (again) again.focus();
+      return;
+    }
     if (onSaveClick(e) || onHookClick(e)) return;
     const x = e.target.closest("[data-dismiss]");
     if (x) {

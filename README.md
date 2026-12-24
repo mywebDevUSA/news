@@ -96,6 +96,10 @@ node scripts/check-style.mjs --fix
 
 It fixes the clear-cut cases and lists anything left to fix or review. Add words to the list in `style.mjs` if you spot others.
 
+## Like button and "Trending"
+
+Each card has **Like**, **Save** and **Share**. Likes and "Read at" clicks are kept **only in the reader's own browser** (`localStorage` keys `likes` and `reads`); nothing is sent anywhere. In each topic, the reader's top story over the past 7 days gets a yellow **Trending** label in its top-left corner: a like counts 2, each read click 1, and the score must be at least 5 (`TRENDING_MIN` in `app.js`).
+
 ## Wide cards (desktop)
 
 On desktop each topic section can open with a wide, two-column card. It goes to the highest-ranked of the section's **top 6 stories** whose **own article image** is strong; illustrations never get it. If none of those 6 qualifies, the section has no wide card.

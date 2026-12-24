@@ -180,3 +180,13 @@ main.wrap{padding-top:24px;padding-bottom:40px}
     .secgrid>.card.wide{grid-column:span 2}
   }
 }
+
+/* ---------- Like button and "Trending" label ---------- */
+.like{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:700;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.like:hover{border-color:var(--ink)}
+.like .heart{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.like[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.like[aria-pressed=true] .heart{fill:currentColor}
+.card{position:relative}
+.trend{position:absolute;top:12px;left:12px;z-index:3;background:var(--accent);color:#111;font-size:12px;font-weight:800;letter-spacing:.02em;line-height:1;padding:7px 10px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.card.trending:not(.has-thumb){padding-top:48px}
