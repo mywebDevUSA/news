@@ -1,0 +1,160 @@
+{
+ "_about": "Publishers waiting for the owner's review (scripts/publisher_review.py). pending: candidate stories; sent: review issues; decided: the owner's answers.",
+ "pending": [
+  {
+   "id": "mcmaster-data-breach",
+   "title": "McMaster University data breach exposes grades, addresses and Social Insurance Numbers",
+   "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more",
+   "sourceUrl": "https://mobilesyrup.com",
+   "publisher": "MobileSyrup",
+   "domain": "mobilesyrup.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "notre-dame-to-redesign-courses-across-its-colleges-eb695e",
+   "title": "Notre Dame will use a $12 million grant to bring AI into courses across its colleges",
+   "url": "https://www.edtechinnovationhub.com/news/notre-dame-to-redesign-courses-across-its-colleges-with-12-million-ai-grant",
+   "sourceUrl": "https://www.edtechinnovationhub.com",
+   "publisher": "EdTech Innovation Hub",
+   "domain": "edtechinnovationhub.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "the-faculty-of-arts-and-sciences-educational-policy-5685e1",
+   "title": "Harvard committee drafts AI rules to limit the weight of take-home work in grades",
+   "url": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/",
+   "sourceUrl": "https://www.thecrimson.com",
+   "publisher": "The Harvard Crimson",
+   "domain": "thecrimson.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "about-120-korea-university-students-admit-to-ai-5e23db",
+   "title": "Korea University says 120 students admitted using AI on an online final after a professor's trap question",
+   "url": "https://casrai.org/news/korea-university-ai-trap-question-120-students",
+   "sourceUrl": "",
+   "publisher": "CASRAI",
+   "domain": "casrai.org",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "yonsei-exam-device-ban",
+   "title": "Yonsei bans smart glasses and other devices in exams after a suspicious score drop",
+   "url": "https://en.sedaily.com/society/2026/12/21/yonsei-students-who-topped-midterms-finish-last-under",
+   "sourceUrl": "",
+   "publisher": "Seoul Economic Daily",
+   "domain": "en.sedaily.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "grambling-state-students-built-an-ai-assistant-to-892bd7",
+   "title": "Grambling State students built an AI assistant to help navigate college — then won $10k at the Nexus Technology Cup",
+   "url": "https://technical.ly/workforce/grambling-and-ulm-students-top-nexus-technology-cup/",
+   "sourceUrl": "https://technical.ly",
+   "publisher": "Technical.ly",
+   "domain": "technical.ly",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "duke-fuqua-cyberattack",
+   "title": "Duke limits access to business school sites after a weekend cyberattack",
+   "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/",
+   "sourceUrl": "",
+   "publisher": "WRAL",
+   "domain": "wral.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ai-entry-level-hiring-studies",
+   "title": "New studies tie AI to slower hiring of young graduates in exposed fields",
+   "url": "https://qz.com/economists-ai-slower-entry-level-hiring-studies-122126",
+   "sourceUrl": "",
+   "publisher": "Quartz",
+   "domain": "qz.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ibadan-breach-claim",
+   "title": "University of Ibadan investigates claims that hackers took student data",
+   "url": "https://pmparrotng.com/2026/12/20/alleged-data-breach-ui-investigates/",
+   "sourceUrl": "https://pmparrotng.com",
+   "publisher": "PM Parrot",
+   "domain": "pmparrotng.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d",
+   "title": "Reid Hoffman says it's ‘fashionable’ for college students to be anti-AI —and that it’s a ‘massive mistake’",
+   "url": "https://uk.news.yahoo.com/reid-hoffman-says-fashionable-college-104101544.html",
+   "sourceUrl": "https://www.businessinsider.com",
+   "publisher": "Business Insider",
+   "domain": "businessinsider.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "professor-duped-by-ai-agent-criticizes-college-degree-44d270",
+   "title": "Professor Duped by AI Agent Criticizes College Degree Stunt",
+   "url": "https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163",
+   "sourceUrl": "",
+   "publisher": "Gizmodo",
+   "domain": "gizmodo.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "faculty-senate-endorses-university-wide-ai-principles-64dca5",
+   "title": "Georgetown Faculty Senate endorses university-wide AI principles",
+   "url": "https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/",
+   "sourceUrl": "",
+   "publisher": "The Hoya",
+   "domain": "thehoya.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "radboud-university-sets-ai-rules-for-student-assessment-730b12",
+   "title": "Radboud University sets AI rules for student assessment",
+   "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai",
+   "sourceUrl": "",
+   "publisher": "EdTech Innovation Hub",
+   "domain": "edtechinnovationhub.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "tu-delft-hack",
+   "title": "TU Delft says hackers stole research data and suspects a state actor",
+   "url": "https://nltimes.nl/2026/12/18/hackers-stole-research-data-tu-delft-university-suspects-state-actor",
+   "sourceUrl": "",
+   "publisher": "NL Times",
+   "domain": "nltimes.nl",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "colleges-outpaced",
+   "title": "Colleges are adopting AI faster than they can manage it",
+   "url": "https://www.ecampusnews.com/ai-in-education/2026/12/14/colleges-are-adopting-ai-faster-than-they-can-manage-it/",
+   "sourceUrl": "",
+   "publisher": "eCampus News",
+   "domain": "ecampusnews.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "trinity-cyberattack",
+   "title": "Cyberattack disrupts Trinity College Dublin systems during exams",
+   "url": "https://www.siliconrepublic.com/enterprise/trinity-college-dublin-impacted-cyber-incident-system-disruption",
+   "sourceUrl": "",
+   "publisher": "Silicon Republic",
+   "domain": "siliconrepublic.com",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "stanford-three-tools",
+   "title": "Stanford gives everyone on campus free ChatGPT Edu, Gemini and Claude",
+   "url": "https://stanforddaily.com/2026/12/03/stanford-ai-partnerships/",
+   "sourceUrl": "",
+   "publisher": "The Stanford Daily",
+   "domain": "stanforddaily.com",
+   "added": "2026-12-24"
+  }
+ ],
+ "sent": [],
+ "decided": {}
+}
