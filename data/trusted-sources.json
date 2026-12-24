@@ -1,0 +1,192 @@
+{
+ "_about": "Publishers whose article images can always get the wide card on desktop, whatever scripts/widecheck.py finds. Match by the story's source name (the part before ' (via ...)') or by its link's domain. Edit freely: add or remove entries.",
+ "sources": [
+  {
+   "name": "Associated Press",
+   "domains": [
+    "apnews.com"
+   ]
+  },
+  {
+   "name": "Reuters",
+   "domains": [
+    "reuters.com"
+   ]
+  },
+  {
+   "name": "AFP",
+   "domains": [
+    "afp.com"
+   ]
+  },
+  {
+   "name": "BBC",
+   "domains": [
+    "bbc.com",
+    "bbc.co.uk"
+   ]
+  },
+  {
+   "name": "NPR",
+   "domains": [
+    "npr.org"
+   ]
+  },
+  {
+   "name": "The New York Times",
+   "domains": [
+    "nytimes.com"
+   ]
+  },
+  {
+   "name": "The Washington Post",
+   "domains": [
+    "washingtonpost.com"
+   ]
+  },
+  {
+   "name": "The Wall Street Journal",
+   "domains": [
+    "wsj.com"
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "domains": [
+    "theguardian.com"
+   ]
+  },
+  {
+   "name": "The Telegraph",
+   "domains": [
+    "telegraph.co.uk"
+   ]
+  },
+  {
+   "name": "Financial Times",
+   "domains": [
+    "ft.com"
+   ]
+  },
+  {
+   "name": "The Economist",
+   "domains": [
+    "economist.com"
+   ]
+  },
+  {
+   "name": "Bloomberg",
+   "domains": [
+    "bloomberg.com"
+   ]
+  },
+  {
+   "name": "The Atlantic",
+   "domains": [
+    "theatlantic.com"
+   ]
+  },
+  {
+   "name": "Nature",
+   "domains": [
+    "nature.com"
+   ]
+  },
+  {
+   "name": "Science",
+   "domains": [
+    "science.org"
+   ]
+  },
+  {
+   "name": "Inside Higher Ed",
+   "domains": [
+    "insidehighered.com"
+   ]
+  },
+  {
+   "name": "The Chronicle of Higher Education",
+   "domains": [
+    "chronicle.com"
+   ]
+  },
+  {
+   "name": "Times Higher Education",
+   "domains": [
+    "timeshighereducation.com"
+   ]
+  },
+  {
+   "name": "University World News",
+   "domains": [
+    "universityworldnews.com"
+   ]
+  },
+  {
+   "name": "The Hechinger Report",
+   "domains": [
+    "hechingerreport.org"
+   ]
+  },
+  {
+   "name": "EdSurge",
+   "domains": [
+    "edsurge.com"
+   ]
+  },
+  {
+   "name": "The Irish Times",
+   "domains": [
+    "irishtimes.com"
+   ]
+  },
+  {
+   "name": "The Sydney Morning Herald",
+   "domains": [
+    "smh.com.au"
+   ]
+  },
+  {
+   "name": "SBS News",
+   "domains": [
+    "sbs.com.au"
+   ]
+  },
+  {
+   "name": "The Indian Express",
+   "domains": [
+    "indianexpress.com"
+   ]
+  },
+  {
+   "name": "Korea JoongAng Daily",
+   "domains": [
+    "koreajoongangdaily.joins.com"
+   ]
+  },
+  {
+   "name": "The Straits Times",
+   "domains": [
+    "straitstimes.com"
+   ]
+  },
+  {
+   "name": "South China Morning Post",
+   "domains": [
+    "scmp.com"
+   ]
+  },
+  {
+   "name": "CBC",
+   "domains": [
+    "cbc.ca"
+   ]
+  },
+  {
+   "name": "ABC News (Australia)",
+   "domains": [
+    "abc.net.au"
+   ]
+  }
+ ]
+}

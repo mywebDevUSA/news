@@ -58,7 +58,8 @@
   "src": "https://img.sbs.co.kr/newimg/news/20260413/202174174_1280.jpg",
   "credit": "SBS News",
   "wide": true,
-  "wideChecked": "chung-ang-university-finds-ai-cheating-in-final-d501b1.webp:2"
+  "wideChecked": "chung-ang-university-finds-ai-cheating-in-final-d501b1.webp:2",
+  "wideTrusted": true
  },
  "colleges-outpaced": {
   "file": "colleges-outpaced.webp",
@@ -72,7 +73,8 @@
   "src": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5b7efb48f1c69983ed9beacaf28839ede1d55753",
   "credit": "The Sydney Morning Herald",
   "wide": true,
-  "wideChecked": "controversial-decision-by-a-sydney-university-to-allow-df0940.webp:2"
+  "wideChecked": "controversial-decision-by-a-sydney-university-to-allow-df0940.webp:2",
+  "wideTrusted": true
  },
  "duke-fuqua-cyberattack": {
   "file": "duke-fuqua-cyberattack.webp",
@@ -93,7 +95,8 @@
   "src": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/19/thumbs/1200x675/475610.jpg",
   "credit": "Reuters (via Daily Sabah)",
   "wide": true,
-  "wideChecked": "fewer-offers-lower-pay-longer-bonds-tech-campus-5a456a.webp:2"
+  "wideChecked": "fewer-offers-lower-pay-longer-bonds-tech-campus-5a456a.webp:2",
+  "wideTrusted": true
  },
  "gemini-notebook-december": {
   "file": "gemini-notebook-december.webp",
@@ -148,14 +151,16 @@
   "src": "https://www.irishtimes.com/resizer/v2/BXXH3VZRLBHSVK3J2FYPVVETCY.jpg?smart=true&auth=9cfd44ecb75e8705bb180ffe084cbefaf97b7305e5e134fae75db27770f53a54&width=1200&height=630",
   "credit": "The Irish Times",
   "wide": true,
-  "wideChecked": "ireland-funding-ai-priorities.webp:2"
+  "wideChecked": "ireland-funding-ai-priorities.webp:2",
+  "wideTrusted": true
  },
  "korea-free-ai": {
   "file": "korea-free-ai.webp",
   "src": "https://image.koreajoongangdaily.com/13007908.jpg?imageId=13007908&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
   "credit": "Korea JoongAng Daily",
   "wide": true,
-  "wideChecked": "korea-free-ai.webp:2"
+  "wideChecked": "korea-free-ai.webp:2",
+  "wideTrusted": true
  },
  "lahore-aimpact-summit": {
   "file": null,
@@ -278,7 +283,8 @@
   "wideWhy": [
    "solid background (58% one flat color)"
   ],
-  "wideChecked": "uk-computing-grads-ai-jobs.webp:2"
+  "wideChecked": "uk-computing-grads-ai-jobs.webp:2",
+  "wideTrusted": true
  },
  "unr-ai-grading-motivation": {
   "file": "unr-ai-grading-motivation.webp",

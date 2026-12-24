@@ -105,6 +105,8 @@ On desktop each topic section can open with a wide, two-column card. It goes to 
 1. It has more than 5 readable words, not counting a logo, watermark or credit in the bottom-left corner.
 2. About half or more of it is one flat color (solid background).
 
+**Trusted publishers come first:** an image from a publisher listed in `data/trusted-sources.json` (matched by the story's source name, the part before "(via …)", or by its link's domain) can always be wide, whatever the checks find (`wideTrusted`). Edit that list to add or remove publishers.
+
 Turned-down images still appear on regular cards. To overrule the check for a story, add `"wideHand": true` (or `false`) to its entry in `data/thumbs.json`. Test any image with `python scripts/widecheck.py path/to/image.webp`.
 
 ## One card per story

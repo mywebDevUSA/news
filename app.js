@@ -127,7 +127,8 @@
   const WIDE_SEARCH = 6; // look for a strong image among this many top stories; none found = no wide card
   const strongImage = i => {
     const t = thumbs[i.id];
-    return !!(t && t.file && ("wideHand" in t ? t.wideHand : t.wide === true));
+    // Order: your own setting (wideHand), then a trusted publisher (wideTrusted), then the image checks.
+    return !!(t && t.file && ("wideHand" in t ? t.wideHand : (t.wideTrusted === true || t.wide === true)));
   };
   // Put the highest-ranked of the top 6 stories with a strong image first in its section and mark it wide.
   const withWide = list => {

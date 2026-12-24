@@ -8,7 +8,8 @@ An image is turned down for the wide card if ANY of these is true:
      over the photo); signs, posters and banners that are part of the scene don't. In a graphic
      (an ad, screenshot or banner), every word counts.
   2. Solid background: about half or more of the image is one flat color with no photo detail.
-Turned-down images still show on regular cards. Stories with no article image (illustrations)
+Images from a publisher listed in data/trusted-sources.json skip both checks and are always eligible
+("wideTrusted": true). Turned-down images still show on regular cards. Stories with no article image (illustrations)
 never get the wide card. To overrule the checks for one story, add "wideHand": true or false to
 its entry in data/thumbs.json; the checks never change that.
 Always exits 0 so the headline run never fails because of it.
@@ -22,6 +23,8 @@ import sys
 ROOT = os.environ.get("FAVICON_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "assets", "thumbs")
 THUMBS = os.path.join(ROOT, "data", "thumbs.json")
+NEWS = os.path.join(ROOT, "data", "news.json")
+TRUSTED = os.path.join(ROOT, "data", "trusted-sources.json")
 VERSION = 2            # bump to re-check every image after changing the rules
 MAX_WORDS = 5
 FLAT_SHARE = 0.45      # "about half"
@@ -123,14 +126,67 @@ def judge(path):
     return not why, why, words, share
 
 
+def host_of(u):
+    from urllib.parse import urlparse
+    try:
+        return (urlparse(u).hostname or "").lower().removeprefix("www.")
+    except Exception:
+        return ""
+
+
+def trusted_matcher():
+    """A function telling whether a story comes from a trusted publisher."""
+    try:
+        with open(TRUSTED, encoding="utf-8") as f:
+            lst = json.load(f).get("sources", [])
+    except Exception:
+        lst = []
+    names = {x.get("name", "").strip().lower() for x in lst if x.get("name")}
+    doms = [d.lower().removeprefix("www.") for x in lst for d in x.get("domains", [])]
+    def ok(item):
+        name = re.split(r"\s*\(via ", item.get("source") or "")[0].strip().lower()
+        if name in names:
+            return True
+        for u in (item.get("url"), item.get("sourceUrl")):
+            h = host_of(u or "")
+            if h and any(h == d or h.endswith("." + d) for d in doms):
+                return True
+        return False
+    return ok
+
+
+def mark_trusted(thumbs):
+    """Set wideTrusted on every article image from a trusted publisher (cheap, every run)."""
+    try:
+        with open(NEWS, encoding="utf-8") as f:
+            items = {i.get("id"): i for i in json.load(f).get("items", [])}
+    except Exception:
+        return 0
+    ok = trusted_matcher()
+    n = 0
+    for sid, e in thumbs.items():
+        if not (e or {}).get("file"):
+            continue
+        t = bool(sid in items and ok(items[sid]))
+        if e.get("wideTrusted", False) != t:
+            n += 1
+        if t:
+            e["wideTrusted"] = True
+        else:
+            e.pop("wideTrusted", None)
+    return n
+
+
 def main():
-    if not shutil.which("tesseract"):
-        print("widecheck: Tesseract is not installed; skipping (no image gets the wide card until it runs)")
-        return
     with open(THUMBS, encoding="utf-8") as f:
         thumbs = json.load(f)
-    changed = 0
-    for sid, e in thumbs.items():
+    changed = mark_trusted(thumbs)
+    if not shutil.which("tesseract"):
+        print("widecheck: Tesseract is not installed; image checks skipped (only trusted publishers' images can be wide)")
+        thumbs_checked = False
+    else:
+        thumbs_checked = True
+    for sid, e in (thumbs.items() if thumbs_checked else []):
         fn = (e or {}).get("file")
         if not fn or not os.path.exists(os.path.join(DIR, fn)):
             continue
@@ -148,7 +204,7 @@ def main():
         with open(THUMBS, "w", encoding="utf-8") as f:
             json.dump(dict(sorted(thumbs.items())), f, indent=1, ensure_ascii=False)
             f.write("\n")
-    ok = sum(1 for e in thumbs.values() if e.get("file") and (e.get("wideHand") if "wideHand" in e else e.get("wide")))
+    ok = sum(1 for e in thumbs.values() if e.get("file") and (e.get("wideHand") if "wideHand" in e else (e.get("wideTrusted") or e.get("wide"))))
     print(f"widecheck: {changed} checked; {ok} images can be wide")
 
 
