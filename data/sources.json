@@ -16,6 +16,10 @@
   "favicon": "fallback",
   "checkedAt": "2026-12-24"
  },
+ "apnews.com": {
+  "name": "Associated Press (via KTAR)",
+  "favicon": "apnews.com.png"
+ },
  "biz.chosun.com": {
   "name": "Chosunbiz",
   "favicon": "biz.chosun.com.png"
@@ -27,6 +31,10 @@
  "blogs.bsu.edu": {
   "name": "Ball State Teaching Innovation Blog",
   "favicon": "blogs.bsu.edu.png"
+ },
+ "businessinsider.com": {
+  "name": "Business Insider (via Yahoo)",
+  "favicon": "businessinsider.com.png"
  },
  "c-ville.com": {
   "name": "C-VILLE Weekly",
@@ -226,6 +234,10 @@
   "name": "Quartz",
   "favicon": "qz.com.png"
  },
+ "reuters.com": {
+  "name": "Reuters (via Daily Sabah)",
+  "favicon": "reuters.com.png"
+ },
  "sg.news.yahoo.com": {
   "name": "Yahoo News Singapore",
   "favicon": "sg.news.yahoo.com.png"
@@ -257,6 +269,10 @@
  "techtimes.co.uk": {
   "name": "www.techtimes.co.uk",
   "favicon": "techtimes.co.uk.png"
+ },
+ "telegraph.co.uk": {
+  "name": "The Telegraph (via Yahoo Finance)",
+  "favicon": "telegraph.co.uk.png"
  },
  "thecrimson.com": {
   "name": "The Harvard Crimson",
