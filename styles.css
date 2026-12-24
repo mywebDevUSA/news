@@ -155,8 +155,8 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 
 /* ---------- Topic sections, desktop and tablet (app.js adds them from about 740px wide) ----------
    Each section has fixed columns: 3 at 1080px+ wide, 2 from 680px. Every card uses the standard
-   layout (image across the top). On desktop, the first Campus AI tools card spans two columns,
-   so that section's first row has 2 cards. Phones keep the single list of cards. */
+   layout (image across the top). On desktop, the first card of each topic section spans two
+   columns, so each section's first row has 2 cards (not in the seasonal "This week" list). Phones keep the single list of cards. */
 .grid.sectioned{display:block}
 .topicsec{container-type:inline-size;margin:0 0 48px}
 .topicsec:last-child{margin-bottom:8px}
@@ -171,12 +171,12 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 @container (min-width:680px){ .secgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @container (min-width:1080px){
   .secgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .sec-tools .secgrid>.card:first-child{grid-column:span 2}
+  .topicsec:not(.sec-hook) .secgrid>.card:first-child{grid-column:span 2}
 }
 @supports not (container-type:inline-size){
   @media (min-width:740px){ .secgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
   @media (min-width:1160px){
     .secgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .sec-tools .secgrid>.card:first-child{grid-column:span 2}
+    .topicsec:not(.sec-hook) .secgrid>.card:first-child{grid-column:span 2}
   }
 }

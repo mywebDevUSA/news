@@ -117,7 +117,7 @@
 
   // ---------- topic sections (desktop and tablet) ----------
   // From about 740px wide the stories are grouped into topic sections with fixed 2- or 3-column grids
-  // (see styles.css; on desktop the first Campus AI tools card spans two columns). Phones keep the single list of cards.
+  // (see styles.css; on desktop the first card of each topic section spans two columns). Phones keep the single list of cards.
   const SECTIONS = [["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
   const wideMQ = window.matchMedia ? window.matchMedia("(min-width: 740px)") : { matches: false };
   const sectionHTML = (topic, title, list, first) => {
