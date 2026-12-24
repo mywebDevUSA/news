@@ -1,51 +1,60 @@
 {
- "updatedAt": "2026-12-24T06:41:53.561Z",
+ "updatedAt": "2026-12-24T06:45:56Z",
  "items": [
   {
-   "id": "from-college-campuses-to-school-classrooms-how-insights-a9bccd",
-   "title": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "sourceTitle": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "id": "uh-mit-ai-courses",
+   "title": "University of Hawaiʻi and MIT team up on four AI courses with local employer projects",
+   "sourceTitle": "UH, MIT team up to offer four AI courses in spring 2027",
+   "summary": "The **University of Hawaiʻi** and **MIT PATH** will offer four AI courses starting in **January 2027**, each with a hands-on project for a **Hawaiʻi employer** or community group. Options range from a three-credit course on NLP and generative AI in business at **UH Hilo** to a **tuition-free** six-month certificate on AI and the creator economy at **Kapiʻolani Community College**.",
+   "whyItMatters": "Courses built around **real employer projects** give students the kind of experience entry-level hiring increasingly asks for. The mix of credit, noncredit and **tuition-free** options also shows how a university system can reach both enrolled students and **working professionals**.",
+   "category": "careers",
    "freeEdu": false,
    "forInstructors": false,
-   "offer": "",
    "tools": [],
-   "date": "2026-12-24",
-   "source": "ANI News",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjNZMUluYVNUSW5lMWVoTVB0V1Vldl94RUFjdU40NXd4bnBxajh0dW9ZcGpKN3R1YWwzdlJ5V3RrbDZka3NGVmdWTElfdE1RRE9waDhwQU9nREZOMEpzMzRRLTVPeVVKWkNhU1F2SVE2TEtzR1Z1UndXRUNnWUVrcW0yRUZ1Vm5CZWE5cGlLRnN6VXBjdU9rMnlMWHVsZzZIN3J3OERRQjFOQTVQWGRfMXRXWEppSTBJVGo4MThXMGkxTm00VWIwNU45MEhodURvQ19sUE5zSTJhc0MxUDduR1dtbWRyRktaQWdn?oc=5",
-   "sourceUrl": "https://www.aninews.in",
-   "addedAt": 1798094513561,
-   "curated": false
+   "tags": [
+    "workforce",
+    "curriculum",
+    "ai-literacy"
+   ],
+   "date": "2026-12-23",
+   "source": "University of Hawaiʻi News",
+   "url": "https://www.hawaii.edu/news/2026/12/23/uh-mit-ai-courses/",
+   "sourceUrl": "https://www.hawaii.edu",
+   "addedAt": 1798094700011,
+   "curated": true,
+   "offer": ""
   },
   {
-   "id": "ai-in-higher-education-benefits-and-challenges-for-62eae3",
-   "title": "AI in Higher Education: Benefits and Challenges for Students",
-   "sourceTitle": "AI in Higher Education: Benefits and Challenges for Students",
-   "summary": "",
-   "whyItMatters": "",
+   "id": "mcmaster-data-breach",
+   "title": "McMaster University data breach exposes grades, addresses and Social Insurance Numbers",
+   "sourceTitle": "McMaster University data breach exposes addresses, SINs, more",
+   "summary": "**McMaster University** in **Canada** says personal data of **more than 1,000** current and former students, including grades, home addresses and **Social Insurance Numbers**, was stolen in an incident it learned of on **Nov. 27**. The university has involved police and a cybersecurity firm and will offer affected people **24 months of credit monitoring**.",
+   "whyItMatters": "Student records combine **grades, contact details and national ID numbers**, which makes them valuable to criminals. Affected students and alumni should watch for **phishing** and turn on **multi-factor authentication**, and other institutions can use the case to review how they store old student records.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
-   "offer": "",
    "tools": [],
-   "date": "2026-12-24",
-   "source": "University Herald",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQm41Y2YtcXhPdl9pSGNmTmNyUmd5QjVjeVBDNUlpcjdPTFJrS1lwOVd0VVh6MURWdEYweHQ5c2VuVXlNSV9YTVJPc1J1NjdvdThtVy1nTkljUGVtMkJYMjI2cmFLanFCNXctR1FUSUszYmpCeGYwX3E5MVpsRzJyS3FWRGE2TjlPbkJ2ZS01WkdPR01kMDFHVHhwa1NFUjJHLVdya3h1WHU5a21hM2c?oc=5",
-   "sourceUrl": "https://www.universityherald.com",
-   "addedAt": 1798094513561,
-   "curated": false
+   "tags": [
+    "data-security",
+    "student-privacy"
+   ],
+   "date": "2026-12-23",
+   "source": "MobileSyrup",
+   "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more",
+   "sourceUrl": "https://mobilesyrup.com",
+   "addedAt": 1798094700011,
+   "curated": true,
+   "offer": ""
   },
   {
    "id": "enhancing-undergraduate-nursing-students-digital-feedback-literacy-and-4d400a",
    "title": "Enhancing undergraduate nursing students’ digital feedback literacy and AMI learning retention by using artificial intelligence",
    "sourceTitle": "Enhancing undergraduate nursing students’ digital feedback literacy and AMI learning retention by using artificial intelligence",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "This study in a **Nature** journal looks at using **AI-supported feedback** with **undergraduate nursing students**, a group that must retain clinical knowledge accurately. Instructors in health programs can use it to weigh whether **AI feedback tools** help students learn and remember, not just finish assignments.",
+   "category": "research",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-24",
@@ -53,14 +62,18 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43aUFCSXNrSG1BRVBKdnpRRFZCSmZHX2NIbGFucTUyZEIwTk1tQ1RkaGh0dVhzX0pJSEtwMmN2aWxoZ0twdHdQc3BHd21YT0M0NW9UbnNid3BHeWRHc21n?oc=5",
    "sourceUrl": "https://www.nature.com",
    "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "ai-feedback",
+    "research"
+   ]
   },
   {
    "id": "stony-brook-university-openai-research-ai-s-impact-d60d9e",
    "title": "Stony Brook University, OpenAI Research AI's Impact on Creativity",
    "sourceTitle": "Stony Brook University, OpenAI Research AI's Impact on Creativity",
-   "summary": "",
-   "whyItMatters": "",
+   "summary": "**Stony Brook University's** AI Innovation Institute is running a study with **OpenAI** on how working with AI changes the quality of students' ideas. OpenAI helped design the study and gave participating **Stony Brook students** access to advanced AI tools; no results have been reported yet.",
+   "whyItMatters": "Faculty want to know whether AI makes student work **more creative** or just more uniform. A study that separates the effect of the **AI conversation** from the model's own suggestions could guide how instructors allow AI in **brainstorming and writing**.",
    "category": "research",
    "freeEdu": false,
    "forInstructors": false,
@@ -71,35 +84,21 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXZKa09BMm1SRVVCNERVZlM2VWNIUkVqQ2tiMWF0Nk51TEtyZ1luY3V2VWZyNDBpX0c5U1pKM0ktYlIxeU10QVdlQ1BUemQyeTZiSXBvNmdKYmZEN3RkSUpyM2tVZ1hjeUNJd0JZUzNPUlp4MnNLNlhScGl3OVV6VFRtaVZoZlJQXzdva213VkdZSHJLQ3lyZWhmcHp4U0pmLXI0ZzJiR1gxSEk?oc=5",
    "sourceUrl": "https://www.govtech.com",
    "addedAt": 1798094513561,
-   "curated": false
-  },
-  {
-   "id": "grambling-university-students-win-10k-grand-prize-for-55462d",
-   "title": "Grambling University Students Win $10K Grand Prize For AI Tool Designed To Help You Get Through College Successfully",
-   "sourceTitle": "Grambling University Students Win $10K Grand Prize For AI Tool Designed To Help You Get Through College Successfully",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzYyQmlnTVBjb0hZNEtFU2RJd2VSVmM4ZEdKdUZHTHg2RUdRMjBvUlh1WXVDQ1RQTDUxWFd5WU5mVEhIQmxwZFhaQktEX0tWREJ4UTRPTVRYZjZrWWVzcXB3Q1pmaTVsRjFRWFY5Z0k0YnkyTVVUZV83aExNVXplVTVQNFdXMzVqeG5oeXJ5U1BKWDJsdmh2OQ?oc=5",
-   "sourceUrl": "https://tech.yahoo.com",
-   "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "research",
+    "student-perspectives"
+   ]
   },
   {
    "id": "ai-marked-entrance-exams-more-harshly-than-human-1b612a",
-   "title": "AI marked entrance exams more harshly than human graders at Sirius University — r3al1ty",
+   "title": "AI graded entrance exams more harshly than human graders at Russia's Sirius University",
    "sourceTitle": "AI marked entrance exams more harshly than human graders at Sirius University — r3al1ty",
    "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
+   "whyItMatters": "According to this report from **Russia's Sirius University**, an AI system gave **lower scores** than human graders on entrance exams. Institutions considering **AI grading** for admissions or coursework need evidence like this on how consistent and fair it is compared with **human graders**.",
+   "category": "research",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-23",
@@ -107,35 +106,21 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTJCNnByRUZSZTN2bEZSdFM3ekJKVTJCUWVZX3dkd01IY3E2cDVCSzRnemhobURhdUViOElEc1lMdjc4Yi1VYkp4ZUZRRHZXdGoydGRBOUdRY1ZQczB4LW0xN2RGTzhUTExtUkQzWjFYUFExa0UxajJnbS1JS0xIZzhNX1YwYWp3R2Y0QmtCeWNrOW9KNzBWMHNfUy1haTdGRUx6OTVxektVdTls?oc=5",
    "sourceUrl": "https://forklog.com",
    "addedAt": 1798094513561,
-   "curated": false
-  },
-  {
-   "id": "students-outraged-after-stanford-university-uses-ai-to-7f53a0",
-   "title": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "sourceTitle": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1hoemxIUTYzckY1Yy1zYzRoZ19ia19Pem14dmVpanpxbVJpSk5ZQkpzUGxXN0VCV3JVelZNc0tuTXg4aW1WSGtnbHVSTWtFdDdxOURnOTE2cXc0SFFNTzB0M1gyQzV5RmtlMEtvVFlPcHVpVmZad3pmN29UdGIxZlRKclNmTEhIemUwai1rMXM0U0J6eW5xR0p3elJ0YWQx0gGmAUFVX3lxTE8yQzgySngxdG81TURBNXptcUxiQm8wa0Qzcl9tWEQtc0wyVWRXcWdodWZlemlJOGFNUkI3M3dOVG5HNTNQbWNEamNuem1VbktxMk1iYTdXRmktclJUU0Q3U3lDWmhkUkVEdWVuRVJULUxtYXlhSEFZXzdQN1BZRVVaV01TQXJuRk9Fcms5RmlOc0txLUdSU0U3LW5tQmVBLVZJc0c5WGc?oc=5",
-   "sourceUrl": "https://abcnews.com",
-   "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "grading",
+    "exam-design"
+   ]
   },
   {
    "id": "elon-university-joins-effort-to-study-ai-impact-09da59",
    "title": "Elon University joins effort to study AI impact on education",
    "sourceTitle": "Elon University joins effort to study AI impact on education",
-   "summary": "",
-   "whyItMatters": "",
+   "summary": "**Elon University's** Love School of Business has joined business schools at **American University**, **Arizona State** and **UC Berkeley**, along with **Google**, in an **AI in Education Observatory**. Faculty will test new AI teaching tools with Google's product teams and study whether they help students learn, with initial findings and a guide for educators expected next summer.",
+   "whyItMatters": "Faculty-led testing of **AI teaching tools** before wide release gives instructors a say in how those tools work in class. A practical **guide for educators** from four business schools could help other campuses decide which tools are worth adopting.",
    "category": "research",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-23",
@@ -143,25 +128,12 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOW5qMEFWcUtXZ1hUS2d3dGVTWk9QTm5XQnA4MkR5OTNZcWlyaUlDdnl0ZGQ3dkgtY1J6aGFZNm5YRHZmdHVmVnpKUmZjWWxiRUhSUHdLNTNnYWtPVFZnLWlyM3NVM1lNTHBZVDhjVmRSdG5ocHBiR1ZLanAxbWVrMnRYbDZJSHlFRG5MZnBCUFR0dUhVVmJqWlZGZkd6X1kzSjBqTQ?oc=5",
    "sourceUrl": "https://www.wfae.org",
    "addedAt": 1798094513561,
-   "curated": false
-  },
-  {
-   "id": "university-of-seoul-researchers-develop-ai-technology-to-f34d3a",
-   "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "sourceTitle": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSE8tQjBUdk9nRDVfOXpyX0c0ZnNJdHl1aEk3dXUybFVYa0pBSHY1TXdkb2V4MU9xTFRwNE53eFUtclJsdWhMLUlBNXVQMWJreW5sQzdrMmF2V1VVSXk1WEVZcHFPaVA1UEJyOXJUUU9UZTRTRlVkQnJWZnhEbTkxSFphVWxkTUt0RlB0V0FnRDgzNS1fTUZIanA0MjU3WFNUakY3bng0eTdacUh1bWtqMUJWY0VrOXh0cHFUbkZxbTRHZEJRWE1sYlExdm1HSk9ScWtyVF9JUEw0UkF4dWRfMzZRONIB6AFBVV95cUxQZ0pMb2lXSDhDdWZqRFUwYUZnc3BZRURhXzZVdkRWUTFDVF9FMTJpN3NfMXQ4ZWVqVUV1TkU0Qk9hN2JvWjJ3ZlpxVmhOTWkwSmk3Q2hlQVZXalBUbWptREk2TjA5RHUza2ZEc2hoU1pnM1h2dWxHd3ZLc1RRdGhwanFTZC11VlN3N2JTNGRfbnhGOVVsY2J2RzR3RVAtTmFCNDZCYms3azgzTkdJV1dhWVZPeVRwYXE5azVJVlZSVkd6cjhZZ0xUX1pieGJuU29EOVhaZFE1TVJHNi1LblF3SE4yWXBRdUY0?oc=5",
-   "sourceUrl": "https://www.koreatimes.co.kr",
-   "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "research",
+    "faculty-development",
+    "ai-tutoring"
+   ]
   },
   {
    "id": "making-ai-assisted-development-work-in-higher-education-00a6a1",
@@ -330,11 +302,11 @@
    "id": "university-of-phoenix-chair-leads-study-on-ai-df4a9d",
    "title": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
    "sourceTitle": "University of Phoenix Chair Leads Study on AI-Assisted Empathy Practice",
-   "summary": "",
-   "whyItMatters": "",
+   "summary": "A **University of Phoenix** research chair and a **Yorkville University** co-author published a pilot study in **Behavioral Sciences** on practicing empathy with **AI personas** in counselor education. Among **10 adults**, including four graduate counseling students, average empathy self-ratings rose after one facilitated session, but the study had no comparison group.",
+   "whyItMatters": "Programs in **counseling, nursing and social work** are looking for safe ways for students to practice difficult conversations. This small pilot suggests **AI role-play** may help, but its authors say it does **not prove lasting change**, so instructors should treat it as a supplement to supervised practice.",
    "category": "research",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
    "date": "2026-12-22",
@@ -342,7 +314,11 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlF5U0hpTlFDWThRZ3dGY3FodFMyemZTdmRRVi13UU5rMVVuSnhvNVdIbkxsSnRWZEUyUVN6b2k0aDFrcnpOREdYMlZPaXVuQ2ZyWUxBUThrbEV2U252Zm5Sb3pOU24zb3R5MDJqMmRGVDkwbXNZSFdreElmUFNSb0pjajNDRlFw?oc=5",
    "sourceUrl": "https://www.miragenews.com",
    "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "research",
+    "ai-tutoring"
+   ]
   },
   {
    "id": "lahore-aimpact-summit",
@@ -569,7 +545,10 @@
     "ai-detection",
     "exam-design"
    ],
-   "sourceUrl": "https://biz.chosun.com"
+   "sourceUrl": "https://biz.chosun.com",
+   "distinctFrom": [
+    "about-120-korea-university-students-admit-to-ai-5e23db"
+   ]
   },
   {
    "id": "about-120-korea-university-students-admit-to-ai-5e23db",
@@ -600,47 +579,11 @@
    ]
   },
   {
-   "id": "new-faculty-ayush-sekhari-wants-ai-to-learn-46d636",
-   "title": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
-   "sourceTitle": "New Faculty Ayush Sekhari Wants AI to Learn, Adapt, and Stay Reliable",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "Cornell Tech",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VZERIR2Jrb3YwREx0clVzNExVVDFBYWNLenM3VTI5OWZpMEt5ODh1SmhjZXZPdGFpbGoybzFGQWpja0tsc3hBYzdLb01leVVRcVlRNUIyYlpBVHB5bW0yRHEtc3J2d0U?oc=5",
-   "sourceUrl": "https://tech.cornell.edu",
-   "addedAt": 1798094513561,
-   "curated": false
-  },
-  {
-   "id": "rice-university-study-finds-ai-can-overestimate-heart-554377",
-   "title": "Rice University Study Finds AI Can Overestimate Heart Function on Ultrasound",
-   "sourceTitle": "Rice University Study Finds AI Can Overestimate Heart Function on Ultrasound",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-21",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56TjlfNy1nU0hZSXB6WXVpZlMwMjFubEszN1l3d21hMnNNMVUtYjhicGlpaHJPT05qcVJ3MkhHdDVDTnRqRGRFblJlMkRLYldjWDFKVXZXYXZWNlBvTjRQUjNlT1ZpcHY3aVNrQ0paaVNzU0ZrYVIwd1lKUGlxQQ?oc=5",
-   "sourceUrl": "https://www.unite.ai",
-   "addedAt": 1798094513561,
-   "curated": false
-  },
-  {
    "id": "exclusive-kyung-hee-university-suspects-advanced-ai-hacking-21d9bd",
-   "title": "Exclusive: Kyung Hee University Suspects Advanced AI Hacking in Data Leak; Student Council Plans Legal Action",
+   "title": "Kyung Hee University suspects AI-assisted hacking in student data leak",
    "sourceTitle": "Exclusive: Kyung Hee University Suspects Advanced AI Hacking in Data Leak; Student Council Plans Legal Action",
-   "summary": "",
-   "whyItMatters": "",
+   "summary": "An outsider got into **Kyung Hee University's** website and academic portal in **South Korea** for about seven hours on **Dec. 11**, exposing names, IDs, encrypted passwords, phone numbers, emails and **resident and alien registration numbers** of current students, graduates and international students. News1 reports the university suspects **advanced AI-assisted hacking** and that the student council plans legal action.",
+   "whyItMatters": "National ID numbers can't be changed, so leaks like this put **students and graduates** at long-term risk of fraud. It is one of several **South Korean university breaches** this year, and international students are among those affected, which is a reminder that campus portals hold some of the most **sensitive data** students share.",
    "category": "policy",
    "freeEdu": false,
    "forInstructors": false,
@@ -651,7 +594,11 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSUVlMGJMcDROV0FXZkxoVE16TGQwc3BTOXRWRnl1RklqWHV5aVFwTm54UG9EcUxnTURMNUNuVndGLW9YUUJTdUpFTm9WVUIzQzBTMThB?oc=5",
    "sourceUrl": "https://www.news1.kr",
    "addedAt": 1798094513561,
-   "curated": false
+   "curated": false,
+   "tags": [
+    "data-security",
+    "student-privacy"
+   ]
   },
   {
    "id": "ai-in-schools-and-colleges-centre-highlights-restrictions-c55581",
@@ -743,7 +690,7 @@
   {
    "id": "grambling-state-students-built-an-ai-assistant-to-892bd7",
    "title": "Grambling State students built an AI assistant to help navigate college — then won $10k at the Nexus Technology Cup",
-   "summary": "",
+   "summary": "Four **Grambling State University** computer science students won the **$10,000** first prize in the college track of the **Nexus Technology Cup** in Louisiana for **Aeero**, an AI assistant that connects to Google Drive and **Canvas** to help with studying, internships and deadlines. The team says it has **more than 700 users** across 50 schools and that student use will stay free.",
    "whyItMatters": "Student-built tools like this show how **AI assistants** can help with **navigating college** systems. Advising and student-success offices may find **student designers** useful partners when building their own AI help.",
    "category": "tools",
    "freeEdu": false,
@@ -752,15 +699,22 @@
    "tools": [],
    "date": "2026-12-21",
    "source": "Technical.ly",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd1l0aTBHemd3MTk0UjBfdkV4bVJFeWpQd1NRaGlyNGtVSGhORERKV1prVTRDM0FBS1ZnRXVJYloyei1JcFdWTXJYdEhMbEh5MlUzR01pb21QQ0dTcWZBTl9uOXprTm5QSmktY3dzNFEtc1NoVDA4VlMzUjBFcEp4RGN2WDhCekZkb0JR?oc=5",
-   "addedAt": 1797880836549,
-   "curated": false,
-   "sourceTitle": "",
+   "url": "https://technical.ly/workforce/grambling-and-ulm-students-top-nexus-technology-cup/",
+   "addedAt": 1798094737561,
+   "curated": true,
+   "sourceTitle": "Grambling State students built an AI assistant to help navigate college — then won $10k at the Nexus Technology Cup",
    "tags": [
     "advising",
     "student-perspectives"
    ],
-   "sourceUrl": "https://technical.ly"
+   "sourceUrl": "https://technical.ly",
+   "alsoSeen": [
+    {
+     "title": "Grambling University Students Win $10K Grand Prize For AI Tool Designed To Help You Get Through College Successfully",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZzYyQmlnTVBjb0hZNEtFU2RJd2VSVmM4ZEdKdUZHTHg2RUdRMjBvUlh1WXVDQ1RQTDUxWFd5WU5mVEhIQmxwZFhaQktEX0tWREJ4UTRPTVRYZjZrWWVzcXB3Q1pmaTVsRjFRWFY5Z0k0YnkyTVVUZV83aExNVXplVTVQNFdXMzVqeG5oeXJ5U1BKWDJsdmh2OQ?oc=5",
+     "source": "Yahoo Tech"
+    }
+   ]
   },
   {
    "id": "colleges-get-an-f-on-ai-jonathan-zimmerman-be6da5",
@@ -1826,46 +1780,58 @@
   }
  ],
  "intro": {
-  "date": "2026-12-23",
-  "publishedAt": "2026-12-23T20:45:50Z",
-  "title": "Gujarat makes AI a first-year requirement as Korean and US campuses rethink exams",
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T06:45:56Z",
+  "title": "Free Google AI offers near their Dec. 31 deadline as two campus breaches expose student IDs",
   "paragraphs": [
    {
-    "text": "India's **Gujarat** state has made a roughly **eight-hour AI foundation course** compulsory for first-year college and university students in every discipline from the **2027-28 session**, under a government resolution notified on **Dec. 21**. The non-credit course aims to reach about **500,000 students** and will be taught by **2,500-3,000 faculty** trained by IIT, NIT and industry instructors. In **Singapore**, college and university students 18 and over have until **Dec. 31** to claim **12 months of Google AI Plus at no cost**; sign-up needs a payment method, and the plan renews at S$6.98 a month unless canceled.",
+    "text": "University students in **Egypt** and **Singapore** have until **Dec. 31** to claim **12 months of Google AI Plus at no cost**; Egypt's program with Google aims to reach **one million students**, while Singapore's offer needs a payment method and renews at S$6.98 a month unless canceled. In the U.S., the **University of Virginia** opens **ChatGPT Edu** to all students, faculty and staff on **Jan. 5**. The **University of Hawaiʻi** and **MIT** will also start four AI courses in January, each built around a project for a local employer, including a **tuition-free** certificate at Kapiʻolani Community College.",
     "sources": [
      {
-      "name": "The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmpsMW1ndFNVMW9oc3VHQkNBejEzaVdDa1Vydk1YVXNFQk44bXVMc0MteHVuaWlKN1REMjZEbmNNQUR3OHh5ekdjSHM4WGZBZVVweGtDLXMzSTdTUG5mNjVWRllFSjVmVWNySEFSREtWRjdjaGd3clJ0UE0tLXFDeEYxT1BrTklCVzRJbU9aVkVyMmJ0NnFSU1ZXU1Vvc1I2MXYtTENBUG1YendHbDBFTVJiYXY0RnhkVnVQaDF4MzFJbHpJV2xLcUVuaklLRTJkNEpZazlhcGhBNlI2VGJXSm9kdWpFd210QlHSAfABQVVfeXFMTnM3TVhabnV2ZXFMb0piOEEzaHZ4ekdNQ2xESXFlQTZ0Yk5IRWx3Qy1Zd0p1M3lWVnpqSnZGaGxoQ3pYZkVoV2FXZnQ4emlveDkzMFVVT3lyaDFHem5BMngwSU9iTlRYanV2S1oweVZSTWFWekllbDFGbUtmUzd2LXB0OWNIMkFZOW5HamI4T1BYNGx5V1EwbUlrdHVMYkttVE4yX3lmdzF2M1V0dE1kU0prZ2psSlpZTGxzX1VlQnItbFB3alZkQ2d6czFnZGNEMnJHdkw1cHkxMjlhYXZoMi1uTTNxS2xfQ2xkZlEtRGtZ?oc=5"
+      "name": "Ahram Online",
+      "url": "https://english.ahram.org.eg/News/578797.aspx"
      },
      {
       "name": "HardwareZone Singapore",
       "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026"
+     },
+     {
+      "name": "C-VILLE Weekly",
+      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
+     },
+     {
+      "name": "University of Hawaiʻi News",
+      "url": "https://www.hawaii.edu/news/2026/12/23/uh-mit-ai-courses/"
      }
     ]
    },
    {
-    "text": "Closer to the classroom, a **Korea University** professor added a question on material never taught to an online final taken by **956 students**; **164** were flagged and **120 admitted using AI** in interviews, and the course now puts interviews first, with **oral exams** where answers are unconvincing. At **Harvard**, a faculty committee's draft principles say **take-home work** should not count heavily toward grades unless paired with a supervised task such as an oral exam, and that **AI detectors** should never be the only check; the draft goes to faculty in **February**.",
+    "text": "For institutions, campus security is the worry heading into the break. In **South Korea**, an intruder spent about seven hours inside **Kyung Hee University's** portal on **Dec. 11**, exposing **resident and alien registration numbers** of students, graduates and international students; News1 reports the university suspects AI-assisted hacking. In **Canada**, **McMaster University** says grades, addresses and **Social Insurance Numbers** of more than 1,000 current and former students were stolen, and it is offering **24 months of credit monitoring**.",
     "sources": [
      {
-      "name": "CASRAI",
-      "url": "https://casrai.org/news/korea-university-ai-trap-question-120-students"
+      "name": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900273"
      },
      {
-      "name": "The Harvard Crimson",
-      "url": "https://www.thecrimson.com/article/2026/12/22/harvard-committee-ai-guidance/"
+      "name": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/society/2026/12/18/kyung-hee-university-portal-breach-exposes-resident"
+     },
+     {
+      "name": "MobileSyrup",
+      "url": "https://mobilesyrup.com/2026/12/23/mcmaster-university-data-breach-exposes-addresses-sins-more"
      }
     ]
    },
    {
-    "text": "For students heading into the workforce, the picture differs by market. In the UK, **graduate software-development openings** on Indeed were **down 20% from a year earlier** in the week to Dec. 4, compared with a 12% drop across all graduate jobs, and IT employers averaged **139 applications per entry-level role**. Early placement rounds at India's IITs looked stronger: **IIT Kanpur** reported **817 offers** on its first day, over **22% more** than a year earlier, as recruitment across IIT campuses grew in **AI, robotics and semiconductors**.",
+    "text": "For students heading into the workforce, the evidence is mixed. A study by MIT and Microsoft economists of more than **5,000 multinational companies** found that adopting **AI coding tools** cut hiring for technical roles by **29%**, mostly entry-level coding jobs, without raising layoffs. A fall survey of **3,510 U.S. employers** by the **Strada Education Foundation** found more of them saying AI is increasing entry-level hiring than reducing it, though **44%** reported more applications per opening than in 2025, much of it driven by candidates using AI.",
     "sources": [
      {
-      "name": "The Telegraph (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/technology/ai/articles/computer-science-degrees-become-useless-060000688.html"
+      "name": "Techstrong.ai",
+      "url": "https://techstrong.ai/articles/ai-begins-to-slow-entry-level-hiring-convincing-once-skeptical-economists/"
      },
      {
-      "name": "Deccan Herald",
-      "url": "https://www.deccanherald.com/education/ai-to-aerospace-what-early-placement-trends-at-iit-campuses-suggest-in-2026-4247852"
+      "name": "Strada Education Foundation",
+      "url": "https://www.strada.org/stories/entry-level-hiring-in-the-ai-era-from-ai-agents-to-a-shifting-career-ladder"
      }
     ]
    }
