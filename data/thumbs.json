@@ -44,7 +44,8 @@
   "src": "https://bsu-wpe-blogs.s3.amazonaws.com/wp-content/uploads/sites/34/2026/12/16131320/Canvas-Wrapped_-2026-1024x576.png",
   "credit": "Ball State Teaching Innovation Blog",
   "wide": true,
-  "wideChecked": "canvas-wrapped-2026.webp:2"
+  "wideChecked": "canvas-wrapped-2026.webp:2",
+  "wideTrusted": true
  },
  "carnegie-mellon-university-dealing-with-suspected-ai-powered-d4fcbe": {
   "file": null,
@@ -273,7 +274,8 @@
   "src": "https://www.hawaii.edu/news/wp-content/uploads/2026/03/system-ai-computer-image.jpeg",
   "credit": "University of Hawaiʻi News",
   "wide": true,
-  "wideChecked": "uh-mit-ai-courses.webp:2"
+  "wideChecked": "uh-mit-ai-courses.webp:2",
+  "wideTrusted": true
  },
  "uk-computing-grads-ai-jobs": {
   "file": "uk-computing-grads-ai-jobs.webp",
@@ -291,7 +293,8 @@
   "src": "https://www.unr.edu//main/images/news/2026/December/students-in-classroom.jpg",
   "credit": "University of Nevada, Reno",
   "wide": true,
-  "wideChecked": "unr-ai-grading-motivation.webp:2"
+  "wideChecked": "unr-ai-grading-motivation.webp:2",
+  "wideTrusted": true
  },
  "uva-chatgpt-edu": {
   "file": "uva-chatgpt-edu.webp",

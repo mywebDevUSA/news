@@ -105,7 +105,9 @@ On desktop each topic section can open with a wide, two-column card. It goes to 
 1. It has more than 5 readable words, not counting a logo, watermark or credit in the bottom-left corner.
 2. About half or more of it is one flat color (solid background).
 
-**Trusted publishers come first:** an image from a publisher listed in `data/trusted-sources.json` (matched by the story's source name, the part before "(via …)", or by its link's domain) can always be wide, whatever the checks find (`wideTrusted`). Edit that list to add or remove publishers.
+**Trusted publishers come first:** an image from a publisher listed in `data/trusted-sources.json` (matched by the story's source name, the part before "(via …)", by its link's domain, or for universities and colleges, community colleges included, by an academic address such as `.edu`, `.ac.uk` or `.edu.au`, listed in `academicSuffixes`) can always be wide, whatever the checks find (`wideTrusted`). Edit that list to add or remove publishers.
+
+**Reviewing new publishers:** `scripts/publisher_review.py` (run on GitHub after `widecheck.py`) collects stories whose images pass both checks but whose publisher isn't trusted or decided yet (`data/publisher-review.json`). At 20 stories it opens a GitHub issue labeled "publisher review" that tags the owner, with a checkbox per publisher. Tick the ones to trust and close the issue; the next headline run adds them to `data/trusted-sources.json` and records the rest as not trusted, so they aren't asked about again.
 
 Turned-down images still appear on regular cards. To overrule the check for a story, add `"wideHand": true` (or `false`) to its entry in `data/thumbs.json`. Test any image with `python scripts/widecheck.py path/to/image.webp`.
 

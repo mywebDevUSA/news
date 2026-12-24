@@ -143,6 +143,11 @@ def trusted_matcher():
         lst = []
     names = {x.get("name", "").strip().lower() for x in lst if x.get("name")}
     doms = [d.lower().removeprefix("www.") for x in lst for d in x.get("domains", [])]
+    try:
+        with open(TRUSTED, encoding="utf-8") as f:
+            suffixes = [x.lower() for x in json.load(f).get("academicSuffixes", [])]
+    except Exception:
+        suffixes = []
     def ok(item):
         name = re.split(r"\s*\(via ", item.get("source") or "")[0].strip().lower()
         if name in names:
@@ -151,6 +156,8 @@ def trusted_matcher():
             h = host_of(u or "")
             if h and any(h == d or h.endswith("." + d) for d in doms):
                 return True
+            if h and any(h.endswith(x) for x in suffixes):
+                return True  # a university or college site
         return False
     return ok
 

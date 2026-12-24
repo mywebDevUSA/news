@@ -1,5 +1,5 @@
 {
- "_about": "Publishers whose article images can always get the wide card on desktop, whatever scripts/widecheck.py finds. Match by the story's source name (the part before ' (via ...)') or by its link's domain. Edit freely: add or remove entries.",
+ "_about": "Publishers whose article images can always get the wide card on desktop, whatever scripts/widecheck.py finds. A story matches by its source name (the part before ' (via ...)'), by its link's domain, or, for universities and colleges (community colleges included), by an academic web address ending in one of academicSuffixes. Edit freely. New publishers whose images pass the image checks are sent for review in batches (scripts/publisher_review.py).",
  "sources": [
   {
    "name": "Associated Press",
@@ -161,7 +161,8 @@
   {
    "name": "Korea JoongAng Daily",
    "domains": [
-    "koreajoongangdaily.joins.com"
+    "koreajoongangdaily.joins.com",
+    "koreajoongangdaily.com"
    ]
   },
   {
@@ -187,6 +188,45 @@
    "domains": [
     "abc.net.au"
    ]
+  },
+  {
+   "name": "SBU News",
+   "domains": [
+    "stonybrook.edu"
+   ]
   }
+ ],
+ "academicSuffixes": [
+  ".edu",
+  ".ac.uk",
+  ".edu.au",
+  ".ac.nz",
+  ".ac.jp",
+  ".ac.kr",
+  ".edu.sg",
+  ".ac.in",
+  ".edu.in",
+  ".edu.cn",
+  ".edu.hk",
+  ".edu.tw",
+  ".ac.za",
+  ".ac.il",
+  ".edu.my",
+  ".ac.th",
+  ".edu.ph",
+  ".edu.pk",
+  ".ac.id",
+  ".edu.mx",
+  ".edu.br",
+  ".edu.co",
+  ".ac.ae",
+  ".edu.sa",
+  ".ac.ke",
+  ".edu.ng",
+  ".ac.ir",
+  ".edu.vn",
+  ".edu.tr",
+  ".ac.at",
+  ".ac.be"
  ]
 }

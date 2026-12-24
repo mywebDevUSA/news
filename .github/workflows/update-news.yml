@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # publisher_review.py opens and reads "publisher review" issues
 
 jobs:
   update:
@@ -31,9 +32,14 @@ jobs:
           python scripts/favicons.py
           python scripts/thumbnails.py
           python scripts/widecheck.py
+      - name: Ask the owner about new publishers (every 20 stories)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/publisher_review.py
       - name: Save new stories
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add data/news.json data/sources.json assets/favicons data/thumbs.json assets/thumbs
+          git add data/news.json data/sources.json assets/favicons data/thumbs.json assets/thumbs data/trusted-sources.json data/publisher-review.json
           git diff --cached --quiet || (git commit -m "Update news $(date -u +%F)" && git push)
