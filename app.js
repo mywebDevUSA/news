@@ -36,6 +36,7 @@
   // Match stories to sources by domain (ignoring "www."): the publisher's address if we have it,
   // else the story link; Google News links fall back to matching the source name.
   function sourceOf(i) {
+    if (i.original) return { domain: "", name: i.byline ? `By ${i.byline}` : SITE_NAME, via: "", file: "", own: true };
     let d = hostOf(i.sourceUrl || "");
     if (!d) { d = hostOf(i.url || ""); if (d === "news.google.com") d = ""; }
     let e = d && sources[d];
@@ -105,6 +106,7 @@
   }
   // The card's image, if any: { src, credit }. Article image first, else the story's illustration.
   function imageOf(i, src) {
+    if (i.original) return i.image ? { src: i.image, credit: i.imageCredit || `Image: ${SITE_NAME}` } : null;
     if (!IMAGE_TOPICS.has(i.category)) return null;
     const t = thumbs[i.id];
     if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${String(t.credit || src.name).replace(/\s*\(via [^)]*\)\s*$/i, "")}` }; // no "(via …)" on the image
@@ -129,6 +131,7 @@
   let wideIds = new Set();
   const WIDE_SEARCH = 6; // look for a strong image among this many top stories; none found = no wide card
   const strongImage = i => {
+    if (i.original) return !!i.image; // our own reporting with our own image
     const t = thumbs[i.id];
     // Order: your own setting (wideHand), then a trusted publisher (wideTrusted), then the image checks.
     return !!(t && t.file && ("wideHand" in t ? t.wideHand : (t.wideTrusted === true || t.wide === true)));
@@ -291,13 +294,14 @@
   // Stories that fit this week's seasonal note come right after free-for-.edu ones. Nothing is hidden.
   let boostHook = null;
   const rank = i => {
+    if (i.original && Date.now() - (i.addedAt || 0) < 14 * 864e5) return -1; // our reporting from the last 2 weeks leads
     if (i.freeEdu) return 0;
     if (boostHook && fits(i, boostHook)) return 0.5;
     if (filter === "tools" && i.forInstructors) return 1;
     return i.category === "tools" ? 2 : i.category === "research" ? 3 : i.category === "careers" ? 4 : 5;
   };
   const matchCat = (i, k) => k === "all" || (k === "free" ? !!i.freeEdu : k === "tools" ? (i.category === "tools" || !!i.forInstructors) : i.category === k);
-  const matchQ = i => !query || [i.title, i.summary, i.whyItMatters, i.source, i.offer, ...(i.tools || [])].join(" ").toLowerCase().includes(query);
+  const matchQ = i => !query || [i.title, i.summary, i.whyItMatters, i.source, i.byline, i.offer, ...(i.tools || [])].join(" ").toLowerCase().includes(query);
 
   function list() {
     boostHook = heroHook();
@@ -315,14 +319,14 @@
       ${trend ? `<span class="trend">Trending</span>` : ""}
       ${cardImage(i, im)}
       ${filter === "saved" || (archivedStory && archivedStory.id === i.id) ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
-      <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
+      <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.original ? `<span class="tag orig">Original reporting</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
       <h3>${esc(plain(i.title))}</h3>
       <div class="srcline">${favicon(src)}<span class="srcname">${esc(src.name)}</span><span class="dot" aria-hidden="true">·</span><span class="date" title="${esc(fmt(i.date))}">${esc(cardDate(i.date))}</span></div>
       ${i.summary ? `<p>${rich(i.summary)}</p>` : ""}
       ${i.whyItMatters ? `<div class="why"><h4>Why it matters</h4><p>${rich(i.whyItMatters)}</p></div>` : ""}
       <div class="actions">
-        ${u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"${src.via ? ` title="Opens on ${esc(src.via)}"` : ""}><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
+        ${i.original ? `<a class="src" href="${esc(i.url)}">Read the article <span aria-hidden="true">→</span></a>` : u ? `<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer"${src.via ? ` title="Opens on ${esc(src.via)}"` : ""}><span class="lead">Read at ${favicon(src)}</span> <span class="srcto">${esc(src.name)}</span> <span aria-hidden="true">→</span></a>` : "<span></span>"}
         <span class="btns">
           <button type="button" class="like" data-like="${esc(i.id)}" aria-pressed="${isLiked(i.id)}">${HEART}<span>${isLiked(i.id) ? "Liked" : "Like"}</span></button>
           <button type="button" class="save" data-save="${esc(i.id)}" aria-pressed="${isSaved(i.id)}">${svgUse("saved", "uicon")}<span>${isSaved(i.id) ? "Saved" : "Save"}</span></button>
@@ -640,7 +644,8 @@
   function embedParts(i) {
     const src = sourceOf(i), im = imageOf(i, src);
     return {
-      title: plain(i.title), url: safeUrl(i.url), publisher: src.name, date: fmt(i.date),
+      title: plain(i.title), url: safeUrl(i.url), publisher: i.original ? SITE_NAME : src.name, date: fmt(i.date),
+      original: !!i.original, byline: i.byline || "",
       img: im ? { src: absUrl(im.src), credit: im.credit } : null,
       summary: i.summary || "", why: i.whyItMatters || "", back: storyUrl(i.id),
     };
@@ -660,11 +665,13 @@
       p.img && o.image ? `<img src="${esc(p.img.src)}" width="${o.email ? 564 : 606}" alt="" style="display:block;width:100%;max-width:${o.email ? 564 : 606}px;height:auto;border:0;border-radius:8px;">
 <p style="margin:6px 0 14px;${font}font-size:12px;line-height:1.4;color:#555b63;">${esc(p.img.credit)}</p>` : "",
       `<h${h} style="margin:0 0 6px;${font}font-size:20px;line-height:1.3;color:#111111;">${esc(p.title)}</h${h}>`,
-      `<p style="margin:0 0 12px;${font}font-size:14px;line-height:1.4;color:#4a5059;">${esc(p.publisher)} · ${esc(p.date)}</p>`,
+      `<p style="margin:0 0 12px;${font}font-size:14px;line-height:1.4;color:#4a5059;">${p.original && p.byline ? `By ${esc(p.byline)} · ${esc(SITE_NAME)}` : esc(p.publisher)} · ${esc(p.date)}</p>`,
       p.summary && o.summary ? `<p style="margin:0 0 12px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.summary)}</p>` : "",
       p.why ? `<h${h2} style="margin:0 0 4px;${font}font-size:16px;line-height:1.4;color:#111111;">Why it matters</h${h2}>
 <p style="margin:0 0 14px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.why)}</p>` : "",
-      `<p style="margin:0;${font}font-size:16px;line-height:1.6;">${p.url ? `<a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full story at ${esc(p.publisher)}</a><br>` : ""}<a href="${esc(p.back)}" style="${link}">See this story on ${esc(SITE_NAME)}</a></p>`,
+      p.original
+        ? `<p style="margin:0;${font}font-size:16px;line-height:1.6;"><a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full article on ${esc(SITE_NAME)}</a></p>`
+        : `<p style="margin:0;${font}font-size:16px;line-height:1.6;">${p.url ? `<a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full story at ${esc(p.publisher)}</a><br>` : ""}<a href="${esc(p.back)}" style="${link}">See this story on ${esc(SITE_NAME)}</a></p>`,
     ].filter(Boolean).join("\n");
     if (o.email) {
       return `<table role="presentation" lang="en" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;border:1px solid #d9d9d6;border-radius:12px;border-collapse:separate;background:#ffffff;">
@@ -682,8 +689,8 @@ ${body}
       p.title, `${p.publisher} · ${p.date}`, "",
       p.summary && o.summary ? plain(p.summary) + "\n" : "",
       p.why ? `Why it matters: ${plain(p.why)}\n` : "",
-      p.url ? `Read the full story at ${p.publisher}: ${p.url}` : "",
-      `See this story on ${SITE_NAME}: ${p.back}`,
+      p.original ? `Read the full article on ${SITE_NAME}: ${p.url}` : p.url ? `Read the full story at ${p.publisher}: ${p.url}` : "",
+      p.original ? "" : `See this story on ${SITE_NAME}: ${p.back}`,
     ].filter(x => x !== "").join("\n");
   }
   function embedOptions() {
@@ -746,7 +753,10 @@ ${body}
 
   // ---------- share ----------
   // Links point back to this site (whatever domain it's on) and open the shared story.
-  const storyUrl = id => `${location.origin}${location.pathname}#story-${encodeURIComponent(id)}`;
+  const storyUrl = id => {
+    const a = articles.find(x => x.id === id);
+    return a ? a.url : `${location.origin}${location.pathname}#story-${encodeURIComponent(id)}`;
+  };
   const menu = $("sharemenu");
   let menuFor = null;
   function closeShare() { menu.hidden = true; if (menuFor) menuFor.setAttribute("aria-expanded", "false"); menuFor = null; }
@@ -844,14 +854,27 @@ ${body}
   }
   addEventListener("hashchange", showLinkedStory);
 
-  let lastLoad = 0, linkedShown = false;
+  let lastLoad = 0, linkedShown = false, articles = [];
+  // Our own articles (data/articles.json, built by scripts/build-site.mjs) become cards in their first category.
+  function fromArticle(a) {
+    const cats = (a.categories && a.categories.length ? a.categories : [a.category]).filter(Boolean);
+    const first = cats[0] || "policy";
+    return {
+      id: a.id, original: true, title: a.title, summary: a.summary || "", byline: a.byline || "",
+      date: a.date, updated: a.updated || "", url: new URL(a.url, location.href).href, source: SITE_NAME,
+      freeEdu: first === "free", category: first === "free" ? (cats.find(c => c !== "free") || "tools") : first,
+      image: a.image || "", imageAlt: a.imageAlt || "", imageCredit: a.imageCredit || "",
+      addedAt: Date.parse(a.date + "T12:00:00Z") || 0,
+    };
+  }
   function load() {
     lastLoad = Date.now();
     const side = u => fetch(u, { cache: "no-cache" }).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
-    const extras = Promise.all([side("data/sources.json"), side("data/thumbs.json"), side("data/illustrations.json")]);
+    const extras = Promise.all([side("data/sources.json"), side("data/thumbs.json"), side("data/illustrations.json"), side("data/articles.json")]);
     return fetch("data/news.json", { cache: "no-cache" })
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(data => extras.then(([sv, tv, iv]) => {
+      .then(data => extras.then(([sv, tv, iv, av]) => {
+        articles = Array.isArray(av) ? av.filter(a => a && a.title && a.url).map(fromArticle) : [];
         sources = sv && typeof sv === "object" ? sv : {};
         thumbs = tv && typeof tv === "object" ? tv : {};
         illustrations = {};
@@ -859,7 +882,7 @@ ${body}
         return data;
       }))
       .then(data => {
-        items = (data.items || []).filter(i => i && i.title);
+        items = [...articles, ...(data.items || []).filter(i => i && i.title)];
         intro = data.intro || null;
         updatedAt = data.updatedAt || "";
         setMeta();

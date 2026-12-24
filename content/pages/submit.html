@@ -1,0 +1,139 @@
+---
+title: Submit a story
+description: Send original reporting on AI in higher education to our editor for fact-checking and publication.
+---
+<p class="lede">We publish original reporting on AI in colleges and universities: interviews, surveys, records requests and breaking news. Every submission is fact-checked by our editor before it's published.</p>
+
+<section class="standards-box" aria-labelledby="std">
+  <h2 id="std">Before you submit: our standards</h2>
+  <ul>
+    <li><strong>Every factual claim links to or names its source.</strong></li>
+    <li><strong>Figures are checked against the source data</strong>, not copied from another article.</li>
+    <li><strong>Disclose conflicts of interest</strong> and any use of AI tools in your reporting or writing.</li>
+    <li><strong>We correct errors openly:</strong> if we publish a mistake, we fix it and add a note at the bottom of the article.</li>
+  </ul>
+  <p>Read the full <a href="/standards/">standards &amp; ethics</a> and our <a href="/terms/">contributor terms</a>. Prefer email for a quick tip? See <a href="/about/#contact">contact details</a>.</p>
+</section>
+
+<form class="subform" id="subform" novalidate enctype="multipart/form-data" aria-describedby="formhelp">
+  <p class="help" id="formhelp">Fields marked <span class="req">(required)</span> must be filled in.</p>
+  <div id="errsum" class="standards-box" role="alert" tabindex="-1" hidden></div>
+
+  <fieldset>
+    <legend>Your article</legend>
+    <div class="field">
+      <label for="headline">Headline <span class="req">(required)</span></label>
+      <input type="text" id="headline" name="headline" maxlength="140" required autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="summary">Summary <span class="req">(required)</span></label>
+      <p class="help" id="summary-help">One or two sentences. Shown on the article's card and in link previews. Up to 300 characters.</p>
+      <textarea id="summary" name="summary" maxlength="300" rows="3" required aria-describedby="summary-help"></textarea>
+    </div>
+    <fieldset class="checks" id="cats" aria-describedby="cats-help">
+      <legend>Categories <span class="req">(required, choose one or more)</span></legend>
+      <p class="help" id="cats-help">The article's card appears in the first category you choose.</p>
+      <label><input type="checkbox" name="categories" value="free"> Free for .edu</label>
+      <label><input type="checkbox" name="categories" value="tools"> Campus AI tools</label>
+      <label><input type="checkbox" name="categories" value="research"> Research</label>
+      <label><input type="checkbox" name="categories" value="policy"> Policy</label>
+      <label><input type="checkbox" name="categories" value="careers"> Careers</label>
+    </fieldset>
+    <div class="field">
+      <label for="body">Article text <span class="req">(required)</span></label>
+      <p class="help" id="body-help">Leave a blank line between paragraphs. Link each source like this: <code>[the survey](https://example.edu/survey)</code>. Start a line with <code>## </code> for a subheading. The publication date is added when we publish.</p>
+      <textarea id="body" name="body" required aria-describedby="body-help"></textarea>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Images (optional, up to 3)</legend>
+    <p class="help">JPEG, PNG or WebP, up to 5 MB each. Describe each image for readers who can't see it, and say who took or owns it. The first image is shown at the top of the article.</p>
+    <div class="imgrow" data-img="1">
+      <div class="field"><label for="img1">Image 1</label><input type="file" id="img1" name="image1" accept="image/jpeg,image/png,image/webp"></div>
+      <div class="field"><label for="alt1">Description of image 1 (alt text)</label><input type="text" id="alt1" name="alt1" maxlength="250"></div>
+      <div class="field"><label for="credit1">Credit for image 1</label><input type="text" id="credit1" name="credit1" maxlength="120" placeholder="Photo: Jane Doe"></div>
+    </div>
+    <div class="imgrow" data-img="2">
+      <div class="field"><label for="img2">Image 2</label><input type="file" id="img2" name="image2" accept="image/jpeg,image/png,image/webp"></div>
+      <div class="field"><label for="alt2">Description of image 2 (alt text)</label><input type="text" id="alt2" name="alt2" maxlength="250"></div>
+      <div class="field"><label for="credit2">Credit for image 2</label><input type="text" id="credit2" name="credit2" maxlength="120"></div>
+    </div>
+    <div class="imgrow" data-img="3">
+      <div class="field"><label for="img3">Image 3</label><input type="file" id="img3" name="image3" accept="image/jpeg,image/png,image/webp"></div>
+      <div class="field"><label for="alt3">Description of image 3 (alt text)</label><input type="text" id="alt3" name="alt3" maxlength="250"></div>
+      <div class="field"><label for="credit3">Credit for image 3</label><input type="text" id="credit3" name="credit3" maxlength="120"></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Sources</legend>
+    <div class="field">
+      <label for="sources">List your sources <span class="req">(required)</span></label>
+      <p class="help" id="sources-help">Links, documents and data sets, and each person you interviewed: name, title, date, and how (in person, phone, email). If a source asked not to be named, describe them here and we'll follow up privately.</p>
+      <textarea id="sources" name="sources" required aria-describedby="sources-help"></textarea>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>About you</legend>
+    <div class="field">
+      <label for="byline">Your name, as it should appear on the article <span class="req">(required)</span></label>
+      <input type="text" id="byline" name="byline" maxlength="100" required autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="email">Email <span class="req">(required)</span></label>
+      <p class="help" id="email-help">So our editor can reach you while fact-checking. Never published or shared; see our <a href="/privacy/">privacy policy</a>.</p>
+      <input type="email" id="email" name="email" maxlength="200" required autocomplete="email" aria-describedby="email-help">
+    </div>
+    <div class="field">
+      <label for="role">Your role or affiliation</label>
+      <input type="text" id="role" name="role" maxlength="150" placeholder="For example: graduate student, University of Arizona">
+    </div>
+    <fieldset class="checks">
+      <legend>Do you have a conflict of interest? <span class="req">(required)</span></legend>
+      <p class="help">For example, you work for, are paid by or invest in someone in the story.</p>
+      <label><input type="radio" name="conflict" value="no" required> No</label>
+      <label><input type="radio" name="conflict" value="yes"> Yes</label>
+    </fieldset>
+    <div class="field" id="conflict-more" hidden>
+      <label for="conflictDetails">Describe the conflict <span class="req">(required)</span></label>
+      <textarea id="conflictDetails" name="conflictDetails" rows="3"></textarea>
+    </div>
+    <fieldset class="checks">
+      <legend>Did you use AI tools to research or write this article? <span class="req">(required)</span></legend>
+      <label><input type="radio" name="aiUse" value="no" required> No</label>
+      <label><input type="radio" name="aiUse" value="yes"> Yes</label>
+    </fieldset>
+    <div class="field" id="ai-more" hidden>
+      <label for="aiDetails">How did you use them? <span class="req">(required)</span></label>
+      <textarea id="aiDetails" name="aiDetails" rows="3"></textarea>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Updating a published article? (optional)</legend>
+    <div class="field">
+      <label for="updates">Link to the article you're correcting or updating</label>
+      <input type="url" id="updates" name="updates" maxlength="300" placeholder="https://collegeainews.netlify.app/articles/…">
+    </div>
+    <div class="field">
+      <label for="updateNote">What changed?</label>
+      <textarea id="updateNote" name="updateNote" rows="3"></textarea>
+    </div>
+  </fieldset>
+
+  <fieldset class="checks">
+    <legend>Agreements <span class="req">(required)</span></legend>
+    <label><input type="checkbox" id="standardsOk" name="standardsOk" value="yes" required><span>Every factual claim links to or names its source, and I've checked figures against the source data.</span></label>
+    <label><input type="checkbox" id="termsOk" name="termsOk" value="yes" required><span>I agree to the <a href="/terms/">contributor terms</a>: I own my original work and allow it to be published, and it may be edited for accuracy and readability.</span></label>
+  </fieldset>
+
+  <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+
+  <div class="submitrow">
+    <button type="submit" class="submitbtn" id="sendbtn">Submit for fact-checking</button>
+    <p class="formstatus" id="formstatus" role="status" aria-live="polite"></p>
+  </div>
+</form>
+<script src="/submit.js"></script>

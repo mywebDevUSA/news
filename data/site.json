@@ -1,0 +1,7 @@
+{
+ "_about": "Site details used by scripts/build-site.mjs on every page. Replace the bracketed placeholders.",
+ "name": "AI in higher education",
+ "url": "https://collegeainews.netlify.app",
+ "owner": "[Site owner name]",
+ "description": "Original reporting on AI in colleges and universities: interviews, surveys, records requests and breaking news."
+}

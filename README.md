@@ -96,6 +96,42 @@ node scripts/check-style.mjs --fix
 
 It fixes the clear-cut cases and lists anything left to fix or review. Add words to the list in `style.mjs` if you spot others.
 
+## Original reporting and site pages
+
+Besides the news briefing, the site publishes its own articles and a few fixed pages. All are built by `scripts/build-site.mjs` from text files, and GitHub rebuilds them whenever those files change (`.github/workflows/build-site.yml`).
+
+| Text file | Page |
+|---|---|
+| `content/articles/YYYY/MM/<slug>.md` | `/articles/YYYY/MM/<slug>/`: the article (its address never changes) |
+| `content/pages/about.md`, `standards.md`, `privacy.md`, `terms.md` | `/about/`, `/standards/`, `/privacy/`, `/terms/` |
+| `content/pages/submit.html` (+ `submit.js`) | `/submit/`: the submission form |
+| (all articles) | `/archive/` and `/archive/YYYY/MM/`, `/feed.xml` (RSS), `data/articles.json` (home page cards) |
+
+An article file starts with details between `---` lines, then the text in Markdown:
+
+```
+---
+title: "Headline"
+slug: short-lowercase-words        # part of the permanent address; never change it
+byline: Jane Doe
+date: 2026-12-24                   # publication date (also part of the address)
+updated: 2026-12-26                # add when the article changes after publication
+categories: [research, policy]     # free, tools, research, policy, careers; the card uses the first
+summary: "One or two sentences for cards and link previews."
+image: assets/articles/2026/12/short-lowercase-words/lead.webp
+imageAlt: "Description of the image"
+imageCredit: "Photo: Jane Doe"
+corrections:
+  - date: 2026-12-26
+    note: An earlier version misstated the number of courses surveyed.
+---
+Article text. Link sources like [the survey](https://example.edu/survey). Use ## for subheadings.
+```
+
+Each article page has link-preview tags (title, description, image), structured data for search engines, the byline, publication and "Updated" dates, and a Corrections section at the bottom when there are corrections. New articles from the last two weeks lead their section on the home page with an "Original reporting" label. Site name, address and owner are in `data/site.json`; replace the bracketed placeholders there, in `index.html`'s footer and in `content/pages/`.
+
+The submission form checks every field, keeps a draft on the contributor's device, and posts to `/api/submit`. Until that server part is switched on, it tells contributors that nothing was sent.
+
 ## Like button and "Trending"
 
 Each card has **Like**, **Save** and **Share**. Likes and "Read at" clicks are kept **only in the reader's own browser** (`localStorage` keys `likes` and `reads`); nothing is sent anywhere. In each topic, the reader's top story over the past 7 days gets a yellow **Trending** label in its top-left corner: a like counts 2, each read click 1, and the score must be at least 1, so a single like or click is enough (`TRENDING_MIN` in `app.js`).

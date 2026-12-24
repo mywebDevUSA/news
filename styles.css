@@ -211,3 +211,12 @@ main.wrap{padding-top:24px;padding-bottom:40px}
 .card .btns{gap:6px}
 .card .btns .like,.card .btns .save,.card .btns .share{padding:8px 12px}
 @media (max-width:420px){ .card .btns .like,.card .btns .save,.card .btns .share{padding:8px 10px} }
+
+/* Our own articles on the home page, and site links */
+.tag.orig{background:var(--accent);color:#111}
+.sitenav{margin-top:6px}
+.homefoot nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:6px}
+.homefoot nav a{color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;padding:10px 0}
+.homefoot nav a:hover{text-decoration:underline;text-underline-offset:3px}
+.homefoot .copy{font-size:14px;color:var(--slate)}
+.homefoot .copy a{color:inherit}
