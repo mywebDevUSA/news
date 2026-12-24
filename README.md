@@ -96,6 +96,17 @@ node scripts/check-style.mjs --fix
 
 It fixes the clear-cut cases and lists anything left to fix or review. Add words to the list in `style.mjs` if you spot others.
 
+## Wide cards (desktop)
+
+On desktop each topic section can open with a wide, two-column card. It goes to the highest-ranked story in that section whose **own article image** is strong; illustrations never get it. If no story qualifies, the section has no wide card.
+
+`scripts/widecheck.py` (run on GitHub after `thumbnails.py`; needs Tesseract) marks each article image in `data/thumbs.json` with `"wide": true/false`. An image is turned down (`wideWhy` says why) if either:
+
+1. It has more than 5 readable words, not counting a logo, watermark or credit in the bottom-left corner.
+2. About half or more of it is one flat color (solid background).
+
+Turned-down images still appear on regular cards. To overrule the check for a story, add `"wideHand": true` (or `false`) to its entry in `data/thumbs.json`. Test any image with `python scripts/widecheck.py path/to/image.webp`.
+
 ## One card per story
 
 Several outlets often cover the same news with different headlines ("UVA to offer free ChatGPT access…" and "UVA opens ChatGPT Edu… on Jan. 5"). `scripts/dupes.mjs` holds the shared "same story?" test: it weights words by how rare they are in the feed, so sharing "UVA" counts for far more than sharing "students".

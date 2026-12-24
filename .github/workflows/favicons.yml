@@ -27,9 +27,11 @@ jobs:
       - name: Fetch source favicons and article images
         continue-on-error: true
         run: |
-          pip install --quiet pillow cairosvg || pip install --quiet pillow
+          pip install --quiet pillow cairosvg pytesseract || pip install --quiet pillow pytesseract
+          sudo apt-get install -y -qq tesseract-ocr >/dev/null || true
           python scripts/favicons.py
           python scripts/thumbnails.py
+          python scripts/widecheck.py
       - name: Save favicons
         run: |
           git config user.name "news-bot"

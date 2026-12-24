@@ -117,10 +117,27 @@
 
   // ---------- topic sections (desktop and tablet) ----------
   // From about 740px wide the stories are grouped into topic sections with fixed 2- or 3-column grids
-  // (see styles.css; on desktop the first card of each topic section spans two columns). Phones keep the single list of cards.
+  // (see styles.css; on desktop a story with a strong article image opens each topic section as a two-column card). Phones keep the single list of cards.
   const SECTIONS = [["free", "Free for .edu"], ["tools", "Campus AI tools"], ["research", "Research"], ["policy", "Policy"], ["careers", "Careers"]];
   const wideMQ = window.matchMedia ? window.matchMedia("(min-width: 740px)") : { matches: false };
+  // Desktop (3 columns): each topic section may open with a wide, two-column card. Only a story whose
+  // own article image passed the strong-image checks (scripts/widecheck.py) gets it, never an illustration.
+  const desktopMQ = window.matchMedia ? window.matchMedia("(min-width: 1160px)") : { matches: false };
+  let wideIds = new Set();
+  const strongImage = i => {
+    const t = thumbs[i.id];
+    return !!(t && t.file && ("wideHand" in t ? t.wideHand : t.wide === true));
+  };
+  // Put the highest-ranked story with a strong image first in its section and mark it wide.
+  const withWide = list => {
+    if (!desktopMQ.matches) return list;
+    const w = list.find(strongImage);
+    if (!w) return list;
+    wideIds.add(w.id);
+    return [w, ...list.filter(i => i !== w)];
+  };
   const sectionHTML = (topic, title, list, first) => {
+    if (title) list = withWide(list);
     eagerIds = new Set(first ? list.slice(0, 3).map(i => i.id) : []);
     return `<section class="topicsec sec-${topic}"${title ? ` aria-labelledby="sec-${topic}"` : ` aria-label="Stories"`}>
       ${title ? `<header class="sechead">${topicIcon(topic, "secicon")}<h2 id="sec-${topic}">${esc(title)}</h2></header>` : ""}
@@ -130,6 +147,7 @@
   // All stories: one section per topic, in tab order. A topic tab: one section. Seasonal lists: no header.
   function sectioned(list, k) {
     assignIllustrations(list);
+    wideIds = new Set();
     let out;
     if (k === "all") {
       const groups = SECTIONS.map(([t, title]) => [t, title, list.filter(i => (primaryTopic(i) || "policy") === t)]).filter(g => g[2].length);
@@ -250,7 +268,7 @@
     const u = safeUrl(i.url);
     const src = sourceOf(i);
     const im = imageOf(i, src);
-    return `<article class="card${im ? " has-thumb" : ""}" id="story-${esc(i.id)}">
+    return `<article class="card${im ? " has-thumb" : ""}${wideIds.has(i.id) ? " wide" : ""}" id="story-${esc(i.id)}">
       ${cardImage(i, im)}
       ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
@@ -389,6 +407,7 @@
 
   // Re-draw when the window crosses the phone/tablet width (sections on, sections off).
   if (wideMQ.addEventListener) wideMQ.addEventListener("change", () => { if (items.length) render(); });
+  if (desktopMQ.addEventListener) desktopMQ.addEventListener("change", () => { if (items.length) render(); });
 
   function setMeta() {
     const ago = updatedAt ? timeAgo(updatedAt) : "";
