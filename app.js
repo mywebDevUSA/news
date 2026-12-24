@@ -104,7 +104,7 @@
   function imageOf(i, src) {
     if (!IMAGE_TOPICS.has(i.category)) return null;
     const t = thumbs[i.id];
-    if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${t.credit || src.name}` };
+    if (t && t.file) return { src: `assets/thumbs/${encodeURIComponent(t.file)}`, credit: `Image: ${String(t.credit || src.name).replace(/\s*\(via [^)]*\)\s*$/i, "")}` }; // "The Telegraph (via Yahoo Finance)" -> "The Telegraph"
     const il = pickedIllustration.get(i.id);
     return il ? { src: `assets/illustrations/${il.file.split("/").map(encodeURIComponent).join("/")}`, credit: "Illustration" } : null;
   }
