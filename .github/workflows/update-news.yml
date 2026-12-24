@@ -32,6 +32,7 @@ jobs:
           python scripts/favicons.py
           python scripts/thumbnails.py
           python scripts/widecheck.py
+          node scripts/archive-stories.mjs || true
       - name: Ask the owner about new publishers (every 20 stories)
         continue-on-error: true
         env:
@@ -41,5 +42,5 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add data/news.json data/sources.json assets/favicons data/thumbs.json assets/thumbs data/trusted-sources.json data/publisher-review.json
+          git add data/news.json data/sources.json assets/favicons data/thumbs.json assets/thumbs data/trusted-sources.json data/publisher-review.json data/stories
           git diff --cached --quiet || (git commit -m "Update news $(date -u +%F)" && git push)

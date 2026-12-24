@@ -180,6 +180,7 @@
   let hooksData = { hooks: [], fallback: null }, eventsData = [];
   let settings = {}, hookDismissed = new Set(), worldDismissed = new Set(), visits = 0;
   let hookView = null; // the hook whose stories are being shown, if any
+  let archivedStory = null; // a story opened from a link after it left the feed
   try {
     settings = JSON.parse(localStorage.getItem("settings") || "{}") || {};
     hookDismissed = new Set(JSON.parse(localStorage.getItem("hookDismissed") || "[]"));
@@ -232,6 +233,7 @@
   const heroHook = () => { const a = activeHooks(); return a.length ? a[0].hook : null; };
   const fits = (i, h) => !!(S && h && S.matches(i, h));
 
+  const findStory = id => items.find(x => x.id === id) || (archivedStory && archivedStory.id === id ? archivedStory : null) || (saved.find(x => x.key === id) || {}).data;
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // Text from news.json may mark key words as **bold**; everything else stays plain text.
   const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
@@ -312,7 +314,7 @@
     return `<article class="card${im ? " has-thumb" : ""}${wideIds.has(i.id) ? " wide" : ""}${trend ? " trending" : ""}" id="story-${esc(i.id)}">
       ${trend ? `<span class="trend">Trending</span>` : ""}
       ${cardImage(i, im)}
-      ${filter === "saved" ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
+      ${filter === "saved" || (archivedStory && archivedStory.id === i.id) ? "" : `<button type="button" class="x" data-dismiss="${esc(i.id)}" aria-label="Dismiss: ${esc(plain(i.title))}" title="Dismiss">×</button>`}
       <div class="row">${topicIcon(primaryTopic(i))}<strong class="topicname">${esc(i.freeEdu ? "Free with .edu" : (LABEL[i.category] || "News"))}</strong>${i.freeEdu && LABEL[i.category] ? `<span class="dot" aria-hidden="true">·</span><span class="subtopic">${esc(LABEL[i.category])}</span>` : ""}${i.forInstructors ? `<span class="tag teach">For instructors</span>` : ""}${(i.tools || []).map(t => `<span class="tool">${esc(t)}</span>`).join("")}${isNew ? `<span class="new">New</span>` : ""}</div>
       ${i.offer ? `<div class="offer">${rich(i.offer)}</div>` : ""}
       <h3>${esc(plain(i.title))}</h3>
@@ -442,6 +444,14 @@
     $("chips").innerHTML = CATS.map(([k, l]) =>
       `<button type="button" data-k="${k}" aria-pressed="${k === filter}">${k === "saved" ? svgUse("saved", "uicon") : k === "all" ? "" : topicIcon(k, "cicon")}<span>${l}</span><span class="n">${k === "saved" ? saved.length : items.filter(i => !dismissed.has(i.id) && matchCat(i, k)).length}</span></button>`).join("");
     renderIntro();
+    if (archivedStory) {
+      $("intro").hidden = true;
+      $("grid").classList.remove("sectioned");
+      assignIllustrations([archivedStory]);
+      $("grid").innerHTML = `<div class="archivehead"><p>This story is from our archive. It's no longer in the latest news.</p>
+        <button type="button" class="share" data-archiveback>← Latest stories</button></div>${card(archivedStory)}`;
+      return;
+    }
     if (hookView) { $("intro").hidden = true; renderHookView(); return; }
     if (filter === "saved") { renderSaved(); return; }
     const l = list();
@@ -462,6 +472,7 @@
   }
 
   $("chips").addEventListener("click", e => {
+    if (archivedStory && e.target.closest("[data-k]")) { archivedStory = null; history.replaceState(null, "", location.pathname + location.search); }
     const b = e.target.closest("button[data-k]");
     if (!b) return;
     filter = b.dataset.k; hookView = null;
@@ -485,7 +496,7 @@
     const s1 = e.target.closest("[data-save]");
     if (s1) {
       const id = s1.dataset.save;
-      const it = items.find(i => i.id === id) || (saved.find(x => x.key === id) || {}).data;
+      const it = findStory(id);
       if (!it) return true;
       const r = toggleSave(id, "story", it);
       render();
@@ -524,6 +535,12 @@
       render();
       const again = document.querySelector(`[data-like="${CSS.escape(id)}"]`);
       if (again) again.focus();
+      return;
+    }
+    if (e.target.closest("[data-archiveback]")) {
+      archivedStory = null;
+      history.replaceState(null, "", location.pathname + location.search);
+      render(); window.scrollTo(0, 0);
       return;
     }
     if (onSaveClick(e) || onHookClick(e)) return;
@@ -647,7 +664,7 @@
       p.summary && o.summary ? `<p style="margin:0 0 12px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.summary)}</p>` : "",
       p.why ? `<h${h2} style="margin:0 0 4px;${font}font-size:16px;line-height:1.4;color:#111111;">Why it matters</h${h2}>
 <p style="margin:0 0 14px;${font}font-size:16px;line-height:1.5;color:#111111;">${rich(p.why)}</p>` : "",
-      `<p style="margin:0;${font}font-size:16px;line-height:1.6;">${p.url ? `<a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full story at ${esc(p.publisher)}</a><br>` : ""}<a href="${esc(p.back)}" style="${link}">More news on ${esc(SITE_NAME)}</a></p>`,
+      `<p style="margin:0;${font}font-size:16px;line-height:1.6;">${p.url ? `<a href="${esc(p.url)}" style="${link}font-weight:bold;">Read the full story at ${esc(p.publisher)}</a><br>` : ""}<a href="${esc(p.back)}" style="${link}">See this story on ${esc(SITE_NAME)}</a></p>`,
     ].filter(Boolean).join("\n");
     if (o.email) {
       return `<table role="presentation" lang="en" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;border:1px solid #d9d9d6;border-radius:12px;border-collapse:separate;background:#ffffff;">
@@ -666,7 +683,7 @@ ${body}
       p.summary && o.summary ? plain(p.summary) + "\n" : "",
       p.why ? `Why it matters: ${plain(p.why)}\n` : "",
       p.url ? `Read the full story at ${p.publisher}: ${p.url}` : "",
-      `More news on ${SITE_NAME}: ${p.back}`,
+      `See this story on ${SITE_NAME}: ${p.back}`,
     ].filter(x => x !== "").join("\n");
   }
   function embedOptions() {
@@ -694,7 +711,7 @@ ${body}
     $("embStatus").textContent = "";
   }
   function openEmbed(id, opener) {
-    embItem = items.find(x => x.id === id) || (saved.find(x => x.key === id) || {}).data;
+    embItem = findStory(id);
     if (!embItem) return;
     embOpener = opener;
     $("embStory").textContent = plain(embItem.title);
@@ -735,7 +752,7 @@ ${body}
   function closeShare() { menu.hidden = true; if (menuFor) menuFor.setAttribute("aria-expanded", "false"); menuFor = null; }
   function openShare(btn) {
     if (menuFor === btn) { closeShare(); return; }
-    const i = items.find(x => x.id === btn.dataset.share);
+    const i = findStory(btn.dataset.share);
     if (!i) return;
     const url = storyUrl(i.id), title = plain(i.title);
     const text = `${title} — via AI in higher education`;
@@ -783,11 +800,38 @@ ${body}
   addEventListener("resize", closeShare);
 
   // ---------- open a shared story ----------
-  function showLinkedStory() {
+  // A link to a story that has left the feed opens its archived copy (data/stories/<id>.json);
+  // a story merged into another opens the one that was kept.
+  async function fetchArchived(id, hops = 0) {
+    if (!/^[a-z0-9][a-z0-9-]{0,150}$/.test(id) || hops > 3) return null;
+    const live = items.find(i => i.id === id);
+    if (live) return { live };
+    try {
+      const r = await fetch(`data/stories/${id}.json`, { cache: "no-cache" });
+      if (!r.ok) return null;
+      const st = await r.json();
+      if (st && st.mergedInto) return fetchArchived(st.mergedInto, hops + 1);
+      return st && st.title ? { archived: st } : null;
+    } catch (e) { return null; }
+  }
+  async function showLinkedStory() {
     const m = /^#story-(.+)$/.exec(location.hash);
-    if (!m || !items.length) return;
-    const id = decodeURIComponent(m[1]);
-    if (!items.some(i => i.id === id)) return;
+    if (!m || !items.length) { if (archivedStory && !m) { archivedStory = null; render(); } return; }
+    let id = decodeURIComponent(m[1]);
+    if (!items.some(i => i.id === id)) {
+      const found = await fetchArchived(id);
+      if (!found) { toast("That story is no longer available. Here are the latest stories."); return; }
+      if (found.archived) {
+        archivedStory = found.archived;
+        filter = "all"; query = ""; hookView = null; $("q").value = "";
+        render();
+        const el = document.getElementById(`story-${archivedStory.id}`);
+        if (el) el.scrollIntoView({ block: "start" });
+        return;
+      }
+      id = found.live.id;
+    }
+    archivedStory = null;
     if (dismissed.delete(id)) saveDismissed();
     filter = "all"; query = ""; hookView = null; $("q").value = "";
     render();

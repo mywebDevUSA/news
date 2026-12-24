@@ -106,7 +106,11 @@ The **Embed** button on each card opens a dialog that builds a copy of the story
 
 - HTML versions use inline styles only (course sites and email strip style sheets); the email version is a single table so it survives Gmail and Outlook. **Copy formatted** puts rich text on the clipboard for editors with no HTML view and for email; **Copy code** copies the HTML.
 - Accessibility: a real heading at the level the instructor picks (Heading 2–4, "Why it matters" one level below), the image marked decorative (`alt=""`) with a visible credit, descriptive underlined links ("Read the full story at …"), text contrast of 7:1 or more, and `lang="en"`.
-- Images and links point to whichever copy of the site the instructor is on, so copy embeds from the live site. Article images stay on the site for a year after their story leaves the feed (`KEEP_DAYS` in `scripts/thumbnails.py`), so older embeds keep their picture.
+- The link back ("See this story on …") opens the story itself, even after it leaves the feed (see **Story archive**). Images and links point to whichever copy of the site the instructor is on, so copy embeds from the live site. Article images stay on the site for a year after their story leaves the feed (`KEEP_DAYS` in `scripts/thumbnails.py`), so older embeds keep their picture.
+
+## Story archive
+
+`scripts/archive-stories.mjs` (run on GitHub after each headline pull and briefing push) keeps a copy of every story at `data/stories/<id>.json`. When a shared link or embed points to a story that has left the feed, the site shows that story on its own with a note that it's from the archive. A duplicate that was merged away (`mergedIds`, or a link listed in the kept story's `alsoSeen`) points to the story that was kept. Links to unknown stories open the front page with a short note.
 
 ## Wide cards (desktop)
 
