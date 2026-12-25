@@ -1,59 +1,28 @@
 {
- "updatedAt": "2026-12-25T06:41:56.885Z",
+ "updatedAt": "2026-12-25T06:50:08Z",
  "items": [
   {
-   "id": "from-college-campuses-to-school-classrooms-how-insights-764e2d",
-   "title": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "sourceTitle": "From College Campuses to School Classrooms: How iNSIGHTS Is Building India's Student-Centric AI Ecosystem",
-   "summary": "",
-   "whyItMatters": "",
+   "id": "rutgers-union-human-teaching",
+   "title": "Rutgers faculty union wants a contract guarantee that no classes are taught by AI",
+   "sourceTitle": "Rutgers professors want guarantee classes will be taught by humans",
+   "summary": "**Rutgers University's** largest faculty union, with about **5,000 members**, wants its next contract to guarantee that **no classes are taught by AI** and to keep members' course materials and research from being used to train **language models**. Members have worked under an expired contract since **June 30**; Rutgers says technology can support teaching but cannot replace human expertise, while keeping its authority over staffing and technology use.",
+   "whyItMatters": "This is one of the first attempts by a faculty union to write **limits on AI teaching** into a labor contract. If it succeeds, faculty at other universities may push for similar **intellectual property** and staffing protections, and instructors everywhere have a stake in how campus AI deals use their **course materials**.",
    "category": "policy",
    "freeEdu": false,
-   "forInstructors": false,
+   "forInstructors": true,
    "offer": "",
    "tools": [],
-   "date": "2026-12-24",
-   "source": "Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdl8zR1Y4OUpJc1VSbWlxamF3WGRvZVFYSk1OQU5oR0N5T0VxY19ZSDNfeDNyRzNjQ2RPSmVQUVExOWlWQ2VQS0FBckwxNWJLZzkzWXRjaV8xTDQ4RHd4czZzRW4yS1RiMHJOX0VfVjE0VDBpdW53NlVKX0tDSUMxT3BWVjBmQnpPWDJTYWM0M2o2czA0d3RHUjMwS1YwS1BpOURYZW1Vem9OazJJMjQ0MDloQkV0WVV5c1RxdmRoQWJQb1hKYUZDY1Flanc1eUhBYlRVSUJSU3ZUallCa2dYZF9n?oc=5",
-   "sourceUrl": "https://www.bignewsnetwork.com",
-   "addedAt": 1798180916885,
-   "curated": false
-  },
-  {
-   "id": "academician-mahul-brahma-explores-impact-of-gen-ai-d67780",
-   "title": "Academician Mahul Brahma Explores Impact Of Gen AI On Higher Education In India And UK",
-   "sourceTitle": "Academician Mahul Brahma Explores Impact Of Gen AI On Higher Education In India And UK",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "Indiablooms",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNem44MkJUR2h1dVZRTU5DOTdJU056MThVcVF4WVpaeVVKdXVoX21DcmtUQ3hvNjdCT3RwbzhzejJuTlNWYmZvYlQ2dlpMRnJiM2JBemhhcW9oZ0hiWENYTlBHb1B6QWN0YmFObWdVNWpDMFFYQi12dldsb28yb05tbTBhcW85R2lWT2hGYVdMVDlzT1MxY1VENkNFcF9vWUJXRXBqUVhNRENOWm96NzVhVE5oa09INWhpalMzOHNURlVqRFpKZlE?oc=5",
-   "sourceUrl": "https://www.indiablooms.com",
-   "addedAt": 1798180916885,
-   "curated": false
-  },
-  {
-   "id": "sahmyook-university-develops-ai-based-technology-for-producing-2bcc08",
-   "title": "Sahmyook University Develops AI-Based Technology for Producing Short- and Mid-Form Videos",
-   "sourceTitle": "Sahmyook University Develops AI-Based Technology for Producing Short- and Mid-Form Videos",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-24",
-   "source": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BbE1OVjhqb04tT250YlhBenE5cEZFTUN5OWFWMHl5dU9FRVU1RFVaSFpGWExwV1hmY0dTcm1RdGtlWmsyYlY3WHZ3TUphVnk0SWlRbDk3Ukl0dWVibzlad0xOOVU?oc=5",
-   "sourceUrl": "https://www.asiae.co.kr",
-   "addedAt": 1798180916885,
-   "curated": false
+   "tags": [
+    "faculty-careers",
+    "institutional-policy",
+    "ai-ethics"
+   ],
+   "date": "2026-12-23",
+   "source": "WBGO",
+   "url": "https://www.wbgo.org/news/2026-12-23/rutgers-professors-want-guarantee-classes-will-be-taught-by-humans",
+   "sourceUrl": "https://www.wbgo.org",
+   "addedAt": 1798181408908,
+   "curated": true
   },
   {
    "id": "ai-in-higher-education-benefits-and-challenges-for-62eae3",
@@ -208,42 +177,6 @@
     "research",
     "student-perspectives"
    ]
-  },
-  {
-   "id": "students-outraged-after-stanford-university-uses-ai-to-7f53a0",
-   "title": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "sourceTitle": "Students outraged after Stanford University uses AI to alter race, appearances in promotional photo",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "policy",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1hoemxIUTYzckY1Yy1zYzRoZ19ia19Pem14dmVpanpxbVJpSk5ZQkpzUGxXN0VCV3JVelZNc0tuTXg4aW1WSGtnbHVSTWtFdDdxOURnOTE2cXc0SFFNTzB0M1gyQzV5RmtlMEtvVFlPcHVpVmZad3pmN29UdGIxZlRKclNmTEhIemUwai1rMXM0U0J6eW5xR0p3elJ0YWQx0gGmAUFVX3lxTE8yQzgySngxdG81TURBNXptcUxiQm8wa0Qzcl9tWEQtc0wyVWRXcWdodWZlemlJOGFNUkI3M3dOVG5HNTNQbWNEamNuem1VbktxMk1iYTdXRmktclJUU0Q3U3lDWmhkUkVEdWVuRVJULUxtYXlhSEFZXzdQN1BZRVVaV01TQXJuRk9Fcms5RmlOc0txLUdSU0U3LW5tQmVBLVZJc0c5WGc?oc=5",
-   "sourceUrl": "https://abcnews.com",
-   "addedAt": 1798180916885,
-   "curated": false
-  },
-  {
-   "id": "university-of-seoul-researchers-develop-ai-technology-to-7a9a03",
-   "title": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "sourceTitle": "University of Seoul researchers develop AI technology to improve autonomous driving safety",
-   "summary": "",
-   "whyItMatters": "",
-   "category": "research",
-   "freeEdu": false,
-   "forInstructors": false,
-   "offer": "",
-   "tools": [],
-   "date": "2026-12-23",
-   "source": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYi14WlNhOUppTUdTd0dfNC1GZmdyY0g0ZDlCQzhpaGg4cmVvcVY0RzhpcWFOdTF2T3VkLTJRZTlkNWlsTzlHaHc2NXhqOC1NMmx0c2t1cFNPdUpQQjZVYUhuaUFWV29JcFpDNFRRZTRIVnd5eE5QX2k0eHRsRHkwS1RiRFp6TkhHVlBKNGQ5ZGRsRkRvRm8wbUk5b25mZEVPVXhBcGl4WlBqRFVVQUU1dmVmS2RyVDRILWw5ckUwM0d6bHpWUERPQ0JSQndEVDhxV2tlWmphOVl3VGNrby00STBwVUdscmxxbDZ4Z0R0QzN0eTVseEQwRDV5ZTNEalJN0gHoAUFVX3lxTFBnSkxvaVdIOEN1ZmpEVTBhRmdzcFlFRGFfNlV2RFZRMUNUX0UxMmk3c18xdDhlZWpVRXVORTRCT2E3Ym9aMndmWnFWaE5NaTBKaTdDaGVBVldqUFRtam1ESTZOMDlEdTNrZkRzaGhTWmczWHZ1bEd3dktzVFF0aHBqcVNkLXVWU3c3YlM0ZF9ueEY5VWxjYnZHNHdFUC1OYUI0NkJiazdrODNOR0lXV2FZVk95VHBhcTlrNUlWVlJWR3pyOFlnTFRfWmJ4Ym5Tb0Q5WFpkUTVNUkc2LUtuUXdITjJZcFF1RjQ?oc=5",
-   "sourceUrl": "https://www.koreatimes.co.kr",
-   "addedAt": 1798180916885,
-   "curated": false
   },
   {
    "id": "functional-and-cognitive-dependence-on-generative-ai-and-5bab50",
@@ -1143,7 +1076,7 @@
    "id": "duke-fuqua-cyberattack",
    "title": "Duke limits access to business school sites after a weekend cyberattack",
    "sourceTitle": "Duke University online services down amid cyber attack",
-   "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**.",
+   "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**. Duke has since moved to a **default-deny** security posture after finding unauthorized activity on its business school, online store and **internal GitLab**, and warned the change would disrupt **thousands of devices**.",
    "whyItMatters": "Two major U.S. research universities were hit within days of each other during the **holiday period**, when campus IT staffing is thin. Faculty and students should expect **VPN-only access** and tighter logins, and should keep copies of course materials outside a single campus system before the **new term**.",
    "category": "policy",
    "freeEdu": false,
@@ -1157,7 +1090,7 @@
    "date": "2026-12-21",
    "source": "WRAL",
    "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/",
-   "addedAt": 1797922234764,
+   "addedAt": 1798181408908,
    "curated": true
   },
   {
@@ -1862,16 +1795,16 @@
   }
  ],
  "intro": {
-  "date": "2026-12-24",
-  "publishedAt": "2026-12-24T20:52:35Z",
-  "title": "Gujarat makes AI a first-year requirement as Australian universities split over AI grading",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T06:50:08Z",
+  "title": "Rutgers faculty seek a no-AI-teaching guarantee as free student AI offers near their deadline",
   "paragraphs": [
    {
-    "text": "In **India**, the state of **Gujarat** has made an **eight-hour AI foundation course** compulsory for first-year college students in every discipline starting in the **2027-28** academic year, aiming to reach **500,000 students** through a pool of **2,500 to 3,000 trained faculty**. Students in **Egypt** and **Singapore** have one week left, until **Dec. 31**, to claim a **free year of Google AI Plus**; Singapore's offer requires a payment method and renews at S$6.98 a month unless canceled.",
+    "text": "At **Rutgers University** in the U.S., the largest faculty union, with about **5,000 members**, is asking for a contract clause guaranteeing that **no classes will be taught by AI**, along with protection for course materials and research from being used to train language models; talks continue under a contract that expired on June 30. For students, free-access windows are closing: university students in **Egypt** and **Singapore** have until **Dec. 31** to claim a **free year of Google AI Plus**, and the **University of Virginia** opens **ChatGPT Edu** to all students, faculty and staff on **Jan. 5**.",
     "sources": [
      {
-      "name": "Open Magazine",
-      "url": "https://openthemagazine.com/india/gujarat-makes-ai-compulsory-for-college-students-should-the-rest-of-india-follow"
+      "name": "WBGO",
+      "url": "https://www.wbgo.org/news/2026-12-23/rutgers-professors-want-guarantee-classes-will-be-taught-by-humans"
      },
      {
       "name": "Ahram Online",
@@ -1880,28 +1813,32 @@
      {
       "name": "HardwareZone Singapore",
       "url": "https://hardwarezone.com.sg/lifestyle/ai/google-ai-plus-free-for-students-31-december-2026"
-     }
-    ]
-   },
-   {
-    "text": "For institutions, **Australia** is divided over whether AI should help grade student work. **Western Sydney University** now allows AI-assisted grading for **every type of assignment**, with staff responsible for final grades, and **Monash** and the **University of Melbourne** also let staff use it. The **University of Sydney** and **Charles Sturt University** have banned AI in grading, while the **University of Newcastle** tells students when AI will grade their work and lets them **opt out**.",
-    "sources": [
-     {
-      "name": "The Sydney Morning Herald",
-      "url": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html"
      },
      {
-      "name": "NewsBeep Australia",
-      "url": "https://www.newsbeep.com/au/1005438/"
+      "name": "C-VILLE Weekly",
+      "url": "https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access"
      }
     ]
    },
    {
-    "text": "For students heading into the workforce, campus placement offices in **India** are feeling the shift. College representatives told **Reuters** that IT firms cut campus hiring by **10% to 20%** in Chennai, Pune and Jaipur and by **up to 50%** in Bhopal, while some employers now ask graduates to sign **employment bonds of three to five years**. In the U.S., a **Census Bureau** study found that graduates in the most AI-exposed majors, such as finance and computer science, have had more trouble finding work and **earned less** since ChatGPT's release.",
+    "text": "For institutions, cyberattacks on two U.S. research universities are changing how campus systems are reached. **Duke University** has moved to a **default-deny** security posture after unauthorized activity hit its business school, online store and internal GitLab, warning that the change would disrupt **thousands of devices**. **Carnegie Mellon**, which restricted remote access on **Dec. 18** after an AI-assisted attack, is also moving to **VPN requirements**, and security analysts say campuses need **zero-trust** models to keep up with machine-speed attackers.",
     "sources": [
      {
-      "name": "Reuters (via Daily Sabah)",
-      "url": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
+      "name": "SC Media",
+      "url": "https://scworld.com/brief/us-universities-restrict-network-access-following-ai-assisted-cyberattacks"
+     },
+     {
+      "name": "WRAL",
+      "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/"
+     }
+    ]
+   },
+   {
+    "text": "For students heading into the workforce, the **University of Hawaiʻi** and **MIT** will start four AI courses in **January 2027** that end in team projects for **Hawaiʻi employers**, including a local financial institution, plus a **tuition-free** six-month certificate on AI and the creator economy at **Kapiʻolani Community College**. Programs like this respond to a wider worry: recent studies, including one from the **U.S. Census Bureau**, link AI to weaker hiring of graduates in exposed fields such as finance and computer science, though researchers caution that the data **doesn't prove AI is the cause**.",
+    "sources": [
+     {
+      "name": "University of Hawaiʻi at Mānoa News",
+      "url": "https://manoa.hawaii.edu/news/article.php?aId=15006"
      },
      {
       "name": "Quartz",
