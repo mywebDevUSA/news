@@ -202,6 +202,13 @@
   "wide": true,
   "wideChecked": "reid-hoffman-says-it-s-fashionable-for-college-a2f21d.webp:2"
  },
+ "rutgers-union-human-teaching": {
+  "file": null,
+  "tries": 1,
+  "checkedAt": "2026-12-25",
+  "reason": "looks like a logo or default image",
+  "src": "https://npr.brightspotcdn.com/dims4/default/e4d2f9a/2147483647/strip/true/crop/547x287+0+39/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2F8b%2F7d59488241aaa70fa18526cc6a6b%2Fimages.jpg"
+ },
  "stanford-dec-updates": {
   "file": null,
   "tries": 3,

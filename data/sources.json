@@ -357,6 +357,11 @@
   "favicon": "washingtonpost.com.png",
   "checkedAt": "2026-12-22"
  },
+ "wbgo.org": {
+  "name": "WBGO",
+  "favicon": "fallback",
+  "checkedAt": "2026-12-25"
+ },
  "wfae.org": {
   "name": "WFAE",
   "favicon": "fallback",

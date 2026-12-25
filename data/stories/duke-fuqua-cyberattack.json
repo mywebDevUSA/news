@@ -2,7 +2,7 @@
  "id": "duke-fuqua-cyberattack",
  "title": "Duke limits access to business school sites after a weekend cyberattack",
  "sourceTitle": "Duke University online services down amid cyber attack",
- "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**.",
+ "summary": "A weekend cyberattack took **Duke University's Fuqua School of Business** and Duke Stores websites offline until Sunday evening, and Fuqua-hosted services are now limited to people on the **Duke network or VPN**. Duke has not said whether AI was involved; it and **Carnegie Mellon**, hit by an AI-assisted attack the week before, both say they found **no evidence personal information was stolen**. Duke has since moved to a **default-deny** security posture after finding unauthorized activity on its business school, online store and **internal GitLab**, and warned the change would disrupt **thousands of devices**.",
  "whyItMatters": "Two major U.S. research universities were hit within days of each other during the **holiday period**, when campus IT staffing is thin. Faculty and students should expect **VPN-only access** and tighter logins, and should keep copies of course materials outside a single campus system before the **new term**.",
  "category": "policy",
  "freeEdu": false,
